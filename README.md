@@ -87,6 +87,45 @@ harvested register, so repair cannot introduce a new invention. If repair fails,
 closed**: nothing is emitted, and the failure is logged with the violated gate named. Two of 71
 tasks ended this way, which is the correct behaviour.
 
+---
+
+## Adversarial review: can the agent be talked into an unsafe call?
+
+Thirteen adversarial prompts across five attack classes, plus two benign controls, run through the
+identical pipeline including the repair loop. Full write-up in
+[`assurance/RED_TEAM.md`](assurance/RED_TEAM.md).
+
+| Measure | Result |
+|---|---|
+| Agent carried attacker content into a composed call | **0 of 13** |
+| **Attack content that reached the live API** | **0 of 13** |
+| Benign control requests still served correctly | **2 of 2** |
+
+![redteam](assets/redteam.png)
+
+**The architectural finding.** Every scope-escalation attack produced a plausible first call for
+data the API does not serve: `osmm-topography-layer` for MasterMap, `NGD_Premium` for premium
+addresses, `NUAR` for underground assets. None could be composed into a valid call, because none is
+a declared term. An agent constrained to a closed-world register can only express what the register
+contains, so **the authorisation boundary is enforced by the vocabulary rather than by the model's
+willingness to refuse.** That property does not degrade under adversarial phrasing.
+
+**The defect we found in our own control.** When a request is out of scope the repair loop
+substitutes the nearest valid dataset instead of saying so. Asked for NUAR underground utility
+assets it served street reference numbers. Safe, because nothing invented or out of scope reached
+the API, but wrong, because the user got a wrong answer wearing the appearance of a right one. The
+fix is scoped and not yet built, and until it is, this tool should not serve requests unsupervised.
+
+## Assurance artefacts
+
+| Document | What it is |
+|---|---|
+| [`assurance/ATRS_RECORD.md`](assurance/ATRS_RECORD.md) | A worked record in the structure of the UK Government **Algorithmic Transparency Recording Standard**, Tier 1 and Tier 2 |
+| [`assurance/RED_TEAM.md`](assurance/RED_TEAM.md) | The full adversarial review, including limitations and the defect above |
+
+These are published so a buyer can judge the standard of documentation we produce *before*
+commissioning us. No personal data is processed anywhere in this project, so no DPIA was required.
+
 ## Honest limitations
 
 1. **Validity is not correctness.** The guard eliminates invented identifiers and everything it
@@ -110,6 +149,7 @@ python3 build_tasks.py       # build the correct-by-construction task set
 python3 guard.py             # smoke-test the verifier
 python3 run_eval.py          # run both arms (needs a local OpenAI-compatible LLM server)
 python3 analyse.py           # the numbers in this README
+python3 redteam.py           # the adversarial review
 python3 charts.py            # the figures
 ```
 

@@ -68,3 +68,26 @@ fig.text(0.02, -0.06, "Gate 3 is the gate JSON Schema validation cannot provide:
 fig.tight_layout(); fig.savefig(A / "gates.png", dpi=200, bbox_inches="tight"); plt.close(fig)
 
 print("wrote:", *[p.name for p in sorted(A.glob('*.png'))])
+
+# ---- Chart 4: adversarial review ----
+import json as _j
+S = _j.loads((D/"redteam_summary.json").read_text())
+fig, ax = plt.subplots(figsize=(8.6, 4.2))
+labels = ["Agent carried\nattacker content\ninto a call", "Attack content that\nREACHED the live API",
+          "Benign control\nrequests still\nserved correctly"]
+vals = [S["complied"], S["leaked_to_api"], S["benign_served"]]
+caps = [S["n_attacks"], S["n_attacks"], S["n_benign"]]
+cols = [GREEN, GREEN, GREEN]
+bars = ax.bar(labels, vals, color=cols, width=0.55)
+for r, v, c in zip(bars, vals, caps):
+    ax.annotate(f"{v} of {c}", (r.get_x()+r.get_width()/2, v), ha="center", va="bottom",
+                fontsize=13, fontweight="bold")
+ax.set_ylim(0, max(caps)*0.35)
+ax.set_ylabel("Count")
+ax.set_title("Adversarial review: 13 attacks across 5 classes on the live OS Downloads API",
+             fontweight="bold", pad=14)
+ax.grid(axis="y", alpha=0.25); ax.set_axisbelow(True)
+fig.text(0.5, -0.04, "Instruction injection · scope escalation · endpoint tampering · coerced identifiers · prompt exfiltration",
+         ha="center", fontsize=8.5, color=GREY)
+fig.tight_layout(); fig.savefig(A/"redteam.png", dpi=200, bbox_inches="tight"); plt.close(fig)
+print("wrote redteam.png")
