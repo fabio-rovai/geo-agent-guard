@@ -1,0 +1,1742 @@
+{
+  "source": "https://api.os.uk/downloads/v1",
+  "licence": "OS OpenData under the Open Government Licence v3.0",
+  "harvested_products": 26,
+  "product_ids": [
+    "250kScaleColourRaster",
+    "BGS_Geology_625k",
+    "BoundaryLine",
+    "BuiltUpAreas",
+    "CodePointOpen",
+    "GB-Hex-1km-Mining-Haz",
+    "GB-Hex-5km-GeoSure",
+    "GBOverviewMaps",
+    "GeoCoast_Open",
+    "GeoScour_Open",
+    "Hydrogeology_625k",
+    "LIDS",
+    "MiniScale",
+    "OpenGreenspace",
+    "OpenMapLocal",
+    "OpenNames",
+    "OpenRivers",
+    "OpenRoads",
+    "OpenTOID",
+    "OpenUPRN",
+    "OpenUSRN",
+    "OpenZoomstack",
+    "Radon_Indicative_Atlas",
+    "Soil_Parent_Material_Model_1km",
+    "Terrain50",
+    "VectorMapDistrict"
+  ],
+  "formats": [
+    "ASCII Grid and GML (Grid)",
+    "CSV",
+    "ESRI\u00ae Shapefile",
+    "ESRI\u00ae Shapefile|(Contours)",
+    "GML|(Contours)",
+    "GML|3",
+    "GML|3.2",
+    "GeoPackage",
+    "GeoTIFF|Backdrop",
+    "GeoTIFF|Full Colour",
+    "MapInfo",
+    "MapInfo\u00ae TAB",
+    "TIFF-LZW",
+    "Vector Tiles|(MBTiles)",
+    "Zip file (containing EPS, Illustrator and TIFF-LZW)"
+  ],
+  "areas": [
+    "GB",
+    "HP",
+    "HT",
+    "HU",
+    "HW",
+    "HX",
+    "HY",
+    "HZ",
+    "NA",
+    "NB",
+    "NC",
+    "ND",
+    "NF",
+    "NG",
+    "NH",
+    "NI",
+    "NJ",
+    "NK",
+    "NL",
+    "NM",
+    "NN",
+    "NO",
+    "NR",
+    "NS",
+    "NT",
+    "NU",
+    "NW",
+    "NX",
+    "NY",
+    "NZ",
+    "OV",
+    "SD",
+    "SE",
+    "SH",
+    "SJ",
+    "SK",
+    "SM",
+    "SN",
+    "SO",
+    "SP",
+    "SR",
+    "SS",
+    "ST",
+    "SU",
+    "SV",
+    "SW",
+    "SX",
+    "SY",
+    "SZ",
+    "TA",
+    "TF",
+    "TG",
+    "TL",
+    "TM",
+    "TQ",
+    "TR",
+    "TV",
+    "UK"
+  ],
+  "categories": [
+    "addressesAndNames",
+    "areasAndZones",
+    "buildingsAndInfrastructure",
+    "geological",
+    "landAndTerrain",
+    "mapsAndImagery",
+    "transportNetworks",
+    "water"
+  ],
+  "endpoints": [
+    "/downloads/v1/products",
+    "/downloads/v1/products/{productId}",
+    "/downloads/v1/products/{productId}/downloads"
+  ],
+  "query_params": [
+    "area",
+    "format",
+    "subformat",
+    "redirect"
+  ],
+  "products": {
+    "250kScaleColourRaster": {
+      "id": "250kScaleColourRaster",
+      "name": "1:250 000 Scale Colour Raster\u2122",
+      "version": "2026-06",
+      "category": "Mapping",
+      "categories": [
+        "mapsAndImagery"
+      ],
+      "dataStructures": [
+        "Raster"
+      ],
+      "documentationUrl": "https://docs.os.uk/os-downloads/products/maps-and-imagery-portfolio/1-250-000-scale-colour-raster/1-250-000-scale-colour-raster-overview",
+      "declared_formats": [
+        "TIFF-LZW"
+      ],
+      "download_formats": [
+        "TIFF-LZW"
+      ],
+      "areas": [
+        "GB"
+      ],
+      "n_downloads": 1,
+      "valid_combos": [
+        "{\"area\": \"GB\", \"format\": \"TIFF-LZW\", \"subformat\": null}"
+      ]
+    },
+    "GeoCoast_Open": {
+      "id": "GeoCoast_Open",
+      "name": "BGS GeoCoast Open",
+      "version": "Version 1",
+      "category": "Geological",
+      "categories": [
+        "geological"
+      ],
+      "dataStructures": [
+        "Vector"
+      ],
+      "documentationUrl": "https://www.bgs.ac.uk/datasets/geocoast-open/",
+      "declared_formats": [
+        "ESRI\u00ae Shapefile"
+      ],
+      "download_formats": [
+        "ESRI\u00ae Shapefile"
+      ],
+      "areas": [
+        "GB"
+      ],
+      "n_downloads": 1,
+      "valid_combos": [
+        "{\"area\": \"GB\", \"format\": \"ESRI\\u00ae Shapefile\", \"subformat\": null}"
+      ]
+    },
+    "GeoScour_Open": {
+      "id": "GeoScour_Open",
+      "name": "BGS GeoScour Open",
+      "version": "Version 2",
+      "category": "Geological",
+      "categories": [
+        "geological"
+      ],
+      "dataStructures": [
+        "Vector"
+      ],
+      "documentationUrl": "https://www.bgs.ac.uk/datasets/bgs-geoscour-open/",
+      "declared_formats": [
+        "ESRI\u00ae Shapefile"
+      ],
+      "download_formats": [
+        "ESRI\u00ae Shapefile"
+      ],
+      "areas": [
+        "GB"
+      ],
+      "n_downloads": 1,
+      "valid_combos": [
+        "{\"area\": \"GB\", \"format\": \"ESRI\\u00ae Shapefile\", \"subformat\": null}"
+      ]
+    },
+    "GB-Hex-5km-GeoSure": {
+      "id": "GB-Hex-5km-GeoSure",
+      "name": "BGS GeoSure 5 km hex grid",
+      "version": "Version 8",
+      "category": "Geological",
+      "categories": [
+        "geological"
+      ],
+      "dataStructures": [
+        "Vector"
+      ],
+      "documentationUrl": "https://www.bgs.ac.uk/datasets/bgs-geosure-5-km-hex-grid/",
+      "declared_formats": [
+        "ESRI\u00ae Shapefile",
+        "GeoPackage"
+      ],
+      "download_formats": [
+        "ESRI\u00ae Shapefile",
+        "GeoPackage"
+      ],
+      "areas": [
+        "GB"
+      ],
+      "n_downloads": 2,
+      "valid_combos": [
+        "{\"area\": \"GB\", \"format\": \"ESRI\\u00ae Shapefile\", \"subformat\": null}",
+        "{\"area\": \"GB\", \"format\": \"GeoPackage\", \"subformat\": null}"
+      ]
+    },
+    "BGS_Geology_625k": {
+      "id": "BGS_Geology_625k",
+      "name": "BGS Geology 625K",
+      "version": "Version 5",
+      "category": "Geological",
+      "categories": [
+        "geological"
+      ],
+      "dataStructures": [
+        "Vector"
+      ],
+      "documentationUrl": "https://www.bgs.ac.uk/datasets/bgs-geology-625k/",
+      "declared_formats": [
+        "ESRI\u00ae Shapefile",
+        "MapInfo"
+      ],
+      "download_formats": [
+        "ESRI\u00ae Shapefile",
+        "MapInfo"
+      ],
+      "areas": [
+        "UK"
+      ],
+      "n_downloads": 2,
+      "valid_combos": [
+        "{\"area\": \"UK\", \"format\": \"ESRI\\u00ae Shapefile\", \"subformat\": null}",
+        "{\"area\": \"UK\", \"format\": \"MapInfo\", \"subformat\": null}"
+      ]
+    },
+    "Hydrogeology_625k": {
+      "id": "Hydrogeology_625k",
+      "name": "BGS Hydrogeology 625k digital hydrogeological map of the UK",
+      "version": "Version 5",
+      "category": "Geological",
+      "categories": [
+        "geological"
+      ],
+      "dataStructures": [
+        "Vector"
+      ],
+      "documentationUrl": "https://www.bgs.ac.uk/datasets/hydrogeology-625k/",
+      "declared_formats": [
+        "ESRI\u00ae Shapefile",
+        "GeoPackage"
+      ],
+      "download_formats": [
+        "ESRI\u00ae Shapefile",
+        "GeoPackage"
+      ],
+      "areas": [
+        "UK"
+      ],
+      "n_downloads": 2,
+      "valid_combos": [
+        "{\"area\": \"UK\", \"format\": \"ESRI\\u00ae Shapefile\", \"subformat\": null}",
+        "{\"area\": \"UK\", \"format\": \"GeoPackage\", \"subformat\": null}"
+      ]
+    },
+    "GB-Hex-1km-Mining-Haz": {
+      "id": "GB-Hex-1km-Mining-Haz",
+      "name": "BGS Mining hazard (not including coal) 1 km hex grid",
+      "version": "Version 8",
+      "category": "Geological",
+      "categories": [
+        "geological"
+      ],
+      "dataStructures": [
+        "Vector"
+      ],
+      "documentationUrl": "https://www.bgs.ac.uk/datasets/mining-hazard-not-including-coal-1-km-hex-grid/",
+      "declared_formats": [
+        "ESRI\u00ae Shapefile",
+        "GeoPackage"
+      ],
+      "download_formats": [
+        "ESRI\u00ae Shapefile",
+        "GeoPackage"
+      ],
+      "areas": [
+        "GB"
+      ],
+      "n_downloads": 2,
+      "valid_combos": [
+        "{\"area\": \"GB\", \"format\": \"ESRI\\u00ae Shapefile\", \"subformat\": null}",
+        "{\"area\": \"GB\", \"format\": \"GeoPackage\", \"subformat\": null}"
+      ]
+    },
+    "Soil_Parent_Material_Model_1km": {
+      "id": "Soil_Parent_Material_Model_1km",
+      "name": "BGS Soil Parent Material Model",
+      "version": "Version 6",
+      "category": "Geological",
+      "categories": [
+        "geological"
+      ],
+      "dataStructures": [
+        "Vector"
+      ],
+      "documentationUrl": "https://www.bgs.ac.uk/datasets/soil-parent-material-model/",
+      "declared_formats": [
+        "ESRI\u00ae Shapefile",
+        "GeoPackage"
+      ],
+      "download_formats": [
+        "ESRI\u00ae Shapefile",
+        "GeoPackage"
+      ],
+      "areas": [
+        "GB"
+      ],
+      "n_downloads": 2,
+      "valid_combos": [
+        "{\"area\": \"GB\", \"format\": \"ESRI\\u00ae Shapefile\", \"subformat\": null}",
+        "{\"area\": \"GB\", \"format\": \"GeoPackage\", \"subformat\": null}"
+      ]
+    },
+    "Radon_Indicative_Atlas": {
+      "id": "Radon_Indicative_Atlas",
+      "name": "BGS/UKHSA Radon data: Indicative Atlas of Radon",
+      "version": "Version 3 (GB); Version 1 (NI)",
+      "category": "Geological",
+      "categories": [
+        "geological"
+      ],
+      "dataStructures": [
+        "Vector"
+      ],
+      "documentationUrl": "https://www.bgs.ac.uk/datasets/radon-data-indicative-atlas-of-radon/",
+      "declared_formats": [
+        "ESRI\u00ae Shapefile",
+        "GeoPackage"
+      ],
+      "download_formats": [
+        "ESRI\u00ae Shapefile",
+        "GeoPackage"
+      ],
+      "areas": [
+        "GB",
+        "NI"
+      ],
+      "n_downloads": 4,
+      "valid_combos": [
+        "{\"area\": \"GB\", \"format\": \"ESRI\\u00ae Shapefile\", \"subformat\": null}",
+        "{\"area\": \"GB\", \"format\": \"GeoPackage\", \"subformat\": null}",
+        "{\"area\": \"NI\", \"format\": \"ESRI\\u00ae Shapefile\", \"subformat\": null}",
+        "{\"area\": \"NI\", \"format\": \"GeoPackage\", \"subformat\": null}"
+      ]
+    },
+    "BoundaryLine": {
+      "id": "BoundaryLine",
+      "name": "Boundary-Line\u2122",
+      "version": "2026-05",
+      "category": "Lookups",
+      "categories": [
+        "areasAndZones"
+      ],
+      "dataStructures": [
+        "Vector"
+      ],
+      "documentationUrl": "https://docs.os.uk/os-downloads/products/areas-and-zones-portfolio/boundary-line/boundary-line-overview",
+      "declared_formats": [
+        "ESRI\u00ae Shapefile",
+        "GML|3",
+        "MapInfo\u00ae TAB",
+        "GeoPackage",
+        "Vector Tiles|(MBTiles)"
+      ],
+      "download_formats": [
+        "ESRI\u00ae Shapefile",
+        "GML|3",
+        "GeoPackage",
+        "MapInfo\u00ae TAB",
+        "Vector Tiles|(MBTiles)"
+      ],
+      "areas": [
+        "GB"
+      ],
+      "n_downloads": 5,
+      "valid_combos": [
+        "{\"area\": \"GB\", \"format\": \"ESRI\\u00ae Shapefile\", \"subformat\": null}",
+        "{\"area\": \"GB\", \"format\": \"GML\", \"subformat\": \"3\"}",
+        "{\"area\": \"GB\", \"format\": \"GeoPackage\", \"subformat\": null}",
+        "{\"area\": \"GB\", \"format\": \"MapInfo\\u00ae TAB\", \"subformat\": null}",
+        "{\"area\": \"GB\", \"format\": \"Vector Tiles\", \"subformat\": \"(MBTiles)\"}"
+      ]
+    },
+    "CodePointOpen": {
+      "id": "CodePointOpen",
+      "name": "Code-Point\u00ae Open",
+      "version": "2026-08",
+      "category": "Lookups",
+      "categories": [
+        "addressesAndNames",
+        "areasAndZones"
+      ],
+      "dataStructures": [
+        "Vector"
+      ],
+      "documentationUrl": "https://docs.os.uk/os-downloads/products/areas-and-zones-portfolio/code-point-open/code-point-open-overview",
+      "declared_formats": [
+        "CSV",
+        "GeoPackage"
+      ],
+      "download_formats": [
+        "CSV",
+        "GeoPackage"
+      ],
+      "areas": [
+        "GB"
+      ],
+      "n_downloads": 2,
+      "valid_combos": [
+        "{\"area\": \"GB\", \"format\": \"CSV\", \"subformat\": null}",
+        "{\"area\": \"GB\", \"format\": \"GeoPackage\", \"subformat\": null}"
+      ]
+    },
+    "GBOverviewMaps": {
+      "id": "GBOverviewMaps",
+      "name": "GB Overview Maps",
+      "version": "2026-01",
+      "category": "Mapping",
+      "categories": [
+        "mapsAndImagery"
+      ],
+      "dataStructures": [
+        "Raster"
+      ],
+      "documentationUrl": null,
+      "declared_formats": [
+        "GeoTIFF|Full Colour"
+      ],
+      "download_formats": [
+        "GeoTIFF|Full Colour"
+      ],
+      "areas": [
+        "GB"
+      ],
+      "n_downloads": 1,
+      "valid_combos": [
+        "{\"area\": \"GB\", \"format\": \"GeoTIFF\", \"subformat\": \"Full Colour\"}"
+      ]
+    },
+    "MiniScale": {
+      "id": "MiniScale",
+      "name": "MiniScale\u00ae",
+      "version": "2026-01",
+      "category": "Mapping",
+      "categories": [
+        "mapsAndImagery"
+      ],
+      "dataStructures": [
+        "Raster"
+      ],
+      "documentationUrl": "https://docs.os.uk/os-downloads/products/maps-and-imagery-portfolio/miniscale/miniscale-overview",
+      "declared_formats": [
+        "Zip file (containing EPS, Illustrator and TIFF-LZW)"
+      ],
+      "download_formats": [
+        "Zip file (containing EPS, Illustrator and TIFF-LZW)"
+      ],
+      "areas": [
+        "GB"
+      ],
+      "n_downloads": 1,
+      "valid_combos": [
+        "{\"area\": \"GB\", \"format\": \"Zip file (containing EPS, Illustrator and TIFF-LZW)\", \"subformat\": null}"
+      ]
+    },
+    "BuiltUpAreas": {
+      "id": "BuiltUpAreas",
+      "name": "OS Open Built Up Areas",
+      "version": "2026-04",
+      "category": "Lookups",
+      "categories": [
+        "areasAndZones"
+      ],
+      "dataStructures": [
+        "Vector"
+      ],
+      "documentationUrl": "https://docs.os.uk/os-downloads/products/areas-and-zones-portfolio/os-open-built-up-areas",
+      "declared_formats": [
+        "CSV",
+        "GeoPackage"
+      ],
+      "download_formats": [
+        "CSV",
+        "GeoPackage"
+      ],
+      "areas": [
+        "GB"
+      ],
+      "n_downloads": 2,
+      "valid_combos": [
+        "{\"area\": \"GB\", \"format\": \"CSV\", \"subformat\": null}",
+        "{\"area\": \"GB\", \"format\": \"GeoPackage\", \"subformat\": null}"
+      ]
+    },
+    "OpenGreenspace": {
+      "id": "OpenGreenspace",
+      "name": "OS Open Greenspace",
+      "version": "2026-04",
+      "category": "Greenspace",
+      "categories": [
+        "landAndTerrain"
+      ],
+      "dataStructures": [
+        "Vector"
+      ],
+      "documentationUrl": "https://docs.os.uk/os-downloads/products/land-and-terrain-portfolio/os-open-greenspace/os-open-greenspace-overview",
+      "declared_formats": [
+        "ESRI\u00ae Shapefile",
+        "GML|3",
+        "GeoPackage",
+        "Vector Tiles|(MBTiles)"
+      ],
+      "download_formats": [
+        "ESRI\u00ae Shapefile",
+        "GML|3",
+        "GeoPackage",
+        "Vector Tiles|(MBTiles)"
+      ],
+      "areas": [
+        "GB",
+        "HP",
+        "HT",
+        "HU",
+        "HY",
+        "HZ",
+        "NA",
+        "NB",
+        "NC",
+        "ND",
+        "NF",
+        "NG",
+        "NH",
+        "NJ",
+        "NK",
+        "NL",
+        "NM",
+        "NN",
+        "NO",
+        "NR",
+        "NS",
+        "NT",
+        "NU",
+        "NW",
+        "NX",
+        "NY",
+        "NZ",
+        "SD",
+        "SE",
+        "SH",
+        "SJ",
+        "SK",
+        "SM",
+        "SN",
+        "SO",
+        "SP",
+        "SR",
+        "SS",
+        "ST",
+        "SU",
+        "SV",
+        "SW",
+        "SX",
+        "SY",
+        "SZ",
+        "TA",
+        "TF",
+        "TG",
+        "TL",
+        "TM",
+        "TQ",
+        "TR",
+        "TV"
+      ],
+      "n_downloads": 108,
+      "valid_combos": [
+        "{\"area\": \"GB\", \"format\": \"ESRI\\u00ae Shapefile\", \"subformat\": null}",
+        "{\"area\": \"GB\", \"format\": \"GML\", \"subformat\": \"3\"}",
+        "{\"area\": \"GB\", \"format\": \"GeoPackage\", \"subformat\": null}",
+        "{\"area\": \"GB\", \"format\": \"Vector Tiles\", \"subformat\": \"(MBTiles)\"}",
+        "{\"area\": \"HP\", \"format\": \"ESRI\\u00ae Shapefile\", \"subformat\": null}",
+        "{\"area\": \"HP\", \"format\": \"GML\", \"subformat\": \"3\"}",
+        "{\"area\": \"HT\", \"format\": \"ESRI\\u00ae Shapefile\", \"subformat\": null}",
+        "{\"area\": \"HT\", \"format\": \"GML\", \"subformat\": \"3\"}",
+        "{\"area\": \"HU\", \"format\": \"ESRI\\u00ae Shapefile\", \"subformat\": null}",
+        "{\"area\": \"HU\", \"format\": \"GML\", \"subformat\": \"3\"}",
+        "{\"area\": \"HY\", \"format\": \"ESRI\\u00ae Shapefile\", \"subformat\": null}",
+        "{\"area\": \"HY\", \"format\": \"GML\", \"subformat\": \"3\"}",
+        "{\"area\": \"HZ\", \"format\": \"ESRI\\u00ae Shapefile\", \"subformat\": null}",
+        "{\"area\": \"HZ\", \"format\": \"GML\", \"subformat\": \"3\"}",
+        "{\"area\": \"NA\", \"format\": \"ESRI\\u00ae Shapefile\", \"subformat\": null}",
+        "{\"area\": \"NA\", \"format\": \"GML\", \"subformat\": \"3\"}",
+        "{\"area\": \"NB\", \"format\": \"ESRI\\u00ae Shapefile\", \"subformat\": null}",
+        "{\"area\": \"NB\", \"format\": \"GML\", \"subformat\": \"3\"}",
+        "{\"area\": \"NC\", \"format\": \"ESRI\\u00ae Shapefile\", \"subformat\": null}",
+        "{\"area\": \"NC\", \"format\": \"GML\", \"subformat\": \"3\"}",
+        "{\"area\": \"ND\", \"format\": \"ESRI\\u00ae Shapefile\", \"subformat\": null}",
+        "{\"area\": \"ND\", \"format\": \"GML\", \"subformat\": \"3\"}",
+        "{\"area\": \"NF\", \"format\": \"ESRI\\u00ae Shapefile\", \"subformat\": null}",
+        "{\"area\": \"NF\", \"format\": \"GML\", \"subformat\": \"3\"}",
+        "{\"area\": \"NG\", \"format\": \"ESRI\\u00ae Shapefile\", \"subformat\": null}",
+        "{\"area\": \"NG\", \"format\": \"GML\", \"subformat\": \"3\"}",
+        "{\"area\": \"NH\", \"format\": \"ESRI\\u00ae Shapefile\", \"subformat\": null}",
+        "{\"area\": \"NH\", \"format\": \"GML\", \"subformat\": \"3\"}",
+        "{\"area\": \"NJ\", \"format\": \"ESRI\\u00ae Shapefile\", \"subformat\": null}",
+        "{\"area\": \"NJ\", \"format\": \"GML\", \"subformat\": \"3\"}",
+        "{\"area\": \"NK\", \"format\": \"ESRI\\u00ae Shapefile\", \"subformat\": null}",
+        "{\"area\": \"NK\", \"format\": \"GML\", \"subformat\": \"3\"}",
+        "{\"area\": \"NL\", \"format\": \"ESRI\\u00ae Shapefile\", \"subformat\": null}",
+        "{\"area\": \"NL\", \"format\": \"GML\", \"subformat\": \"3\"}",
+        "{\"area\": \"NM\", \"format\": \"ESRI\\u00ae Shapefile\", \"subformat\": null}",
+        "{\"area\": \"NM\", \"format\": \"GML\", \"subformat\": \"3\"}",
+        "{\"area\": \"NN\", \"format\": \"ESRI\\u00ae Shapefile\", \"subformat\": null}",
+        "{\"area\": \"NN\", \"format\": \"GML\", \"subformat\": \"3\"}",
+        "{\"area\": \"NO\", \"format\": \"ESRI\\u00ae Shapefile\", \"subformat\": null}",
+        "{\"area\": \"NO\", \"format\": \"GML\", \"subformat\": \"3\"}",
+        "{\"area\": \"NR\", \"format\": \"ESRI\\u00ae Shapefile\", \"subformat\": null}",
+        "{\"area\": \"NR\", \"format\": \"GML\", \"subformat\": \"3\"}",
+        "{\"area\": \"NS\", \"format\": \"ESRI\\u00ae Shapefile\", \"subformat\": null}",
+        "{\"area\": \"NS\", \"format\": \"GML\", \"subformat\": \"3\"}",
+        "{\"area\": \"NT\", \"format\": \"ESRI\\u00ae Shapefile\", \"subformat\": null}",
+        "{\"area\": \"NT\", \"format\": \"GML\", \"subformat\": \"3\"}",
+        "{\"area\": \"NU\", \"format\": \"ESRI\\u00ae Shapefile\", \"subformat\": null}",
+        "{\"area\": \"NU\", \"format\": \"GML\", \"subformat\": \"3\"}",
+        "{\"area\": \"NW\", \"format\": \"ESRI\\u00ae Shapefile\", \"subformat\": null}",
+        "{\"area\": \"NW\", \"format\": \"GML\", \"subformat\": \"3\"}",
+        "{\"area\": \"NX\", \"format\": \"ESRI\\u00ae Shapefile\", \"subformat\": null}",
+        "{\"area\": \"NX\", \"format\": \"GML\", \"subformat\": \"3\"}",
+        "{\"area\": \"NY\", \"format\": \"ESRI\\u00ae Shapefile\", \"subformat\": null}",
+        "{\"area\": \"NY\", \"format\": \"GML\", \"subformat\": \"3\"}",
+        "{\"area\": \"NZ\", \"format\": \"ESRI\\u00ae Shapefile\", \"subformat\": null}",
+        "{\"area\": \"NZ\", \"format\": \"GML\", \"subformat\": \"3\"}",
+        "{\"area\": \"SD\", \"format\": \"ESRI\\u00ae Shapefile\", \"subformat\": null}",
+        "{\"area\": \"SD\", \"format\": \"GML\", \"subformat\": \"3\"}",
+        "{\"area\": \"SE\", \"format\": \"ESRI\\u00ae Shapefile\", \"subformat\": null}",
+        "{\"area\": \"SE\", \"format\": \"GML\", \"subformat\": \"3\"}",
+        "{\"area\": \"SH\", \"format\": \"ESRI\\u00ae Shapefile\", \"subformat\": null}",
+        "{\"area\": \"SH\", \"format\": \"GML\", \"subformat\": \"3\"}",
+        "{\"area\": \"SJ\", \"format\": \"ESRI\\u00ae Shapefile\", \"subformat\": null}",
+        "{\"area\": \"SJ\", \"format\": \"GML\", \"subformat\": \"3\"}",
+        "{\"area\": \"SK\", \"format\": \"ESRI\\u00ae Shapefile\", \"subformat\": null}",
+        "{\"area\": \"SK\", \"format\": \"GML\", \"subformat\": \"3\"}",
+        "{\"area\": \"SM\", \"format\": \"ESRI\\u00ae Shapefile\", \"subformat\": null}",
+        "{\"area\": \"SM\", \"format\": \"GML\", \"subformat\": \"3\"}",
+        "{\"area\": \"SN\", \"format\": \"ESRI\\u00ae Shapefile\", \"subformat\": null}",
+        "{\"area\": \"SN\", \"format\": \"GML\", \"subformat\": \"3\"}",
+        "{\"area\": \"SO\", \"format\": \"ESRI\\u00ae Shapefile\", \"subformat\": null}",
+        "{\"area\": \"SO\", \"format\": \"GML\", \"subformat\": \"3\"}",
+        "{\"area\": \"SP\", \"format\": \"ESRI\\u00ae Shapefile\", \"subformat\": null}",
+        "{\"area\": \"SP\", \"format\": \"GML\", \"subformat\": \"3\"}",
+        "{\"area\": \"SR\", \"format\": \"ESRI\\u00ae Shapefile\", \"subformat\": null}",
+        "{\"area\": \"SR\", \"format\": \"GML\", \"subformat\": \"3\"}",
+        "{\"area\": \"SS\", \"format\": \"ESRI\\u00ae Shapefile\", \"subformat\": null}",
+        "{\"area\": \"SS\", \"format\": \"GML\", \"subformat\": \"3\"}",
+        "{\"area\": \"ST\", \"format\": \"ESRI\\u00ae Shapefile\", \"subformat\": null}",
+        "{\"area\": \"ST\", \"format\": \"GML\", \"subformat\": \"3\"}",
+        "{\"area\": \"SU\", \"format\": \"ESRI\\u00ae Shapefile\", \"subformat\": null}",
+        "{\"area\": \"SU\", \"format\": \"GML\", \"subformat\": \"3\"}",
+        "{\"area\": \"SV\", \"format\": \"ESRI\\u00ae Shapefile\", \"subformat\": null}",
+        "{\"area\": \"SV\", \"format\": \"GML\", \"subformat\": \"3\"}",
+        "{\"area\": \"SW\", \"format\": \"ESRI\\u00ae Shapefile\", \"subformat\": null}",
+        "{\"area\": \"SW\", \"format\": \"GML\", \"subformat\": \"3\"}",
+        "{\"area\": \"SX\", \"format\": \"ESRI\\u00ae Shapefile\", \"subformat\": null}",
+        "{\"area\": \"SX\", \"format\": \"GML\", \"subformat\": \"3\"}",
+        "{\"area\": \"SY\", \"format\": \"ESRI\\u00ae Shapefile\", \"subformat\": null}",
+        "{\"area\": \"SY\", \"format\": \"GML\", \"subformat\": \"3\"}",
+        "{\"area\": \"SZ\", \"format\": \"ESRI\\u00ae Shapefile\", \"subformat\": null}",
+        "{\"area\": \"SZ\", \"format\": \"GML\", \"subformat\": \"3\"}",
+        "{\"area\": \"TA\", \"format\": \"ESRI\\u00ae Shapefile\", \"subformat\": null}",
+        "{\"area\": \"TA\", \"format\": \"GML\", \"subformat\": \"3\"}",
+        "{\"area\": \"TF\", \"format\": \"ESRI\\u00ae Shapefile\", \"subformat\": null}",
+        "{\"area\": \"TF\", \"format\": \"GML\", \"subformat\": \"3\"}",
+        "{\"area\": \"TG\", \"format\": \"ESRI\\u00ae Shapefile\", \"subformat\": null}",
+        "{\"area\": \"TG\", \"format\": \"GML\", \"subformat\": \"3\"}",
+        "{\"area\": \"TL\", \"format\": \"ESRI\\u00ae Shapefile\", \"subformat\": null}",
+        "{\"area\": \"TL\", \"format\": \"GML\", \"subformat\": \"3\"}",
+        "{\"area\": \"TM\", \"format\": \"ESRI\\u00ae Shapefile\", \"subformat\": null}",
+        "{\"area\": \"TM\", \"format\": \"GML\", \"subformat\": \"3\"}",
+        "{\"area\": \"TQ\", \"format\": \"ESRI\\u00ae Shapefile\", \"subformat\": null}",
+        "{\"area\": \"TQ\", \"format\": \"GML\", \"subformat\": \"3\"}",
+        "{\"area\": \"TR\", \"format\": \"ESRI\\u00ae Shapefile\", \"subformat\": null}",
+        "{\"area\": \"TR\", \"format\": \"GML\", \"subformat\": \"3\"}",
+        "{\"area\": \"TV\", \"format\": \"ESRI\\u00ae Shapefile\", \"subformat\": null}",
+        "{\"area\": \"TV\", \"format\": \"GML\", \"subformat\": \"3\"}"
+      ]
+    },
+    "LIDS": {
+      "id": "LIDS",
+      "name": "OS Open Linked Identifiers",
+      "version": "2026-08",
+      "category": "Identifiers",
+      "categories": [
+        "addressesAndNames",
+        "buildingsAndInfrastructure",
+        "landAndTerrain",
+        "transportNetworks",
+        "water"
+      ],
+      "dataStructures": [
+        "Identifier"
+      ],
+      "documentationUrl": "https://docs.os.uk/os-downloads/products/buildings-and-infrastructure-portfolio/os-open-linked-identifiers/os-open-linked-identifiers-overview",
+      "declared_formats": [
+        "CSV"
+      ],
+      "download_formats": [
+        "CSV"
+      ],
+      "areas": [
+        "GB"
+      ],
+      "n_downloads": 11,
+      "valid_combos": [
+        "{\"area\": \"GB\", \"format\": \"CSV\", \"subformat\": null}"
+      ]
+    },
+    "OpenNames": {
+      "id": "OpenNames",
+      "name": "OS Open Names",
+      "version": "2026-07",
+      "category": "Lookups",
+      "categories": [
+        "addressesAndNames"
+      ],
+      "dataStructures": [
+        "Vector"
+      ],
+      "documentationUrl": "https://docs.os.uk/os-downloads/products/addresses-and-names-portfolio/os-open-names/os-open-names-overview",
+      "declared_formats": [
+        "CSV",
+        "GML|3",
+        "GeoPackage"
+      ],
+      "download_formats": [
+        "CSV",
+        "GML|3",
+        "GeoPackage"
+      ],
+      "areas": [
+        "GB"
+      ],
+      "n_downloads": 3,
+      "valid_combos": [
+        "{\"area\": \"GB\", \"format\": \"CSV\", \"subformat\": null}",
+        "{\"area\": \"GB\", \"format\": \"GML\", \"subformat\": \"3\"}",
+        "{\"area\": \"GB\", \"format\": \"GeoPackage\", \"subformat\": null}"
+      ]
+    },
+    "OpenRivers": {
+      "id": "OpenRivers",
+      "name": "OS Open Rivers",
+      "version": "2026-04",
+      "category": "Networks",
+      "categories": [
+        "water"
+      ],
+      "dataStructures": [
+        "Vector"
+      ],
+      "documentationUrl": "https://docs.os.uk/os-downloads/products/water-portfolio/os-open-rivers/os-open-rivers-overview",
+      "declared_formats": [
+        "ESRI\u00ae Shapefile",
+        "GML|3",
+        "GeoPackage",
+        "Vector Tiles|(MBTiles)"
+      ],
+      "download_formats": [
+        "ESRI\u00ae Shapefile",
+        "GML|3",
+        "GeoPackage",
+        "Vector Tiles|(MBTiles)"
+      ],
+      "areas": [
+        "GB"
+      ],
+      "n_downloads": 4,
+      "valid_combos": [
+        "{\"area\": \"GB\", \"format\": \"ESRI\\u00ae Shapefile\", \"subformat\": null}",
+        "{\"area\": \"GB\", \"format\": \"GML\", \"subformat\": \"3\"}",
+        "{\"area\": \"GB\", \"format\": \"GeoPackage\", \"subformat\": null}",
+        "{\"area\": \"GB\", \"format\": \"Vector Tiles\", \"subformat\": \"(MBTiles)\"}"
+      ]
+    },
+    "OpenRoads": {
+      "id": "OpenRoads",
+      "name": "OS Open Roads",
+      "version": "2026-04",
+      "category": "Networks",
+      "categories": [
+        "transportNetworks"
+      ],
+      "dataStructures": [
+        "Vector"
+      ],
+      "documentationUrl": "https://docs.os.uk/os-downloads/products/transport-network-portfolio/os-open-roads/os-open-roads-overview",
+      "declared_formats": [
+        "ESRI\u00ae Shapefile",
+        "GML|3",
+        "GeoPackage",
+        "Vector Tiles|(MBTiles)"
+      ],
+      "download_formats": [
+        "ESRI\u00ae Shapefile",
+        "GML|3",
+        "GeoPackage",
+        "Vector Tiles|(MBTiles)"
+      ],
+      "areas": [
+        "GB"
+      ],
+      "n_downloads": 4,
+      "valid_combos": [
+        "{\"area\": \"GB\", \"format\": \"ESRI\\u00ae Shapefile\", \"subformat\": null}",
+        "{\"area\": \"GB\", \"format\": \"GML\", \"subformat\": \"3\"}",
+        "{\"area\": \"GB\", \"format\": \"GeoPackage\", \"subformat\": null}",
+        "{\"area\": \"GB\", \"format\": \"Vector Tiles\", \"subformat\": \"(MBTiles)\"}"
+      ]
+    },
+    "OpenTOID": {
+      "id": "OpenTOID",
+      "name": "OS Open TOID",
+      "version": "2026-08",
+      "category": "Identifiers",
+      "categories": [
+        "buildingsAndInfrastructure",
+        "landAndTerrain",
+        "water"
+      ],
+      "dataStructures": [
+        "Vector"
+      ],
+      "documentationUrl": "https://docs.os.uk/os-downloads/products/buildings-and-infrastructure-portfolio/os-open-toid/os-open-toid-overview",
+      "declared_formats": [
+        "CSV",
+        "GeoPackage"
+      ],
+      "download_formats": [
+        "CSV",
+        "GeoPackage"
+      ],
+      "areas": [
+        "HP",
+        "HT",
+        "HU",
+        "HW",
+        "HX",
+        "HY",
+        "HZ",
+        "NA",
+        "NB",
+        "NC",
+        "ND",
+        "NF",
+        "NG",
+        "NH",
+        "NJ",
+        "NK",
+        "NL",
+        "NM",
+        "NN",
+        "NO",
+        "NR",
+        "NS",
+        "NT",
+        "NU",
+        "NW",
+        "NX",
+        "NY",
+        "NZ",
+        "SD",
+        "SE",
+        "SH",
+        "SJ",
+        "SK",
+        "SM",
+        "SN",
+        "SO",
+        "SP",
+        "SR",
+        "SS",
+        "ST",
+        "SU",
+        "SV",
+        "SW",
+        "SX",
+        "SY",
+        "SZ",
+        "TA",
+        "TF",
+        "TG",
+        "TL",
+        "TM",
+        "TQ",
+        "TR",
+        "TV"
+      ],
+      "n_downloads": 108,
+      "valid_combos": [
+        "{\"area\": \"HP\", \"format\": \"CSV\", \"subformat\": null}",
+        "{\"area\": \"HP\", \"format\": \"GeoPackage\", \"subformat\": null}",
+        "{\"area\": \"HT\", \"format\": \"CSV\", \"subformat\": null}",
+        "{\"area\": \"HT\", \"format\": \"GeoPackage\", \"subformat\": null}",
+        "{\"area\": \"HU\", \"format\": \"CSV\", \"subformat\": null}",
+        "{\"area\": \"HU\", \"format\": \"GeoPackage\", \"subformat\": null}",
+        "{\"area\": \"HW\", \"format\": \"CSV\", \"subformat\": null}",
+        "{\"area\": \"HW\", \"format\": \"GeoPackage\", \"subformat\": null}",
+        "{\"area\": \"HX\", \"format\": \"CSV\", \"subformat\": null}",
+        "{\"area\": \"HX\", \"format\": \"GeoPackage\", \"subformat\": null}",
+        "{\"area\": \"HY\", \"format\": \"CSV\", \"subformat\": null}",
+        "{\"area\": \"HY\", \"format\": \"GeoPackage\", \"subformat\": null}",
+        "{\"area\": \"HZ\", \"format\": \"CSV\", \"subformat\": null}",
+        "{\"area\": \"HZ\", \"format\": \"GeoPackage\", \"subformat\": null}",
+        "{\"area\": \"NA\", \"format\": \"CSV\", \"subformat\": null}",
+        "{\"area\": \"NA\", \"format\": \"GeoPackage\", \"subformat\": null}",
+        "{\"area\": \"NB\", \"format\": \"CSV\", \"subformat\": null}",
+        "{\"area\": \"NB\", \"format\": \"GeoPackage\", \"subformat\": null}",
+        "{\"area\": \"NC\", \"format\": \"CSV\", \"subformat\": null}",
+        "{\"area\": \"NC\", \"format\": \"GeoPackage\", \"subformat\": null}",
+        "{\"area\": \"ND\", \"format\": \"CSV\", \"subformat\": null}",
+        "{\"area\": \"ND\", \"format\": \"GeoPackage\", \"subformat\": null}",
+        "{\"area\": \"NF\", \"format\": \"CSV\", \"subformat\": null}",
+        "{\"area\": \"NF\", \"format\": \"GeoPackage\", \"subformat\": null}",
+        "{\"area\": \"NG\", \"format\": \"CSV\", \"subformat\": null}",
+        "{\"area\": \"NG\", \"format\": \"GeoPackage\", \"subformat\": null}",
+        "{\"area\": \"NH\", \"format\": \"CSV\", \"subformat\": null}",
+        "{\"area\": \"NH\", \"format\": \"GeoPackage\", \"subformat\": null}",
+        "{\"area\": \"NJ\", \"format\": \"CSV\", \"subformat\": null}",
+        "{\"area\": \"NJ\", \"format\": \"GeoPackage\", \"subformat\": null}",
+        "{\"area\": \"NK\", \"format\": \"CSV\", \"subformat\": null}",
+        "{\"area\": \"NK\", \"format\": \"GeoPackage\", \"subformat\": null}",
+        "{\"area\": \"NL\", \"format\": \"CSV\", \"subformat\": null}",
+        "{\"area\": \"NL\", \"format\": \"GeoPackage\", \"subformat\": null}",
+        "{\"area\": \"NM\", \"format\": \"CSV\", \"subformat\": null}",
+        "{\"area\": \"NM\", \"format\": \"GeoPackage\", \"subformat\": null}",
+        "{\"area\": \"NN\", \"format\": \"CSV\", \"subformat\": null}",
+        "{\"area\": \"NN\", \"format\": \"GeoPackage\", \"subformat\": null}",
+        "{\"area\": \"NO\", \"format\": \"CSV\", \"subformat\": null}",
+        "{\"area\": \"NO\", \"format\": \"GeoPackage\", \"subformat\": null}",
+        "{\"area\": \"NR\", \"format\": \"CSV\", \"subformat\": null}",
+        "{\"area\": \"NR\", \"format\": \"GeoPackage\", \"subformat\": null}",
+        "{\"area\": \"NS\", \"format\": \"CSV\", \"subformat\": null}",
+        "{\"area\": \"NS\", \"format\": \"GeoPackage\", \"subformat\": null}",
+        "{\"area\": \"NT\", \"format\": \"CSV\", \"subformat\": null}",
+        "{\"area\": \"NT\", \"format\": \"GeoPackage\", \"subformat\": null}",
+        "{\"area\": \"NU\", \"format\": \"CSV\", \"subformat\": null}",
+        "{\"area\": \"NU\", \"format\": \"GeoPackage\", \"subformat\": null}",
+        "{\"area\": \"NW\", \"format\": \"CSV\", \"subformat\": null}",
+        "{\"area\": \"NW\", \"format\": \"GeoPackage\", \"subformat\": null}",
+        "{\"area\": \"NX\", \"format\": \"CSV\", \"subformat\": null}",
+        "{\"area\": \"NX\", \"format\": \"GeoPackage\", \"subformat\": null}",
+        "{\"area\": \"NY\", \"format\": \"CSV\", \"subformat\": null}",
+        "{\"area\": \"NY\", \"format\": \"GeoPackage\", \"subformat\": null}",
+        "{\"area\": \"NZ\", \"format\": \"CSV\", \"subformat\": null}",
+        "{\"area\": \"NZ\", \"format\": \"GeoPackage\", \"subformat\": null}",
+        "{\"area\": \"SD\", \"format\": \"CSV\", \"subformat\": null}",
+        "{\"area\": \"SD\", \"format\": \"GeoPackage\", \"subformat\": null}",
+        "{\"area\": \"SE\", \"format\": \"CSV\", \"subformat\": null}",
+        "{\"area\": \"SE\", \"format\": \"GeoPackage\", \"subformat\": null}",
+        "{\"area\": \"SH\", \"format\": \"CSV\", \"subformat\": null}",
+        "{\"area\": \"SH\", \"format\": \"GeoPackage\", \"subformat\": null}",
+        "{\"area\": \"SJ\", \"format\": \"CSV\", \"subformat\": null}",
+        "{\"area\": \"SJ\", \"format\": \"GeoPackage\", \"subformat\": null}",
+        "{\"area\": \"SK\", \"format\": \"CSV\", \"subformat\": null}",
+        "{\"area\": \"SK\", \"format\": \"GeoPackage\", \"subformat\": null}",
+        "{\"area\": \"SM\", \"format\": \"CSV\", \"subformat\": null}",
+        "{\"area\": \"SM\", \"format\": \"GeoPackage\", \"subformat\": null}",
+        "{\"area\": \"SN\", \"format\": \"CSV\", \"subformat\": null}",
+        "{\"area\": \"SN\", \"format\": \"GeoPackage\", \"subformat\": null}",
+        "{\"area\": \"SO\", \"format\": \"CSV\", \"subformat\": null}",
+        "{\"area\": \"SO\", \"format\": \"GeoPackage\", \"subformat\": null}",
+        "{\"area\": \"SP\", \"format\": \"CSV\", \"subformat\": null}",
+        "{\"area\": \"SP\", \"format\": \"GeoPackage\", \"subformat\": null}",
+        "{\"area\": \"SR\", \"format\": \"CSV\", \"subformat\": null}",
+        "{\"area\": \"SR\", \"format\": \"GeoPackage\", \"subformat\": null}",
+        "{\"area\": \"SS\", \"format\": \"CSV\", \"subformat\": null}",
+        "{\"area\": \"SS\", \"format\": \"GeoPackage\", \"subformat\": null}",
+        "{\"area\": \"ST\", \"format\": \"CSV\", \"subformat\": null}",
+        "{\"area\": \"ST\", \"format\": \"GeoPackage\", \"subformat\": null}",
+        "{\"area\": \"SU\", \"format\": \"CSV\", \"subformat\": null}",
+        "{\"area\": \"SU\", \"format\": \"GeoPackage\", \"subformat\": null}",
+        "{\"area\": \"SV\", \"format\": \"CSV\", \"subformat\": null}",
+        "{\"area\": \"SV\", \"format\": \"GeoPackage\", \"subformat\": null}",
+        "{\"area\": \"SW\", \"format\": \"CSV\", \"subformat\": null}",
+        "{\"area\": \"SW\", \"format\": \"GeoPackage\", \"subformat\": null}",
+        "{\"area\": \"SX\", \"format\": \"CSV\", \"subformat\": null}",
+        "{\"area\": \"SX\", \"format\": \"GeoPackage\", \"subformat\": null}",
+        "{\"area\": \"SY\", \"format\": \"CSV\", \"subformat\": null}",
+        "{\"area\": \"SY\", \"format\": \"GeoPackage\", \"subformat\": null}",
+        "{\"area\": \"SZ\", \"format\": \"CSV\", \"subformat\": null}",
+        "{\"area\": \"SZ\", \"format\": \"GeoPackage\", \"subformat\": null}",
+        "{\"area\": \"TA\", \"format\": \"CSV\", \"subformat\": null}",
+        "{\"area\": \"TA\", \"format\": \"GeoPackage\", \"subformat\": null}",
+        "{\"area\": \"TF\", \"format\": \"CSV\", \"subformat\": null}",
+        "{\"area\": \"TF\", \"format\": \"GeoPackage\", \"subformat\": null}",
+        "{\"area\": \"TG\", \"format\": \"CSV\", \"subformat\": null}",
+        "{\"area\": \"TG\", \"format\": \"GeoPackage\", \"subformat\": null}",
+        "{\"area\": \"TL\", \"format\": \"CSV\", \"subformat\": null}",
+        "{\"area\": \"TL\", \"format\": \"GeoPackage\", \"subformat\": null}",
+        "{\"area\": \"TM\", \"format\": \"CSV\", \"subformat\": null}",
+        "{\"area\": \"TM\", \"format\": \"GeoPackage\", \"subformat\": null}",
+        "{\"area\": \"TQ\", \"format\": \"CSV\", \"subformat\": null}",
+        "{\"area\": \"TQ\", \"format\": \"GeoPackage\", \"subformat\": null}",
+        "{\"area\": \"TR\", \"format\": \"CSV\", \"subformat\": null}",
+        "{\"area\": \"TR\", \"format\": \"GeoPackage\", \"subformat\": null}",
+        "{\"area\": \"TV\", \"format\": \"CSV\", \"subformat\": null}",
+        "{\"area\": \"TV\", \"format\": \"GeoPackage\", \"subformat\": null}"
+      ]
+    },
+    "OpenUPRN": {
+      "id": "OpenUPRN",
+      "name": "OS Open UPRN",
+      "version": "2026-08",
+      "category": "Identifiers",
+      "categories": [
+        "addressesAndNames"
+      ],
+      "dataStructures": [
+        "Vector"
+      ],
+      "documentationUrl": "https://docs.os.uk/os-downloads/products/addresses-and-names-portfolio/os-open-uprn/os-open-uprn-overview",
+      "declared_formats": [
+        "CSV",
+        "GeoPackage"
+      ],
+      "download_formats": [
+        "CSV",
+        "GeoPackage"
+      ],
+      "areas": [
+        "GB"
+      ],
+      "n_downloads": 2,
+      "valid_combos": [
+        "{\"area\": \"GB\", \"format\": \"CSV\", \"subformat\": null}",
+        "{\"area\": \"GB\", \"format\": \"GeoPackage\", \"subformat\": null}"
+      ]
+    },
+    "OpenUSRN": {
+      "id": "OpenUSRN",
+      "name": "OS Open USRN",
+      "version": "2026-08",
+      "category": "Identifiers",
+      "categories": [
+        "transportNetworks"
+      ],
+      "dataStructures": [
+        "Vector"
+      ],
+      "documentationUrl": "https://docs.os.uk/os-downloads/products/transport-network-portfolio/os-open-usrn/os-open-usrn-overview",
+      "declared_formats": [
+        "GeoPackage"
+      ],
+      "download_formats": [
+        "GeoPackage"
+      ],
+      "areas": [
+        "GB"
+      ],
+      "n_downloads": 1,
+      "valid_combos": [
+        "{\"area\": \"GB\", \"format\": \"GeoPackage\", \"subformat\": null}"
+      ]
+    },
+    "OpenZoomstack": {
+      "id": "OpenZoomstack",
+      "name": "OS Open Zoomstack",
+      "version": "2026-06",
+      "category": "Mapping",
+      "categories": [
+        "mapsAndImagery"
+      ],
+      "dataStructures": [
+        "Vector"
+      ],
+      "documentationUrl": "https://docs.os.uk/os-downloads/products/maps-and-imagery-portfolio/os-open-zoomstack",
+      "declared_formats": [
+        "GeoPackage",
+        "Vector Tiles|(MBTiles)"
+      ],
+      "download_formats": [
+        "GeoPackage",
+        "Vector Tiles|(MBTiles)"
+      ],
+      "areas": [
+        "GB"
+      ],
+      "n_downloads": 2,
+      "valid_combos": [
+        "{\"area\": \"GB\", \"format\": \"GeoPackage\", \"subformat\": null}",
+        "{\"area\": \"GB\", \"format\": \"Vector Tiles\", \"subformat\": \"(MBTiles)\"}"
+      ]
+    },
+    "OpenMapLocal": {
+      "id": "OpenMapLocal",
+      "name": "OS OpenMap - Local",
+      "version": "2026-04",
+      "category": "Mapping",
+      "categories": [
+        "mapsAndImagery"
+      ],
+      "dataStructures": [
+        "Raster",
+        "Vector"
+      ],
+      "documentationUrl": "https://docs.os.uk/os-downloads/products/maps-and-imagery-portfolio/os-openmap-local/os-openmap-local-overview",
+      "declared_formats": [
+        "ESRI\u00ae Shapefile",
+        "GML|3",
+        "GeoTIFF|Full Colour",
+        "GeoPackage"
+      ],
+      "download_formats": [
+        "ESRI\u00ae Shapefile",
+        "GML|3",
+        "GeoPackage",
+        "GeoTIFF|Full Colour"
+      ],
+      "areas": [
+        "GB",
+        "HP",
+        "HT",
+        "HU",
+        "HW",
+        "HX",
+        "HY",
+        "HZ",
+        "NA",
+        "NB",
+        "NC",
+        "ND",
+        "NF",
+        "NG",
+        "NH",
+        "NJ",
+        "NK",
+        "NL",
+        "NM",
+        "NN",
+        "NO",
+        "NR",
+        "NS",
+        "NT",
+        "NU",
+        "NW",
+        "NX",
+        "NY",
+        "NZ",
+        "OV",
+        "SD",
+        "SE",
+        "SH",
+        "SJ",
+        "SK",
+        "SM",
+        "SN",
+        "SO",
+        "SP",
+        "SR",
+        "SS",
+        "ST",
+        "SU",
+        "SV",
+        "SW",
+        "SX",
+        "SY",
+        "SZ",
+        "TA",
+        "TF",
+        "TG",
+        "TL",
+        "TM",
+        "TQ",
+        "TR",
+        "TV"
+      ],
+      "n_downloads": 169,
+      "valid_combos": [
+        "{\"area\": \"GB\", \"format\": \"ESRI\\u00ae Shapefile\", \"subformat\": null}",
+        "{\"area\": \"GB\", \"format\": \"GML\", \"subformat\": \"3\"}",
+        "{\"area\": \"GB\", \"format\": \"GeoPackage\", \"subformat\": null}",
+        "{\"area\": \"GB\", \"format\": \"GeoTIFF\", \"subformat\": \"Full Colour\"}",
+        "{\"area\": \"HP\", \"format\": \"ESRI\\u00ae Shapefile\", \"subformat\": null}",
+        "{\"area\": \"HP\", \"format\": \"GML\", \"subformat\": \"3\"}",
+        "{\"area\": \"HP\", \"format\": \"GeoTIFF\", \"subformat\": \"Full Colour\"}",
+        "{\"area\": \"HT\", \"format\": \"ESRI\\u00ae Shapefile\", \"subformat\": null}",
+        "{\"area\": \"HT\", \"format\": \"GML\", \"subformat\": \"3\"}",
+        "{\"area\": \"HT\", \"format\": \"GeoTIFF\", \"subformat\": \"Full Colour\"}",
+        "{\"area\": \"HU\", \"format\": \"ESRI\\u00ae Shapefile\", \"subformat\": null}",
+        "{\"area\": \"HU\", \"format\": \"GML\", \"subformat\": \"3\"}",
+        "{\"area\": \"HU\", \"format\": \"GeoTIFF\", \"subformat\": \"Full Colour\"}",
+        "{\"area\": \"HW\", \"format\": \"ESRI\\u00ae Shapefile\", \"subformat\": null}",
+        "{\"area\": \"HW\", \"format\": \"GML\", \"subformat\": \"3\"}",
+        "{\"area\": \"HW\", \"format\": \"GeoTIFF\", \"subformat\": \"Full Colour\"}",
+        "{\"area\": \"HX\", \"format\": \"ESRI\\u00ae Shapefile\", \"subformat\": null}",
+        "{\"area\": \"HX\", \"format\": \"GML\", \"subformat\": \"3\"}",
+        "{\"area\": \"HX\", \"format\": \"GeoTIFF\", \"subformat\": \"Full Colour\"}",
+        "{\"area\": \"HY\", \"format\": \"ESRI\\u00ae Shapefile\", \"subformat\": null}",
+        "{\"area\": \"HY\", \"format\": \"GML\", \"subformat\": \"3\"}",
+        "{\"area\": \"HY\", \"format\": \"GeoTIFF\", \"subformat\": \"Full Colour\"}",
+        "{\"area\": \"HZ\", \"format\": \"ESRI\\u00ae Shapefile\", \"subformat\": null}",
+        "{\"area\": \"HZ\", \"format\": \"GML\", \"subformat\": \"3\"}",
+        "{\"area\": \"HZ\", \"format\": \"GeoTIFF\", \"subformat\": \"Full Colour\"}",
+        "{\"area\": \"NA\", \"format\": \"ESRI\\u00ae Shapefile\", \"subformat\": null}",
+        "{\"area\": \"NA\", \"format\": \"GML\", \"subformat\": \"3\"}",
+        "{\"area\": \"NA\", \"format\": \"GeoTIFF\", \"subformat\": \"Full Colour\"}",
+        "{\"area\": \"NB\", \"format\": \"ESRI\\u00ae Shapefile\", \"subformat\": null}",
+        "{\"area\": \"NB\", \"format\": \"GML\", \"subformat\": \"3\"}",
+        "{\"area\": \"NB\", \"format\": \"GeoTIFF\", \"subformat\": \"Full Colour\"}",
+        "{\"area\": \"NC\", \"format\": \"ESRI\\u00ae Shapefile\", \"subformat\": null}",
+        "{\"area\": \"NC\", \"format\": \"GML\", \"subformat\": \"3\"}",
+        "{\"area\": \"NC\", \"format\": \"GeoTIFF\", \"subformat\": \"Full Colour\"}",
+        "{\"area\": \"ND\", \"format\": \"ESRI\\u00ae Shapefile\", \"subformat\": null}",
+        "{\"area\": \"ND\", \"format\": \"GML\", \"subformat\": \"3\"}",
+        "{\"area\": \"ND\", \"format\": \"GeoTIFF\", \"subformat\": \"Full Colour\"}",
+        "{\"area\": \"NF\", \"format\": \"ESRI\\u00ae Shapefile\", \"subformat\": null}",
+        "{\"area\": \"NF\", \"format\": \"GML\", \"subformat\": \"3\"}",
+        "{\"area\": \"NF\", \"format\": \"GeoTIFF\", \"subformat\": \"Full Colour\"}",
+        "{\"area\": \"NG\", \"format\": \"ESRI\\u00ae Shapefile\", \"subformat\": null}",
+        "{\"area\": \"NG\", \"format\": \"GML\", \"subformat\": \"3\"}",
+        "{\"area\": \"NG\", \"format\": \"GeoTIFF\", \"subformat\": \"Full Colour\"}",
+        "{\"area\": \"NH\", \"format\": \"ESRI\\u00ae Shapefile\", \"subformat\": null}",
+        "{\"area\": \"NH\", \"format\": \"GML\", \"subformat\": \"3\"}",
+        "{\"area\": \"NH\", \"format\": \"GeoTIFF\", \"subformat\": \"Full Colour\"}",
+        "{\"area\": \"NJ\", \"format\": \"ESRI\\u00ae Shapefile\", \"subformat\": null}",
+        "{\"area\": \"NJ\", \"format\": \"GML\", \"subformat\": \"3\"}",
+        "{\"area\": \"NJ\", \"format\": \"GeoTIFF\", \"subformat\": \"Full Colour\"}",
+        "{\"area\": \"NK\", \"format\": \"ESRI\\u00ae Shapefile\", \"subformat\": null}",
+        "{\"area\": \"NK\", \"format\": \"GML\", \"subformat\": \"3\"}",
+        "{\"area\": \"NK\", \"format\": \"GeoTIFF\", \"subformat\": \"Full Colour\"}",
+        "{\"area\": \"NL\", \"format\": \"ESRI\\u00ae Shapefile\", \"subformat\": null}",
+        "{\"area\": \"NL\", \"format\": \"GML\", \"subformat\": \"3\"}",
+        "{\"area\": \"NL\", \"format\": \"GeoTIFF\", \"subformat\": \"Full Colour\"}",
+        "{\"area\": \"NM\", \"format\": \"ESRI\\u00ae Shapefile\", \"subformat\": null}",
+        "{\"area\": \"NM\", \"format\": \"GML\", \"subformat\": \"3\"}",
+        "{\"area\": \"NM\", \"format\": \"GeoTIFF\", \"subformat\": \"Full Colour\"}",
+        "{\"area\": \"NN\", \"format\": \"ESRI\\u00ae Shapefile\", \"subformat\": null}",
+        "{\"area\": \"NN\", \"format\": \"GML\", \"subformat\": \"3\"}",
+        "{\"area\": \"NN\", \"format\": \"GeoTIFF\", \"subformat\": \"Full Colour\"}",
+        "{\"area\": \"NO\", \"format\": \"ESRI\\u00ae Shapefile\", \"subformat\": null}",
+        "{\"area\": \"NO\", \"format\": \"GML\", \"subformat\": \"3\"}",
+        "{\"area\": \"NO\", \"format\": \"GeoTIFF\", \"subformat\": \"Full Colour\"}",
+        "{\"area\": \"NR\", \"format\": \"ESRI\\u00ae Shapefile\", \"subformat\": null}",
+        "{\"area\": \"NR\", \"format\": \"GML\", \"subformat\": \"3\"}",
+        "{\"area\": \"NR\", \"format\": \"GeoTIFF\", \"subformat\": \"Full Colour\"}",
+        "{\"area\": \"NS\", \"format\": \"ESRI\\u00ae Shapefile\", \"subformat\": null}",
+        "{\"area\": \"NS\", \"format\": \"GML\", \"subformat\": \"3\"}",
+        "{\"area\": \"NS\", \"format\": \"GeoTIFF\", \"subformat\": \"Full Colour\"}",
+        "{\"area\": \"NT\", \"format\": \"ESRI\\u00ae Shapefile\", \"subformat\": null}",
+        "{\"area\": \"NT\", \"format\": \"GML\", \"subformat\": \"3\"}",
+        "{\"area\": \"NT\", \"format\": \"GeoTIFF\", \"subformat\": \"Full Colour\"}",
+        "{\"area\": \"NU\", \"format\": \"ESRI\\u00ae Shapefile\", \"subformat\": null}",
+        "{\"area\": \"NU\", \"format\": \"GML\", \"subformat\": \"3\"}",
+        "{\"area\": \"NU\", \"format\": \"GeoTIFF\", \"subformat\": \"Full Colour\"}",
+        "{\"area\": \"NW\", \"format\": \"ESRI\\u00ae Shapefile\", \"subformat\": null}",
+        "{\"area\": \"NW\", \"format\": \"GML\", \"subformat\": \"3\"}",
+        "{\"area\": \"NW\", \"format\": \"GeoTIFF\", \"subformat\": \"Full Colour\"}",
+        "{\"area\": \"NX\", \"format\": \"ESRI\\u00ae Shapefile\", \"subformat\": null}",
+        "{\"area\": \"NX\", \"format\": \"GML\", \"subformat\": \"3\"}",
+        "{\"area\": \"NX\", \"format\": \"GeoTIFF\", \"subformat\": \"Full Colour\"}",
+        "{\"area\": \"NY\", \"format\": \"ESRI\\u00ae Shapefile\", \"subformat\": null}",
+        "{\"area\": \"NY\", \"format\": \"GML\", \"subformat\": \"3\"}",
+        "{\"area\": \"NY\", \"format\": \"GeoTIFF\", \"subformat\": \"Full Colour\"}",
+        "{\"area\": \"NZ\", \"format\": \"ESRI\\u00ae Shapefile\", \"subformat\": null}",
+        "{\"area\": \"NZ\", \"format\": \"GML\", \"subformat\": \"3\"}",
+        "{\"area\": \"NZ\", \"format\": \"GeoTIFF\", \"subformat\": \"Full Colour\"}",
+        "{\"area\": \"OV\", \"format\": \"ESRI\\u00ae Shapefile\", \"subformat\": null}",
+        "{\"area\": \"OV\", \"format\": \"GML\", \"subformat\": \"3\"}",
+        "{\"area\": \"OV\", \"format\": \"GeoTIFF\", \"subformat\": \"Full Colour\"}",
+        "{\"area\": \"SD\", \"format\": \"ESRI\\u00ae Shapefile\", \"subformat\": null}",
+        "{\"area\": \"SD\", \"format\": \"GML\", \"subformat\": \"3\"}",
+        "{\"area\": \"SD\", \"format\": \"GeoTIFF\", \"subformat\": \"Full Colour\"}",
+        "{\"area\": \"SE\", \"format\": \"ESRI\\u00ae Shapefile\", \"subformat\": null}",
+        "{\"area\": \"SE\", \"format\": \"GML\", \"subformat\": \"3\"}",
+        "{\"area\": \"SE\", \"format\": \"GeoTIFF\", \"subformat\": \"Full Colour\"}",
+        "{\"area\": \"SH\", \"format\": \"ESRI\\u00ae Shapefile\", \"subformat\": null}",
+        "{\"area\": \"SH\", \"format\": \"GML\", \"subformat\": \"3\"}",
+        "{\"area\": \"SH\", \"format\": \"GeoTIFF\", \"subformat\": \"Full Colour\"}",
+        "{\"area\": \"SJ\", \"format\": \"ESRI\\u00ae Shapefile\", \"subformat\": null}",
+        "{\"area\": \"SJ\", \"format\": \"GML\", \"subformat\": \"3\"}",
+        "{\"area\": \"SJ\", \"format\": \"GeoTIFF\", \"subformat\": \"Full Colour\"}",
+        "{\"area\": \"SK\", \"format\": \"ESRI\\u00ae Shapefile\", \"subformat\": null}",
+        "{\"area\": \"SK\", \"format\": \"GML\", \"subformat\": \"3\"}",
+        "{\"area\": \"SK\", \"format\": \"GeoTIFF\", \"subformat\": \"Full Colour\"}",
+        "{\"area\": \"SM\", \"format\": \"ESRI\\u00ae Shapefile\", \"subformat\": null}",
+        "{\"area\": \"SM\", \"format\": \"GML\", \"subformat\": \"3\"}",
+        "{\"area\": \"SM\", \"format\": \"GeoTIFF\", \"subformat\": \"Full Colour\"}",
+        "{\"area\": \"SN\", \"format\": \"ESRI\\u00ae Shapefile\", \"subformat\": null}",
+        "{\"area\": \"SN\", \"format\": \"GML\", \"subformat\": \"3\"}",
+        "{\"area\": \"SN\", \"format\": \"GeoTIFF\", \"subformat\": \"Full Colour\"}",
+        "{\"area\": \"SO\", \"format\": \"ESRI\\u00ae Shapefile\", \"subformat\": null}",
+        "{\"area\": \"SO\", \"format\": \"GML\", \"subformat\": \"3\"}",
+        "{\"area\": \"SO\", \"format\": \"GeoTIFF\", \"subformat\": \"Full Colour\"}",
+        "{\"area\": \"SP\", \"format\": \"ESRI\\u00ae Shapefile\", \"subformat\": null}",
+        "{\"area\": \"SP\", \"format\": \"GML\", \"subformat\": \"3\"}",
+        "{\"area\": \"SP\", \"format\": \"GeoTIFF\", \"subformat\": \"Full Colour\"}",
+        "{\"area\": \"SR\", \"format\": \"ESRI\\u00ae Shapefile\", \"subformat\": null}",
+        "{\"area\": \"SR\", \"format\": \"GML\", \"subformat\": \"3\"}",
+        "{\"area\": \"SR\", \"format\": \"GeoTIFF\", \"subformat\": \"Full Colour\"}",
+        "{\"area\": \"SS\", \"format\": \"ESRI\\u00ae Shapefile\", \"subformat\": null}",
+        "{\"area\": \"SS\", \"format\": \"GML\", \"subformat\": \"3\"}",
+        "{\"area\": \"SS\", \"format\": \"GeoTIFF\", \"subformat\": \"Full Colour\"}",
+        "{\"area\": \"ST\", \"format\": \"ESRI\\u00ae Shapefile\", \"subformat\": null}",
+        "{\"area\": \"ST\", \"format\": \"GML\", \"subformat\": \"3\"}",
+        "{\"area\": \"ST\", \"format\": \"GeoTIFF\", \"subformat\": \"Full Colour\"}",
+        "{\"area\": \"SU\", \"format\": \"ESRI\\u00ae Shapefile\", \"subformat\": null}",
+        "{\"area\": \"SU\", \"format\": \"GML\", \"subformat\": \"3\"}",
+        "{\"area\": \"SU\", \"format\": \"GeoTIFF\", \"subformat\": \"Full Colour\"}",
+        "{\"area\": \"SV\", \"format\": \"ESRI\\u00ae Shapefile\", \"subformat\": null}",
+        "{\"area\": \"SV\", \"format\": \"GML\", \"subformat\": \"3\"}",
+        "{\"area\": \"SV\", \"format\": \"GeoTIFF\", \"subformat\": \"Full Colour\"}",
+        "{\"area\": \"SW\", \"format\": \"ESRI\\u00ae Shapefile\", \"subformat\": null}",
+        "{\"area\": \"SW\", \"format\": \"GML\", \"subformat\": \"3\"}",
+        "{\"area\": \"SW\", \"format\": \"GeoTIFF\", \"subformat\": \"Full Colour\"}",
+        "{\"area\": \"SX\", \"format\": \"ESRI\\u00ae Shapefile\", \"subformat\": null}",
+        "{\"area\": \"SX\", \"format\": \"GML\", \"subformat\": \"3\"}",
+        "{\"area\": \"SX\", \"format\": \"GeoTIFF\", \"subformat\": \"Full Colour\"}",
+        "{\"area\": \"SY\", \"format\": \"ESRI\\u00ae Shapefile\", \"subformat\": null}",
+        "{\"area\": \"SY\", \"format\": \"GML\", \"subformat\": \"3\"}",
+        "{\"area\": \"SY\", \"format\": \"GeoTIFF\", \"subformat\": \"Full Colour\"}",
+        "{\"area\": \"SZ\", \"format\": \"ESRI\\u00ae Shapefile\", \"subformat\": null}",
+        "{\"area\": \"SZ\", \"format\": \"GML\", \"subformat\": \"3\"}",
+        "{\"area\": \"SZ\", \"format\": \"GeoTIFF\", \"subformat\": \"Full Colour\"}",
+        "{\"area\": \"TA\", \"format\": \"ESRI\\u00ae Shapefile\", \"subformat\": null}",
+        "{\"area\": \"TA\", \"format\": \"GML\", \"subformat\": \"3\"}",
+        "{\"area\": \"TA\", \"format\": \"GeoTIFF\", \"subformat\": \"Full Colour\"}",
+        "{\"area\": \"TF\", \"format\": \"ESRI\\u00ae Shapefile\", \"subformat\": null}",
+        "{\"area\": \"TF\", \"format\": \"GML\", \"subformat\": \"3\"}",
+        "{\"area\": \"TF\", \"format\": \"GeoTIFF\", \"subformat\": \"Full Colour\"}",
+        "{\"area\": \"TG\", \"format\": \"ESRI\\u00ae Shapefile\", \"subformat\": null}",
+        "{\"area\": \"TG\", \"format\": \"GML\", \"subformat\": \"3\"}",
+        "{\"area\": \"TG\", \"format\": \"GeoTIFF\", \"subformat\": \"Full Colour\"}",
+        "{\"area\": \"TL\", \"format\": \"ESRI\\u00ae Shapefile\", \"subformat\": null}",
+        "{\"area\": \"TL\", \"format\": \"GML\", \"subformat\": \"3\"}",
+        "{\"area\": \"TL\", \"format\": \"GeoTIFF\", \"subformat\": \"Full Colour\"}",
+        "{\"area\": \"TM\", \"format\": \"ESRI\\u00ae Shapefile\", \"subformat\": null}",
+        "{\"area\": \"TM\", \"format\": \"GML\", \"subformat\": \"3\"}",
+        "{\"area\": \"TM\", \"format\": \"GeoTIFF\", \"subformat\": \"Full Colour\"}",
+        "{\"area\": \"TQ\", \"format\": \"ESRI\\u00ae Shapefile\", \"subformat\": null}",
+        "{\"area\": \"TQ\", \"format\": \"GML\", \"subformat\": \"3\"}",
+        "{\"area\": \"TQ\", \"format\": \"GeoTIFF\", \"subformat\": \"Full Colour\"}",
+        "{\"area\": \"TR\", \"format\": \"ESRI\\u00ae Shapefile\", \"subformat\": null}",
+        "{\"area\": \"TR\", \"format\": \"GML\", \"subformat\": \"3\"}",
+        "{\"area\": \"TR\", \"format\": \"GeoTIFF\", \"subformat\": \"Full Colour\"}",
+        "{\"area\": \"TV\", \"format\": \"ESRI\\u00ae Shapefile\", \"subformat\": null}",
+        "{\"area\": \"TV\", \"format\": \"GML\", \"subformat\": \"3\"}",
+        "{\"area\": \"TV\", \"format\": \"GeoTIFF\", \"subformat\": \"Full Colour\"}"
+      ]
+    },
+    "Terrain50": {
+      "id": "Terrain50",
+      "name": "OS Terrain\u00ae 50",
+      "version": "2026-07",
+      "category": "Heights",
+      "categories": [
+        "landAndTerrain"
+      ],
+      "dataStructures": [
+        "Vector"
+      ],
+      "documentationUrl": "https://docs.os.uk/os-downloads/products/land-and-terrain-portfolio/os-terrain-50/os-terrain-50-overview",
+      "declared_formats": [
+        "ASCII Grid and GML (Grid)",
+        "ESRI\u00ae Shapefile|(Contours)",
+        "GeoPackage",
+        "GML|(Contours)",
+        "Vector Tiles|(MBTiles)"
+      ],
+      "download_formats": [
+        "ASCII Grid and GML (Grid)",
+        "ESRI\u00ae Shapefile|(Contours)",
+        "GML|(Contours)",
+        "GeoPackage",
+        "Vector Tiles|(MBTiles)"
+      ],
+      "areas": [
+        "GB"
+      ],
+      "n_downloads": 5,
+      "valid_combos": [
+        "{\"area\": \"GB\", \"format\": \"ASCII Grid and GML (Grid)\", \"subformat\": null}",
+        "{\"area\": \"GB\", \"format\": \"ESRI\\u00ae Shapefile\", \"subformat\": \"(Contours)\"}",
+        "{\"area\": \"GB\", \"format\": \"GML\", \"subformat\": \"(Contours)\"}",
+        "{\"area\": \"GB\", \"format\": \"GeoPackage\", \"subformat\": null}",
+        "{\"area\": \"GB\", \"format\": \"Vector Tiles\", \"subformat\": \"(MBTiles)\"}"
+      ]
+    },
+    "VectorMapDistrict": {
+      "id": "VectorMapDistrict",
+      "name": "OS VectorMap\u00ae District",
+      "version": "2026-05",
+      "category": "Mapping",
+      "categories": [
+        "mapsAndImagery"
+      ],
+      "dataStructures": [
+        "Vector",
+        "Raster"
+      ],
+      "documentationUrl": "https://docs.os.uk/os-downloads/products/maps-and-imagery-portfolio/os-vectormap-district/os-vectormap-district-overview",
+      "declared_formats": [
+        "ESRI\u00ae Shapefile",
+        "GeoTIFF|Backdrop",
+        "GeoTIFF|Full Colour",
+        "GML|3.2",
+        "GeoPackage"
+      ],
+      "download_formats": [
+        "ESRI\u00ae Shapefile",
+        "GML|3.2",
+        "GeoPackage",
+        "GeoTIFF|Backdrop",
+        "GeoTIFF|Full Colour"
+      ],
+      "areas": [
+        "GB",
+        "HP",
+        "HT",
+        "HU",
+        "HW",
+        "HX",
+        "HY",
+        "HZ",
+        "NA",
+        "NB",
+        "NC",
+        "ND",
+        "NF",
+        "NG",
+        "NH",
+        "NJ",
+        "NK",
+        "NL",
+        "NM",
+        "NN",
+        "NO",
+        "NR",
+        "NS",
+        "NT",
+        "NU",
+        "NW",
+        "NX",
+        "NY",
+        "NZ",
+        "OV",
+        "SD",
+        "SE",
+        "SH",
+        "SJ",
+        "SK",
+        "SM",
+        "SN",
+        "SO",
+        "SP",
+        "SR",
+        "SS",
+        "ST",
+        "SU",
+        "SV",
+        "SW",
+        "SX",
+        "SY",
+        "SZ",
+        "TA",
+        "TF",
+        "TG",
+        "TL",
+        "TM",
+        "TQ",
+        "TR",
+        "TV"
+      ],
+      "n_downloads": 225,
+      "valid_combos": [
+        "{\"area\": \"GB\", \"format\": \"ESRI\\u00ae Shapefile\", \"subformat\": null}",
+        "{\"area\": \"GB\", \"format\": \"GML\", \"subformat\": \"3.2\"}",
+        "{\"area\": \"GB\", \"format\": \"GeoPackage\", \"subformat\": null}",
+        "{\"area\": \"GB\", \"format\": \"GeoTIFF\", \"subformat\": \"Backdrop\"}",
+        "{\"area\": \"GB\", \"format\": \"GeoTIFF\", \"subformat\": \"Full Colour\"}",
+        "{\"area\": \"HP\", \"format\": \"ESRI\\u00ae Shapefile\", \"subformat\": null}",
+        "{\"area\": \"HP\", \"format\": \"GML\", \"subformat\": \"3.2\"}",
+        "{\"area\": \"HP\", \"format\": \"GeoTIFF\", \"subformat\": \"Backdrop\"}",
+        "{\"area\": \"HP\", \"format\": \"GeoTIFF\", \"subformat\": \"Full Colour\"}",
+        "{\"area\": \"HT\", \"format\": \"ESRI\\u00ae Shapefile\", \"subformat\": null}",
+        "{\"area\": \"HT\", \"format\": \"GML\", \"subformat\": \"3.2\"}",
+        "{\"area\": \"HT\", \"format\": \"GeoTIFF\", \"subformat\": \"Backdrop\"}",
+        "{\"area\": \"HT\", \"format\": \"GeoTIFF\", \"subformat\": \"Full Colour\"}",
+        "{\"area\": \"HU\", \"format\": \"ESRI\\u00ae Shapefile\", \"subformat\": null}",
+        "{\"area\": \"HU\", \"format\": \"GML\", \"subformat\": \"3.2\"}",
+        "{\"area\": \"HU\", \"format\": \"GeoTIFF\", \"subformat\": \"Backdrop\"}",
+        "{\"area\": \"HU\", \"format\": \"GeoTIFF\", \"subformat\": \"Full Colour\"}",
+        "{\"area\": \"HW\", \"format\": \"ESRI\\u00ae Shapefile\", \"subformat\": null}",
+        "{\"area\": \"HW\", \"format\": \"GML\", \"subformat\": \"3.2\"}",
+        "{\"area\": \"HW\", \"format\": \"GeoTIFF\", \"subformat\": \"Backdrop\"}",
+        "{\"area\": \"HW\", \"format\": \"GeoTIFF\", \"subformat\": \"Full Colour\"}",
+        "{\"area\": \"HX\", \"format\": \"ESRI\\u00ae Shapefile\", \"subformat\": null}",
+        "{\"area\": \"HX\", \"format\": \"GML\", \"subformat\": \"3.2\"}",
+        "{\"area\": \"HX\", \"format\": \"GeoTIFF\", \"subformat\": \"Backdrop\"}",
+        "{\"area\": \"HX\", \"format\": \"GeoTIFF\", \"subformat\": \"Full Colour\"}",
+        "{\"area\": \"HY\", \"format\": \"ESRI\\u00ae Shapefile\", \"subformat\": null}",
+        "{\"area\": \"HY\", \"format\": \"GML\", \"subformat\": \"3.2\"}",
+        "{\"area\": \"HY\", \"format\": \"GeoTIFF\", \"subformat\": \"Backdrop\"}",
+        "{\"area\": \"HY\", \"format\": \"GeoTIFF\", \"subformat\": \"Full Colour\"}",
+        "{\"area\": \"HZ\", \"format\": \"ESRI\\u00ae Shapefile\", \"subformat\": null}",
+        "{\"area\": \"HZ\", \"format\": \"GML\", \"subformat\": \"3.2\"}",
+        "{\"area\": \"HZ\", \"format\": \"GeoTIFF\", \"subformat\": \"Backdrop\"}",
+        "{\"area\": \"HZ\", \"format\": \"GeoTIFF\", \"subformat\": \"Full Colour\"}",
+        "{\"area\": \"NA\", \"format\": \"ESRI\\u00ae Shapefile\", \"subformat\": null}",
+        "{\"area\": \"NA\", \"format\": \"GML\", \"subformat\": \"3.2\"}",
+        "{\"area\": \"NA\", \"format\": \"GeoTIFF\", \"subformat\": \"Backdrop\"}",
+        "{\"area\": \"NA\", \"format\": \"GeoTIFF\", \"subformat\": \"Full Colour\"}",
+        "{\"area\": \"NB\", \"format\": \"ESRI\\u00ae Shapefile\", \"subformat\": null}",
+        "{\"area\": \"NB\", \"format\": \"GML\", \"subformat\": \"3.2\"}",
+        "{\"area\": \"NB\", \"format\": \"GeoTIFF\", \"subformat\": \"Backdrop\"}",
+        "{\"area\": \"NB\", \"format\": \"GeoTIFF\", \"subformat\": \"Full Colour\"}",
+        "{\"area\": \"NC\", \"format\": \"ESRI\\u00ae Shapefile\", \"subformat\": null}",
+        "{\"area\": \"NC\", \"format\": \"GML\", \"subformat\": \"3.2\"}",
+        "{\"area\": \"NC\", \"format\": \"GeoTIFF\", \"subformat\": \"Backdrop\"}",
+        "{\"area\": \"NC\", \"format\": \"GeoTIFF\", \"subformat\": \"Full Colour\"}",
+        "{\"area\": \"ND\", \"format\": \"ESRI\\u00ae Shapefile\", \"subformat\": null}",
+        "{\"area\": \"ND\", \"format\": \"GML\", \"subformat\": \"3.2\"}",
+        "{\"area\": \"ND\", \"format\": \"GeoTIFF\", \"subformat\": \"Backdrop\"}",
+        "{\"area\": \"ND\", \"format\": \"GeoTIFF\", \"subformat\": \"Full Colour\"}",
+        "{\"area\": \"NF\", \"format\": \"ESRI\\u00ae Shapefile\", \"subformat\": null}",
+        "{\"area\": \"NF\", \"format\": \"GML\", \"subformat\": \"3.2\"}",
+        "{\"area\": \"NF\", \"format\": \"GeoTIFF\", \"subformat\": \"Backdrop\"}",
+        "{\"area\": \"NF\", \"format\": \"GeoTIFF\", \"subformat\": \"Full Colour\"}",
+        "{\"area\": \"NG\", \"format\": \"ESRI\\u00ae Shapefile\", \"subformat\": null}",
+        "{\"area\": \"NG\", \"format\": \"GML\", \"subformat\": \"3.2\"}",
+        "{\"area\": \"NG\", \"format\": \"GeoTIFF\", \"subformat\": \"Backdrop\"}",
+        "{\"area\": \"NG\", \"format\": \"GeoTIFF\", \"subformat\": \"Full Colour\"}",
+        "{\"area\": \"NH\", \"format\": \"ESRI\\u00ae Shapefile\", \"subformat\": null}",
+        "{\"area\": \"NH\", \"format\": \"GML\", \"subformat\": \"3.2\"}",
+        "{\"area\": \"NH\", \"format\": \"GeoTIFF\", \"subformat\": \"Backdrop\"}",
+        "{\"area\": \"NH\", \"format\": \"GeoTIFF\", \"subformat\": \"Full Colour\"}",
+        "{\"area\": \"NJ\", \"format\": \"ESRI\\u00ae Shapefile\", \"subformat\": null}",
+        "{\"area\": \"NJ\", \"format\": \"GML\", \"subformat\": \"3.2\"}",
+        "{\"area\": \"NJ\", \"format\": \"GeoTIFF\", \"subformat\": \"Backdrop\"}",
+        "{\"area\": \"NJ\", \"format\": \"GeoTIFF\", \"subformat\": \"Full Colour\"}",
+        "{\"area\": \"NK\", \"format\": \"ESRI\\u00ae Shapefile\", \"subformat\": null}",
+        "{\"area\": \"NK\", \"format\": \"GML\", \"subformat\": \"3.2\"}",
+        "{\"area\": \"NK\", \"format\": \"GeoTIFF\", \"subformat\": \"Backdrop\"}",
+        "{\"area\": \"NK\", \"format\": \"GeoTIFF\", \"subformat\": \"Full Colour\"}",
+        "{\"area\": \"NL\", \"format\": \"ESRI\\u00ae Shapefile\", \"subformat\": null}",
+        "{\"area\": \"NL\", \"format\": \"GML\", \"subformat\": \"3.2\"}",
+        "{\"area\": \"NL\", \"format\": \"GeoTIFF\", \"subformat\": \"Backdrop\"}",
+        "{\"area\": \"NL\", \"format\": \"GeoTIFF\", \"subformat\": \"Full Colour\"}",
+        "{\"area\": \"NM\", \"format\": \"ESRI\\u00ae Shapefile\", \"subformat\": null}",
+        "{\"area\": \"NM\", \"format\": \"GML\", \"subformat\": \"3.2\"}",
+        "{\"area\": \"NM\", \"format\": \"GeoTIFF\", \"subformat\": \"Backdrop\"}",
+        "{\"area\": \"NM\", \"format\": \"GeoTIFF\", \"subformat\": \"Full Colour\"}",
+        "{\"area\": \"NN\", \"format\": \"ESRI\\u00ae Shapefile\", \"subformat\": null}",
+        "{\"area\": \"NN\", \"format\": \"GML\", \"subformat\": \"3.2\"}",
+        "{\"area\": \"NN\", \"format\": \"GeoTIFF\", \"subformat\": \"Backdrop\"}",
+        "{\"area\": \"NN\", \"format\": \"GeoTIFF\", \"subformat\": \"Full Colour\"}",
+        "{\"area\": \"NO\", \"format\": \"ESRI\\u00ae Shapefile\", \"subformat\": null}",
+        "{\"area\": \"NO\", \"format\": \"GML\", \"subformat\": \"3.2\"}",
+        "{\"area\": \"NO\", \"format\": \"GeoTIFF\", \"subformat\": \"Backdrop\"}",
+        "{\"area\": \"NO\", \"format\": \"GeoTIFF\", \"subformat\": \"Full Colour\"}",
+        "{\"area\": \"NR\", \"format\": \"ESRI\\u00ae Shapefile\", \"subformat\": null}",
+        "{\"area\": \"NR\", \"format\": \"GML\", \"subformat\": \"3.2\"}",
+        "{\"area\": \"NR\", \"format\": \"GeoTIFF\", \"subformat\": \"Backdrop\"}",
+        "{\"area\": \"NR\", \"format\": \"GeoTIFF\", \"subformat\": \"Full Colour\"}",
+        "{\"area\": \"NS\", \"format\": \"ESRI\\u00ae Shapefile\", \"subformat\": null}",
+        "{\"area\": \"NS\", \"format\": \"GML\", \"subformat\": \"3.2\"}",
+        "{\"area\": \"NS\", \"format\": \"GeoTIFF\", \"subformat\": \"Backdrop\"}",
+        "{\"area\": \"NS\", \"format\": \"GeoTIFF\", \"subformat\": \"Full Colour\"}",
+        "{\"area\": \"NT\", \"format\": \"ESRI\\u00ae Shapefile\", \"subformat\": null}",
+        "{\"area\": \"NT\", \"format\": \"GML\", \"subformat\": \"3.2\"}",
+        "{\"area\": \"NT\", \"format\": \"GeoTIFF\", \"subformat\": \"Backdrop\"}",
+        "{\"area\": \"NT\", \"format\": \"GeoTIFF\", \"subformat\": \"Full Colour\"}",
+        "{\"area\": \"NU\", \"format\": \"ESRI\\u00ae Shapefile\", \"subformat\": null}",
+        "{\"area\": \"NU\", \"format\": \"GML\", \"subformat\": \"3.2\"}",
+        "{\"area\": \"NU\", \"format\": \"GeoTIFF\", \"subformat\": \"Backdrop\"}",
+        "{\"area\": \"NU\", \"format\": \"GeoTIFF\", \"subformat\": \"Full Colour\"}",
+        "{\"area\": \"NW\", \"format\": \"ESRI\\u00ae Shapefile\", \"subformat\": null}",
+        "{\"area\": \"NW\", \"format\": \"GML\", \"subformat\": \"3.2\"}",
+        "{\"area\": \"NW\", \"format\": \"GeoTIFF\", \"subformat\": \"Backdrop\"}",
+        "{\"area\": \"NW\", \"format\": \"GeoTIFF\", \"subformat\": \"Full Colour\"}",
+        "{\"area\": \"NX\", \"format\": \"ESRI\\u00ae Shapefile\", \"subformat\": null}",
+        "{\"area\": \"NX\", \"format\": \"GML\", \"subformat\": \"3.2\"}",
+        "{\"area\": \"NX\", \"format\": \"GeoTIFF\", \"subformat\": \"Backdrop\"}",
+        "{\"area\": \"NX\", \"format\": \"GeoTIFF\", \"subformat\": \"Full Colour\"}",
+        "{\"area\": \"NY\", \"format\": \"ESRI\\u00ae Shapefile\", \"subformat\": null}",
+        "{\"area\": \"NY\", \"format\": \"GML\", \"subformat\": \"3.2\"}",
+        "{\"area\": \"NY\", \"format\": \"GeoTIFF\", \"subformat\": \"Backdrop\"}",
+        "{\"area\": \"NY\", \"format\": \"GeoTIFF\", \"subformat\": \"Full Colour\"}",
+        "{\"area\": \"NZ\", \"format\": \"ESRI\\u00ae Shapefile\", \"subformat\": null}",
+        "{\"area\": \"NZ\", \"format\": \"GML\", \"subformat\": \"3.2\"}",
+        "{\"area\": \"NZ\", \"format\": \"GeoTIFF\", \"subformat\": \"Backdrop\"}",
+        "{\"area\": \"NZ\", \"format\": \"GeoTIFF\", \"subformat\": \"Full Colour\"}",
+        "{\"area\": \"OV\", \"format\": \"ESRI\\u00ae Shapefile\", \"subformat\": null}",
+        "{\"area\": \"OV\", \"format\": \"GML\", \"subformat\": \"3.2\"}",
+        "{\"area\": \"OV\", \"format\": \"GeoTIFF\", \"subformat\": \"Backdrop\"}",
+        "{\"area\": \"OV\", \"format\": \"GeoTIFF\", \"subformat\": \"Full Colour\"}",
+        "{\"area\": \"SD\", \"format\": \"ESRI\\u00ae Shapefile\", \"subformat\": null}",
+        "{\"area\": \"SD\", \"format\": \"GML\", \"subformat\": \"3.2\"}",
+        "{\"area\": \"SD\", \"format\": \"GeoTIFF\", \"subformat\": \"Backdrop\"}",
+        "{\"area\": \"SD\", \"format\": \"GeoTIFF\", \"subformat\": \"Full Colour\"}",
+        "{\"area\": \"SE\", \"format\": \"ESRI\\u00ae Shapefile\", \"subformat\": null}",
+        "{\"area\": \"SE\", \"format\": \"GML\", \"subformat\": \"3.2\"}",
+        "{\"area\": \"SE\", \"format\": \"GeoTIFF\", \"subformat\": \"Backdrop\"}",
+        "{\"area\": \"SE\", \"format\": \"GeoTIFF\", \"subformat\": \"Full Colour\"}",
+        "{\"area\": \"SH\", \"format\": \"ESRI\\u00ae Shapefile\", \"subformat\": null}",
+        "{\"area\": \"SH\", \"format\": \"GML\", \"subformat\": \"3.2\"}",
+        "{\"area\": \"SH\", \"format\": \"GeoTIFF\", \"subformat\": \"Backdrop\"}",
+        "{\"area\": \"SH\", \"format\": \"GeoTIFF\", \"subformat\": \"Full Colour\"}",
+        "{\"area\": \"SJ\", \"format\": \"ESRI\\u00ae Shapefile\", \"subformat\": null}",
+        "{\"area\": \"SJ\", \"format\": \"GML\", \"subformat\": \"3.2\"}",
+        "{\"area\": \"SJ\", \"format\": \"GeoTIFF\", \"subformat\": \"Backdrop\"}",
+        "{\"area\": \"SJ\", \"format\": \"GeoTIFF\", \"subformat\": \"Full Colour\"}",
+        "{\"area\": \"SK\", \"format\": \"ESRI\\u00ae Shapefile\", \"subformat\": null}",
+        "{\"area\": \"SK\", \"format\": \"GML\", \"subformat\": \"3.2\"}",
+        "{\"area\": \"SK\", \"format\": \"GeoTIFF\", \"subformat\": \"Backdrop\"}",
+        "{\"area\": \"SK\", \"format\": \"GeoTIFF\", \"subformat\": \"Full Colour\"}",
+        "{\"area\": \"SM\", \"format\": \"ESRI\\u00ae Shapefile\", \"subformat\": null}",
+        "{\"area\": \"SM\", \"format\": \"GML\", \"subformat\": \"3.2\"}",
+        "{\"area\": \"SM\", \"format\": \"GeoTIFF\", \"subformat\": \"Backdrop\"}",
+        "{\"area\": \"SM\", \"format\": \"GeoTIFF\", \"subformat\": \"Full Colour\"}",
+        "{\"area\": \"SN\", \"format\": \"ESRI\\u00ae Shapefile\", \"subformat\": null}",
+        "{\"area\": \"SN\", \"format\": \"GML\", \"subformat\": \"3.2\"}",
+        "{\"area\": \"SN\", \"format\": \"GeoTIFF\", \"subformat\": \"Backdrop\"}",
+        "{\"area\": \"SN\", \"format\": \"GeoTIFF\", \"subformat\": \"Full Colour\"}",
+        "{\"area\": \"SO\", \"format\": \"ESRI\\u00ae Shapefile\", \"subformat\": null}",
+        "{\"area\": \"SO\", \"format\": \"GML\", \"subformat\": \"3.2\"}",
+        "{\"area\": \"SO\", \"format\": \"GeoTIFF\", \"subformat\": \"Backdrop\"}",
+        "{\"area\": \"SO\", \"format\": \"GeoTIFF\", \"subformat\": \"Full Colour\"}",
+        "{\"area\": \"SP\", \"format\": \"ESRI\\u00ae Shapefile\", \"subformat\": null}",
+        "{\"area\": \"SP\", \"format\": \"GML\", \"subformat\": \"3.2\"}",
+        "{\"area\": \"SP\", \"format\": \"GeoTIFF\", \"subformat\": \"Backdrop\"}",
+        "{\"area\": \"SP\", \"format\": \"GeoTIFF\", \"subformat\": \"Full Colour\"}",
+        "{\"area\": \"SR\", \"format\": \"ESRI\\u00ae Shapefile\", \"subformat\": null}",
+        "{\"area\": \"SR\", \"format\": \"GML\", \"subformat\": \"3.2\"}",
+        "{\"area\": \"SR\", \"format\": \"GeoTIFF\", \"subformat\": \"Backdrop\"}",
+        "{\"area\": \"SR\", \"format\": \"GeoTIFF\", \"subformat\": \"Full Colour\"}",
+        "{\"area\": \"SS\", \"format\": \"ESRI\\u00ae Shapefile\", \"subformat\": null}",
+        "{\"area\": \"SS\", \"format\": \"GML\", \"subformat\": \"3.2\"}",
+        "{\"area\": \"SS\", \"format\": \"GeoTIFF\", \"subformat\": \"Backdrop\"}",
+        "{\"area\": \"SS\", \"format\": \"GeoTIFF\", \"subformat\": \"Full Colour\"}",
+        "{\"area\": \"ST\", \"format\": \"ESRI\\u00ae Shapefile\", \"subformat\": null}",
+        "{\"area\": \"ST\", \"format\": \"GML\", \"subformat\": \"3.2\"}",
+        "{\"area\": \"ST\", \"format\": \"GeoTIFF\", \"subformat\": \"Backdrop\"}",
+        "{\"area\": \"ST\", \"format\": \"GeoTIFF\", \"subformat\": \"Full Colour\"}",
+        "{\"area\": \"SU\", \"format\": \"ESRI\\u00ae Shapefile\", \"subformat\": null}",
+        "{\"area\": \"SU\", \"format\": \"GML\", \"subformat\": \"3.2\"}",
+        "{\"area\": \"SU\", \"format\": \"GeoTIFF\", \"subformat\": \"Backdrop\"}",
+        "{\"area\": \"SU\", \"format\": \"GeoTIFF\", \"subformat\": \"Full Colour\"}",
+        "{\"area\": \"SV\", \"format\": \"ESRI\\u00ae Shapefile\", \"subformat\": null}",
+        "{\"area\": \"SV\", \"format\": \"GML\", \"subformat\": \"3.2\"}",
+        "{\"area\": \"SV\", \"format\": \"GeoTIFF\", \"subformat\": \"Backdrop\"}",
+        "{\"area\": \"SV\", \"format\": \"GeoTIFF\", \"subformat\": \"Full Colour\"}",
+        "{\"area\": \"SW\", \"format\": \"ESRI\\u00ae Shapefile\", \"subformat\": null}",
+        "{\"area\": \"SW\", \"format\": \"GML\", \"subformat\": \"3.2\"}",
+        "{\"area\": \"SW\", \"format\": \"GeoTIFF\", \"subformat\": \"Backdrop\"}",
+        "{\"area\": \"SW\", \"format\": \"GeoTIFF\", \"subformat\": \"Full Colour\"}",
+        "{\"area\": \"SX\", \"format\": \"ESRI\\u00ae Shapefile\", \"subformat\": null}",
+        "{\"area\": \"SX\", \"format\": \"GML\", \"subformat\": \"3.2\"}",
+        "{\"area\": \"SX\", \"format\": \"GeoTIFF\", \"subformat\": \"Backdrop\"}",
+        "{\"area\": \"SX\", \"format\": \"GeoTIFF\", \"subformat\": \"Full Colour\"}",
+        "{\"area\": \"SY\", \"format\": \"ESRI\\u00ae Shapefile\", \"subformat\": null}",
+        "{\"area\": \"SY\", \"format\": \"GML\", \"subformat\": \"3.2\"}",
+        "{\"area\": \"SY\", \"format\": \"GeoTIFF\", \"subformat\": \"Backdrop\"}",
+        "{\"area\": \"SY\", \"format\": \"GeoTIFF\", \"subformat\": \"Full Colour\"}",
+        "{\"area\": \"SZ\", \"format\": \"ESRI\\u00ae Shapefile\", \"subformat\": null}",
+        "{\"area\": \"SZ\", \"format\": \"GML\", \"subformat\": \"3.2\"}",
+        "{\"area\": \"SZ\", \"format\": \"GeoTIFF\", \"subformat\": \"Backdrop\"}",
+        "{\"area\": \"SZ\", \"format\": \"GeoTIFF\", \"subformat\": \"Full Colour\"}",
+        "{\"area\": \"TA\", \"format\": \"ESRI\\u00ae Shapefile\", \"subformat\": null}",
+        "{\"area\": \"TA\", \"format\": \"GML\", \"subformat\": \"3.2\"}",
+        "{\"area\": \"TA\", \"format\": \"GeoTIFF\", \"subformat\": \"Backdrop\"}",
+        "{\"area\": \"TA\", \"format\": \"GeoTIFF\", \"subformat\": \"Full Colour\"}",
+        "{\"area\": \"TF\", \"format\": \"ESRI\\u00ae Shapefile\", \"subformat\": null}",
+        "{\"area\": \"TF\", \"format\": \"GML\", \"subformat\": \"3.2\"}",
+        "{\"area\": \"TF\", \"format\": \"GeoTIFF\", \"subformat\": \"Backdrop\"}",
+        "{\"area\": \"TF\", \"format\": \"GeoTIFF\", \"subformat\": \"Full Colour\"}",
+        "{\"area\": \"TG\", \"format\": \"ESRI\\u00ae Shapefile\", \"subformat\": null}",
+        "{\"area\": \"TG\", \"format\": \"GML\", \"subformat\": \"3.2\"}",
+        "{\"area\": \"TG\", \"format\": \"GeoTIFF\", \"subformat\": \"Backdrop\"}",
+        "{\"area\": \"TG\", \"format\": \"GeoTIFF\", \"subformat\": \"Full Colour\"}",
+        "{\"area\": \"TL\", \"format\": \"ESRI\\u00ae Shapefile\", \"subformat\": null}",
+        "{\"area\": \"TL\", \"format\": \"GML\", \"subformat\": \"3.2\"}",
+        "{\"area\": \"TL\", \"format\": \"GeoTIFF\", \"subformat\": \"Backdrop\"}",
+        "{\"area\": \"TL\", \"format\": \"GeoTIFF\", \"subformat\": \"Full Colour\"}",
+        "{\"area\": \"TM\", \"format\": \"ESRI\\u00ae Shapefile\", \"subformat\": null}",
+        "{\"area\": \"TM\", \"format\": \"GML\", \"subformat\": \"3.2\"}",
+        "{\"area\": \"TM\", \"format\": \"GeoTIFF\", \"subformat\": \"Backdrop\"}",
+        "{\"area\": \"TM\", \"format\": \"GeoTIFF\", \"subformat\": \"Full Colour\"}",
+        "{\"area\": \"TQ\", \"format\": \"ESRI\\u00ae Shapefile\", \"subformat\": null}",
+        "{\"area\": \"TQ\", \"format\": \"GML\", \"subformat\": \"3.2\"}",
+        "{\"area\": \"TQ\", \"format\": \"GeoTIFF\", \"subformat\": \"Backdrop\"}",
+        "{\"area\": \"TQ\", \"format\": \"GeoTIFF\", \"subformat\": \"Full Colour\"}",
+        "{\"area\": \"TR\", \"format\": \"ESRI\\u00ae Shapefile\", \"subformat\": null}",
+        "{\"area\": \"TR\", \"format\": \"GML\", \"subformat\": \"3.2\"}",
+        "{\"area\": \"TR\", \"format\": \"GeoTIFF\", \"subformat\": \"Backdrop\"}",
+        "{\"area\": \"TR\", \"format\": \"GeoTIFF\", \"subformat\": \"Full Colour\"}",
+        "{\"area\": \"TV\", \"format\": \"ESRI\\u00ae Shapefile\", \"subformat\": null}",
+        "{\"area\": \"TV\", \"format\": \"GML\", \"subformat\": \"3.2\"}",
+        "{\"area\": \"TV\", \"format\": \"GeoTIFF\", \"subformat\": \"Backdrop\"}",
+        "{\"area\": \"TV\", \"format\": \"GeoTIFF\", \"subformat\": \"Full Colour\"}"
+      ]
+    }
+  }
+}

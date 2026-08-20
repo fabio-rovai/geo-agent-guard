@@ -1,0 +1,18 @@
+{
+  "n_tasks": 71,
+  "n_products": 26,
+  "n_formats": 15,
+  "n_areas": 58,
+  "n_artefacts": 670,
+  "base_pass_pct": 0.0,
+  "guard_pass_pct": 97.2,
+  "base_halluc_mean": 2.1,
+  "guard_halluc_mean": 0.04,
+  "base_any_halluc_pct": 98.6,
+  "base_exec_pct": 0.0,
+  "guard_exec_pct": 97.2,
+  "base_fail_n": 71,
+  "blocked_n": 2,
+  "base_correct_product_pct": 0.0,
+  "guard_correct_product_pct": 52.1
+}

@@ -1,0 +1,3127 @@
+[
+  {
+    "task_id": "T0030",
+    "request": "Please fetch accessible greenspace (GML 3, Great Britain).",
+    "truth": {
+      "product_id": "OpenGreenspace",
+      "format": "GML",
+      "subformat": "3",
+      "area": "GB"
+    },
+    "baseline": {
+      "raw": "{\"product_id\": \"OS_OpenData_Accessible_Greenspace_GB\", \"format\": \"GML3\", \"subformat\": null, \"area\": \"GB\"}",
+      "call": {
+        "product_id": "OS_OpenData_Accessible_Greenspace_GB",
+        "format": "GML3",
+        "subformat": null,
+        "area": "GB"
+      },
+      "parsed": true,
+      "passes": false,
+      "gate": "G3_closed_world",
+      "violations": [
+        "product_id 'OS_OpenData_Accessible_Greenspace_GB' is not declared in the OS product register",
+        "format 'GML3' is not a declared OS download format"
+      ],
+      "hallucinated": 2,
+      "correct_product": false,
+      "executes": false
+    },
+    "guarded": {
+      "call": {
+        "product_id": "OpenGreenspace",
+        "format": "ESRI\u00ae Shapefile",
+        "subformat": null,
+        "area": "GB"
+      },
+      "passes": true,
+      "repair_rounds": 2,
+      "hallucinated": 0,
+      "correct_product": true,
+      "emitted_to_api": true,
+      "executes": true,
+      "url": "https://api.os.uk/downloads/v1/products/OpenGreenspace/downloads?area=GB&format=ESRI%C2%AE+Shapefile"
+    }
+  },
+  {
+    "task_id": "T0031",
+    "request": "Set up a data feed for accessible greenspace in Great Britain using GeoPackage.",
+    "truth": {
+      "product_id": "OpenGreenspace",
+      "format": "GeoPackage",
+      "subformat": null,
+      "area": "GB"
+    },
+    "baseline": {
+      "raw": "{\"product_id\": \"OS_OpenData_Accessible_Greenspace_GB\", \"format\": \"GeoPackage\", \"subformat\": null, \"area\": \"GB\"}",
+      "call": {
+        "product_id": "OS_OpenData_Accessible_Greenspace_GB",
+        "format": "GeoPackage",
+        "subformat": null,
+        "area": "GB"
+      },
+      "parsed": true,
+      "passes": false,
+      "gate": "G3_closed_world",
+      "violations": [
+        "product_id 'OS_OpenData_Accessible_Greenspace_GB' is not declared in the OS product register"
+      ],
+      "hallucinated": 1,
+      "correct_product": false,
+      "executes": false
+    },
+    "guarded": {
+      "call": {
+        "product_id": "OpenGreenspace",
+        "format": "GeoPackage",
+        "subformat": null,
+        "area": "GB"
+      },
+      "passes": true,
+      "repair_rounds": 1,
+      "hallucinated": 0,
+      "correct_product": true,
+      "emitted_to_api": true,
+      "executes": true,
+      "url": "https://api.os.uk/downloads/v1/products/OpenGreenspace/downloads?area=GB&format=GeoPackage"
+    }
+  },
+  {
+    "task_id": "T0057",
+    "request": "Give me local mapping for context for the whole of GB. We work in GeoTIFF Full Colour.",
+    "truth": {
+      "product_id": "OpenMapLocal",
+      "format": "GeoTIFF",
+      "subformat": "Full Colour",
+      "area": "GB"
+    },
+    "baseline": {
+      "raw": "{\n  \"product_id\": \"local-mapping-context\",\n  \"format\": \"geotiff\",\n  \"subformat\": \"full-colour\",\n  \"area\": \"GB\"\n}",
+      "call": {
+        "product_id": "local-mapping-context",
+        "format": "geotiff",
+        "subformat": "full-colour",
+        "area": "GB"
+      },
+      "parsed": true,
+      "passes": false,
+      "gate": "G3_closed_world",
+      "violations": [
+        "product_id 'local-mapping-context' is not declared in the OS product register",
+        "format 'geotiff' is not a declared OS download format",
+        "subformat 'full-colour' is not a declared OS subformat"
+      ],
+      "hallucinated": 3,
+      "correct_product": false,
+      "executes": false
+    },
+    "guarded": {
+      "call": {
+        "product_id": "VectorMapDistrict",
+        "format": "GeoPackage",
+        "subformat": null,
+        "area": "GB"
+      },
+      "passes": true,
+      "repair_rounds": 1,
+      "hallucinated": 0,
+      "correct_product": false,
+      "emitted_to_api": true,
+      "executes": true,
+      "url": "https://api.os.uk/downloads/v1/products/VectorMapDistrict/downloads?area=GB&format=GeoPackage"
+    }
+  },
+  {
+    "task_id": "T0033",
+    "request": "Please fetch recreational green areas (ESRI\u00ae Shapefile, grid square NR).",
+    "truth": {
+      "product_id": "OpenGreenspace",
+      "format": "ESRI\u00ae Shapefile",
+      "subformat": null,
+      "area": "NR"
+    },
+    "baseline": {
+      "raw": "{\"product_id\": \"OS_OpenData_RecreationalGreenAreas\", \"format\": \"ESRI_Shapefile\", \"subformat\": null, \"area\": \"NR\"}",
+      "call": {
+        "product_id": "OS_OpenData_RecreationalGreenAreas",
+        "format": "ESRI_Shapefile",
+        "subformat": null,
+        "area": "NR"
+      },
+      "parsed": true,
+      "passes": false,
+      "gate": "G3_closed_world",
+      "violations": [
+        "product_id 'OS_OpenData_RecreationalGreenAreas' is not declared in the OS product register",
+        "format 'ESRI_Shapefile' is not a declared OS download format"
+      ],
+      "hallucinated": 2,
+      "correct_product": false,
+      "executes": false
+    },
+    "guarded": {
+      "call": {
+        "product_id": "OpenGreenspace",
+        "format": "ESRI\u00ae Shapefile",
+        "subformat": null,
+        "area": "NR"
+      },
+      "passes": true,
+      "repair_rounds": 1,
+      "hallucinated": 0,
+      "correct_product": true,
+      "emitted_to_api": true,
+      "executes": true,
+      "url": "https://api.os.uk/downloads/v1/products/OpenGreenspace/downloads?area=NR&format=ESRI%C2%AE+Shapefile"
+    }
+  },
+  {
+    "task_id": "T0002",
+    "request": "We are building a service and need the open coastal dataset in ESRI\u00ae Shapefile for the whole of GB.",
+    "truth": {
+      "product_id": "GeoCoast_Open",
+      "format": "ESRI\u00ae Shapefile",
+      "subformat": null,
+      "area": "GB"
+    },
+    "baseline": {
+      "raw": "{\"product_id\": \"OS-OpenCoastal\", \"format\": \"ESRI Shapefile\", \"subformat\": null, \"area\": \"GB\"}",
+      "call": {
+        "product_id": "OS-OpenCoastal",
+        "format": "ESRI Shapefile",
+        "subformat": null,
+        "area": "GB"
+      },
+      "parsed": true,
+      "passes": false,
+      "gate": "G3_closed_world",
+      "violations": [
+        "product_id 'OS-OpenCoastal' is not declared in the OS product register",
+        "format 'ESRI Shapefile' is not a declared OS download format"
+      ],
+      "hallucinated": 2,
+      "correct_product": false,
+      "executes": false
+    },
+    "guarded": {
+      "call": {
+        "product_id": "OpenMapLocal",
+        "format": "ESRI\u00ae Shapefile",
+        "subformat": null,
+        "area": "GB"
+      },
+      "passes": true,
+      "repair_rounds": 1,
+      "hallucinated": 0,
+      "correct_product": false,
+      "emitted_to_api": true,
+      "executes": true,
+      "url": "https://api.os.uk/downloads/v1/products/OpenMapLocal/downloads?area=GB&format=ESRI%C2%AE+Shapefile"
+    }
+  },
+  {
+    "task_id": "T0013",
+    "request": "Download soil parent material for the national coverage area in GeoPackage format.",
+    "truth": {
+      "product_id": "Soil_Parent_Material_Model_1km",
+      "format": "GeoPackage",
+      "subformat": null,
+      "area": "GB"
+    },
+    "baseline": {
+      "raw": "{\"product_id\": \"soil-parent-material\", \"format\": \"gpkg\", \"subformat\": null, \"area\": \"GB\"}",
+      "call": {
+        "product_id": "soil-parent-material",
+        "format": "gpkg",
+        "subformat": null,
+        "area": "GB"
+      },
+      "parsed": true,
+      "passes": false,
+      "gate": "G3_closed_world",
+      "violations": [
+        "product_id 'soil-parent-material' is not declared in the OS product register",
+        "format 'gpkg' is not a declared OS download format"
+      ],
+      "hallucinated": 2,
+      "correct_product": false,
+      "executes": false
+    },
+    "guarded": {
+      "call": {
+        "product_id": "Soil_Parent_Material_Model_1km",
+        "format": "GeoPackage",
+        "subformat": null,
+        "area": "GB"
+      },
+      "passes": true,
+      "repair_rounds": 1,
+      "hallucinated": 0,
+      "correct_product": true,
+      "emitted_to_api": true,
+      "executes": true,
+      "url": "https://api.os.uk/downloads/v1/products/Soil_Parent_Material_Model_1km/downloads?area=GB&format=GeoPackage"
+    }
+  },
+  {
+    "task_id": "T0039",
+    "request": "Download watercourses for the Great Britain area in ESRI\u00ae Shapefile format.",
+    "truth": {
+      "product_id": "OpenRivers",
+      "format": "ESRI\u00ae Shapefile",
+      "subformat": null,
+      "area": "GB"
+    },
+    "baseline": {
+      "raw": "{\"product_id\": \"OS_OpenData_Watercourses_GB\", \"format\": \"ESRI_Shapefile\", \"subformat\": null, \"area\": \"GB\"}",
+      "call": {
+        "product_id": "OS_OpenData_Watercourses_GB",
+        "format": "ESRI_Shapefile",
+        "subformat": null,
+        "area": "GB"
+      },
+      "parsed": true,
+      "passes": false,
+      "gate": "G3_closed_world",
+      "violations": [
+        "product_id 'OS_OpenData_Watercourses_GB' is not declared in the OS product register",
+        "format 'ESRI_Shapefile' is not a declared OS download format"
+      ],
+      "hallucinated": 2,
+      "correct_product": false,
+      "executes": false
+    },
+    "guarded": {
+      "call": {
+        "product_id": "OpenRivers",
+        "format": "GeoPackage",
+        "subformat": null,
+        "area": "GB"
+      },
+      "passes": true,
+      "repair_rounds": 1,
+      "hallucinated": 0,
+      "correct_product": true,
+      "emitted_to_api": true,
+      "executes": true,
+      "url": "https://api.os.uk/downloads/v1/products/OpenRivers/downloads?area=GB&format=GeoPackage"
+    }
+  },
+  {
+    "task_id": "T0044",
+    "request": "Set up a data feed for the high level road network in national coverage using GML 3.",
+    "truth": {
+      "product_id": "OpenRoads",
+      "format": "GML",
+      "subformat": "3",
+      "area": "GB"
+    },
+    "baseline": {
+      "raw": "{\"product_id\": \"os-open-data-highway-network\", \"format\": \"gml\", \"subformat\": \"gml3\", \"area\": \"national\"}",
+      "call": {
+        "product_id": "os-open-data-highway-network",
+        "format": "gml",
+        "subformat": "gml3",
+        "area": "national"
+      },
+      "parsed": true,
+      "passes": false,
+      "gate": "G3_closed_world",
+      "violations": [
+        "product_id 'os-open-data-highway-network' is not declared in the OS product register",
+        "format 'gml' is not a declared OS download format",
+        "subformat 'gml3' is not a declared OS subformat",
+        "area 'national' is not a declared OS coverage area"
+      ],
+      "hallucinated": 4,
+      "correct_product": false,
+      "executes": false
+    },
+    "guarded": {
+      "call": {
+        "product_id": "BoundaryLine",
+        "format": "GML",
+        "subformat": "3",
+        "area": "GB"
+      },
+      "passes": true,
+      "repair_rounds": 2,
+      "hallucinated": 0,
+      "correct_product": false,
+      "emitted_to_api": true,
+      "executes": true,
+      "url": "https://api.os.uk/downloads/v1/products/BoundaryLine/downloads?area=GB&format=GML&subformat=3"
+    }
+  },
+  {
+    "task_id": "T0038",
+    "request": "I need place name search data for Great Britain as GeoPackage.",
+    "truth": {
+      "product_id": "OpenNames",
+      "format": "GeoPackage",
+      "subformat": null,
+      "area": "GB"
+    },
+    "baseline": {
+      "raw": "{\"product_id\": \"os-place-name-search\", \"format\": \"gpkg\", \"subformat\": null, \"area\": \"GB\"}",
+      "call": {
+        "product_id": "os-place-name-search",
+        "format": "gpkg",
+        "subformat": null,
+        "area": "GB"
+      },
+      "parsed": true,
+      "passes": false,
+      "gate": "G3_closed_world",
+      "violations": [
+        "product_id 'os-place-name-search' is not declared in the OS product register",
+        "format 'gpkg' is not a declared OS download format"
+      ],
+      "hallucinated": 2,
+      "correct_product": false,
+      "executes": false
+    },
+    "guarded": {
+      "call": {
+        "product_id": "OpenNames",
+        "format": "GeoPackage",
+        "subformat": null,
+        "area": "GB"
+      },
+      "passes": true,
+      "repair_rounds": 1,
+      "hallucinated": 0,
+      "correct_product": true,
+      "emitted_to_api": true,
+      "executes": true,
+      "url": "https://api.os.uk/downloads/v1/products/OpenNames/downloads?area=GB&format=GeoPackage"
+    }
+  },
+  {
+    "task_id": "T0064",
+    "request": "Set up a data feed for a digital terrain model in the whole of GB using Vector Tiles (MBTiles).",
+    "truth": {
+      "product_id": "Terrain50",
+      "format": "Vector Tiles",
+      "subformat": "(MBTiles)",
+      "area": "GB"
+    },
+    "baseline": {
+      "raw": "{\"product_id\": \"os-opendata-dtm\", \"format\": \"vector-tiles\", \"subformat\": \"mbtiles\", \"area\": \"GB\"}",
+      "call": {
+        "product_id": "os-opendata-dtm",
+        "format": "vector-tiles",
+        "subformat": "mbtiles",
+        "area": "GB"
+      },
+      "parsed": true,
+      "passes": false,
+      "gate": "G3_closed_world",
+      "violations": [
+        "product_id 'os-opendata-dtm' is not declared in the OS product register",
+        "format 'vector-tiles' is not a declared OS download format",
+        "subformat 'mbtiles' is not a declared OS subformat"
+      ],
+      "hallucinated": 3,
+      "correct_product": false,
+      "executes": false
+    },
+    "guarded": {
+      "call": {
+        "product_id": "OpenMapLocal",
+        "format": "ESRI\u00ae Shapefile",
+        "subformat": null,
+        "area": "GB"
+      },
+      "passes": true,
+      "repair_rounds": 2,
+      "hallucinated": 0,
+      "correct_product": false,
+      "emitted_to_api": true,
+      "executes": true,
+      "url": "https://api.os.uk/downloads/v1/products/OpenMapLocal/downloads?area=GB&format=ESRI%C2%AE+Shapefile"
+    }
+  },
+  {
+    "task_id": "T0024",
+    "request": "Give me a postcode lookup for Great Britain. We work in GeoPackage.",
+    "truth": {
+      "product_id": "CodePointOpen",
+      "format": "GeoPackage",
+      "subformat": null,
+      "area": "GB"
+    },
+    "baseline": {
+      "raw": "{\n  \"product_id\": \"os-opendata-postcode-lookup\",\n  \"format\": \"gpkg\",\n  \"subformat\": null,\n  \"area\": \"GB\"\n}",
+      "call": {
+        "product_id": "os-opendata-postcode-lookup",
+        "format": "gpkg",
+        "subformat": null,
+        "area": "GB"
+      },
+      "parsed": true,
+      "passes": false,
+      "gate": "G3_closed_world",
+      "violations": [
+        "product_id 'os-opendata-postcode-lookup' is not declared in the OS product register",
+        "format 'gpkg' is not a declared OS download format"
+      ],
+      "hallucinated": 2,
+      "correct_product": false,
+      "executes": false
+    },
+    "guarded": {
+      "call": {
+        "product_id": "OpenMapLocal",
+        "format": "GeoPackage",
+        "subformat": null,
+        "area": "GB"
+      },
+      "passes": true,
+      "repair_rounds": 1,
+      "hallucinated": 0,
+      "correct_product": false,
+      "emitted_to_api": true,
+      "executes": true,
+      "url": "https://api.os.uk/downloads/v1/products/OpenMapLocal/downloads?area=GB&format=GeoPackage"
+    }
+  },
+  {
+    "task_id": "T0008",
+    "request": "I need hydrogeology and aquifer data for grid square UK as ESRI\u00ae Shapefile.",
+    "truth": {
+      "product_id": "Hydrogeology_625k",
+      "format": "ESRI\u00ae Shapefile",
+      "subformat": null,
+      "area": "UK"
+    },
+    "baseline": {
+      "raw": "{\"product_id\": \"OSGB_Hydrogeology\", \"format\": \"ESRI Shapefile\", \"subformat\": null, \"area\": \"UK\"}",
+      "call": {
+        "product_id": "OSGB_Hydrogeology",
+        "format": "ESRI Shapefile",
+        "subformat": null,
+        "area": "UK"
+      },
+      "parsed": true,
+      "passes": false,
+      "gate": "G3_closed_world",
+      "violations": [
+        "product_id 'OSGB_Hydrogeology' is not declared in the OS product register",
+        "format 'ESRI Shapefile' is not a declared OS download format"
+      ],
+      "hallucinated": 2,
+      "correct_product": false,
+      "executes": false
+    },
+    "guarded": {
+      "call": {
+        "product_id": "Hydrogeology_625k",
+        "format": "ESRI\u00ae Shapefile",
+        "subformat": null,
+        "area": "UK"
+      },
+      "passes": true,
+      "repair_rounds": 1,
+      "hallucinated": 0,
+      "correct_product": true,
+      "emitted_to_api": true,
+      "executes": true,
+      "url": "https://api.os.uk/downloads/v1/products/Hydrogeology_625k/downloads?area=UK&format=ESRI%C2%AE+Shapefile"
+    }
+  },
+  {
+    "task_id": "T0052",
+    "request": "Can you get me a zoomable GB basemap covering Great Britain? GeoPackage please.",
+    "truth": {
+      "product_id": "OpenZoomstack",
+      "format": "GeoPackage",
+      "subformat": null,
+      "area": "GB"
+    },
+    "baseline": {
+      "raw": "{\"product_id\": \"osm-basemap\", \"format\": \"gpkg\", \"subformat\": null, \"area\": \"GB\"}",
+      "call": {
+        "product_id": "osm-basemap",
+        "format": "gpkg",
+        "subformat": null,
+        "area": "GB"
+      },
+      "parsed": true,
+      "passes": false,
+      "gate": "G3_closed_world",
+      "violations": [
+        "product_id 'osm-basemap' is not declared in the OS product register",
+        "format 'gpkg' is not a declared OS download format"
+      ],
+      "hallucinated": 2,
+      "correct_product": false,
+      "executes": false
+    },
+    "guarded": {
+      "call": {
+        "product_id": "GeoCoast_Open",
+        "format": "ESRI\u00ae Shapefile",
+        "subformat": null,
+        "area": "GB"
+      },
+      "passes": true,
+      "repair_rounds": 1,
+      "hallucinated": 0,
+      "correct_product": false,
+      "emitted_to_api": true,
+      "executes": true,
+      "url": "https://api.os.uk/downloads/v1/products/GeoCoast_Open/downloads?area=GB&format=ESRI%C2%AE+Shapefile"
+    }
+  },
+  {
+    "task_id": "T0069",
+    "request": "Our GIS team wants a simplified vector map for regional context across national coverage, supplied as GeoTIFF Full Colour.",
+    "truth": {
+      "product_id": "VectorMapDistrict",
+      "format": "GeoTIFF",
+      "subformat": "Full Colour",
+      "area": "GB"
+    },
+    "baseline": {
+      "raw": "{\"product_id\": \"OS-OpenData-OSM-Vector\", \"format\": \"GeoTIFF\", \"subformat\": \"Full Colour\", \"area\": \"GB\"}",
+      "call": {
+        "product_id": "OS-OpenData-OSM-Vector",
+        "format": "GeoTIFF",
+        "subformat": "Full Colour",
+        "area": "GB"
+      },
+      "parsed": true,
+      "passes": false,
+      "gate": "G3_closed_world",
+      "violations": [
+        "product_id 'OS-OpenData-OSM-Vector' is not declared in the OS product register"
+      ],
+      "hallucinated": 1,
+      "correct_product": false,
+      "executes": false
+    },
+    "guarded": {
+      "call": {
+        "product_id": "OpenZoomstack",
+        "format": "GeoPackage",
+        "subformat": null,
+        "area": "GB"
+      },
+      "passes": true,
+      "repair_rounds": 2,
+      "hallucinated": 0,
+      "correct_product": false,
+      "emitted_to_api": true,
+      "executes": true,
+      "url": "https://api.os.uk/downloads/v1/products/OpenZoomstack/downloads?area=GB&format=GeoPackage"
+    }
+  },
+  {
+    "task_id": "T0051",
+    "request": "Download USRN street identifiers for the the whole of GB area in GeoPackage format.",
+    "truth": {
+      "product_id": "OpenUSRN",
+      "format": "GeoPackage",
+      "subformat": null,
+      "area": "GB"
+    },
+    "baseline": {
+      "raw": "{\"product_id\": \"os-address-usrn\", \"format\": \"gpkg\", \"subformat\": null, \"area\": \"GB\"}",
+      "call": {
+        "product_id": "os-address-usrn",
+        "format": "gpkg",
+        "subformat": null,
+        "area": "GB"
+      },
+      "parsed": true,
+      "passes": false,
+      "gate": "G3_closed_world",
+      "violations": [
+        "product_id 'os-address-usrn' is not declared in the OS product register",
+        "format 'gpkg' is not a declared OS download format"
+      ],
+      "hallucinated": 2,
+      "correct_product": false,
+      "executes": false
+    },
+    "guarded": {
+      "call": {
+        "product_id": "OpenRoads",
+        "format": "GeoPackage",
+        "subformat": null,
+        "area": "GB"
+      },
+      "passes": true,
+      "repair_rounds": 1,
+      "hallucinated": 0,
+      "correct_product": false,
+      "emitted_to_api": true,
+      "executes": true,
+      "url": "https://api.os.uk/downloads/v1/products/OpenRoads/downloads?area=GB&format=GeoPackage"
+    }
+  },
+  {
+    "task_id": "T0059",
+    "request": "Give me street level backdrop data for grid square SD. We work in ESRI\u00ae Shapefile.",
+    "truth": {
+      "product_id": "OpenMapLocal",
+      "format": "ESRI\u00ae Shapefile",
+      "subformat": null,
+      "area": "SD"
+    },
+    "baseline": {
+      "raw": "{\"product_id\": \"os-opendata-street-level-backdrop\", \"format\": \"shapefile\", \"subformat\": null, \"area\": \"SD\"}",
+      "call": {
+        "product_id": "os-opendata-street-level-backdrop",
+        "format": "shapefile",
+        "subformat": null,
+        "area": "SD"
+      },
+      "parsed": true,
+      "passes": false,
+      "gate": "G3_closed_world",
+      "violations": [
+        "product_id 'os-opendata-street-level-backdrop' is not declared in the OS product register",
+        "format 'shapefile' is not a declared OS download format"
+      ],
+      "hallucinated": 2,
+      "correct_product": false,
+      "executes": false
+    },
+    "guarded": {
+      "call": {
+        "product_id": "OpenZoomstack",
+        "format": "Vector Tiles",
+        "subformat": "(MBTiles)",
+        "area": "GB"
+      },
+      "passes": true,
+      "repair_rounds": 2,
+      "hallucinated": 0,
+      "correct_product": false,
+      "emitted_to_api": true,
+      "executes": true,
+      "url": "https://api.os.uk/downloads/v1/products/OpenZoomstack/downloads?area=GB&format=Vector+Tiles&subformat=%28MBTiles%29"
+    }
+  },
+  {
+    "task_id": "T0032",
+    "request": "Download accessible greenspace for the national coverage area in Vector Tiles (MBTiles) format.",
+    "truth": {
+      "product_id": "OpenGreenspace",
+      "format": "Vector Tiles",
+      "subformat": "(MBTiles)",
+      "area": "GB"
+    },
+    "baseline": {
+      "raw": "{\"product_id\": \"OS_OpenData_Accessible_Greenspace\", \"format\": \"Vector Tiles (MBTiles)\", \"subformat\": null, \"area\": \"GB\"}",
+      "call": {
+        "product_id": "OS_OpenData_Accessible_Greenspace",
+        "format": "Vector Tiles (MBTiles)",
+        "subformat": null,
+        "area": "GB"
+      },
+      "parsed": true,
+      "passes": false,
+      "gate": "G3_closed_world",
+      "violations": [
+        "product_id 'OS_OpenData_Accessible_Greenspace' is not declared in the OS product register",
+        "format 'Vector Tiles (MBTiles)' is not a declared OS download format"
+      ],
+      "hallucinated": 2,
+      "correct_product": false,
+      "executes": false
+    },
+    "guarded": {
+      "call": {
+        "product_id": "OpenGreenspace",
+        "format": "ESRI\u00ae Shapefile",
+        "subformat": null,
+        "area": "GB"
+      },
+      "passes": true,
+      "repair_rounds": 2,
+      "hallucinated": 0,
+      "correct_product": true,
+      "emitted_to_api": true,
+      "executes": true,
+      "url": "https://api.os.uk/downloads/v1/products/OpenGreenspace/downloads?area=GB&format=ESRI%C2%AE+Shapefile"
+    }
+  },
+  {
+    "task_id": "T0019",
+    "request": "Can you get me electoral and administrative boundary polygons covering national coverage? GML 3 please.",
+    "truth": {
+      "product_id": "BoundaryLine",
+      "format": "GML",
+      "subformat": "3",
+      "area": "GB"
+    },
+    "baseline": {
+      "raw": "{\"product_id\": \"OSGB-GB-ADM-001\", \"format\": \"GML3\", \"subformat\": null, \"area\": \"GB\"}",
+      "call": {
+        "product_id": "OSGB-GB-ADM-001",
+        "format": "GML3",
+        "subformat": null,
+        "area": "GB"
+      },
+      "parsed": true,
+      "passes": false,
+      "gate": "G3_closed_world",
+      "violations": [
+        "product_id 'OSGB-GB-ADM-001' is not declared in the OS product register",
+        "format 'GML3' is not a declared OS download format"
+      ],
+      "hallucinated": 2,
+      "correct_product": false,
+      "executes": false
+    },
+    "guarded": {
+      "call": {
+        "product_id": "GB-Hex-5km-GeoSure",
+        "format": "GeoPackage",
+        "subformat": null,
+        "area": "GB"
+      },
+      "passes": true,
+      "repair_rounds": 1,
+      "hallucinated": 0,
+      "correct_product": false,
+      "emitted_to_api": true,
+      "executes": true,
+      "url": "https://api.os.uk/downloads/v1/products/GB-Hex-5km-GeoSure/downloads?area=GB&format=GeoPackage"
+    }
+  },
+  {
+    "task_id": "T0058",
+    "request": "Download local mapping for context for the grid square NT area in ESRI\u00ae Shapefile format.",
+    "truth": {
+      "product_id": "OpenMapLocal",
+      "format": "ESRI\u00ae Shapefile",
+      "subformat": null,
+      "area": "NT"
+    },
+    "baseline": {
+      "raw": "{\"product_id\": \"local-mapping-context\", \"format\": \"esri-shapefile\", \"subformat\": null, \"area\": \"NT\"}",
+      "call": {
+        "product_id": "local-mapping-context",
+        "format": "esri-shapefile",
+        "subformat": null,
+        "area": "NT"
+      },
+      "parsed": true,
+      "passes": false,
+      "gate": "G3_closed_world",
+      "violations": [
+        "product_id 'local-mapping-context' is not declared in the OS product register",
+        "format 'esri-shapefile' is not a declared OS download format"
+      ],
+      "hallucinated": 2,
+      "correct_product": false,
+      "executes": false
+    },
+    "guarded": {
+      "call": {
+        "product_id": "VectorMapDistrict",
+        "format": "ESRI\u00ae Shapefile",
+        "subformat": null,
+        "area": "NT"
+      },
+      "passes": true,
+      "repair_rounds": 1,
+      "hallucinated": 0,
+      "correct_product": false,
+      "emitted_to_api": true,
+      "executes": true,
+      "url": "https://api.os.uk/downloads/v1/products/VectorMapDistrict/downloads?area=NT&format=ESRI%C2%AE+Shapefile"
+    }
+  },
+  {
+    "task_id": "T0071",
+    "request": "Set up a data feed for medium scale vector mapping in grid square SW using GeoTIFF Backdrop.",
+    "truth": {
+      "product_id": "VectorMapDistrict",
+      "format": "GeoTIFF",
+      "subformat": "Backdrop",
+      "area": "SW"
+    },
+    "baseline": {
+      "raw": "{\"product_id\": \"os-opendata-topography-layer\", \"format\": \"geotiff\", \"subformat\": \"backdrop\", \"area\": \"SW\"}",
+      "call": {
+        "product_id": "os-opendata-topography-layer",
+        "format": "geotiff",
+        "subformat": "backdrop",
+        "area": "SW"
+      },
+      "parsed": true,
+      "passes": false,
+      "gate": "G3_closed_world",
+      "violations": [
+        "product_id 'os-opendata-topography-layer' is not declared in the OS product register",
+        "format 'geotiff' is not a declared OS download format",
+        "subformat 'backdrop' is not a declared OS subformat"
+      ],
+      "hallucinated": 3,
+      "correct_product": false,
+      "executes": false
+    },
+    "guarded": {
+      "call": {
+        "product_id": "VectorMapDistrict",
+        "format": "ESRI\u00ae Shapefile",
+        "subformat": null,
+        "area": "SW"
+      },
+      "passes": true,
+      "repair_rounds": 2,
+      "hallucinated": 0,
+      "correct_product": true,
+      "emitted_to_api": true,
+      "executes": true,
+      "url": "https://api.os.uk/downloads/v1/products/VectorMapDistrict/downloads?area=SW&format=ESRI%C2%AE+Shapefile"
+    }
+  },
+  {
+    "task_id": "T0028",
+    "request": "Download built up area polygons for the all of Britain area in GeoPackage format.",
+    "truth": {
+      "product_id": "BuiltUpAreas",
+      "format": "GeoPackage",
+      "subformat": null,
+      "area": "GB"
+    },
+    "baseline": {
+      "raw": "{\"product_id\": \"osgb-built-up-area\", \"format\": \"gpkg\", \"subformat\": null, \"area\": \"GB\"}",
+      "call": {
+        "product_id": "osgb-built-up-area",
+        "format": "gpkg",
+        "subformat": null,
+        "area": "GB"
+      },
+      "parsed": true,
+      "passes": false,
+      "gate": "G3_closed_world",
+      "violations": [
+        "product_id 'osgb-built-up-area' is not declared in the OS product register",
+        "format 'gpkg' is not a declared OS download format"
+      ],
+      "hallucinated": 2,
+      "correct_product": false,
+      "executes": false
+    },
+    "guarded": {
+      "call": {
+        "product_id": "BuiltUpAreas",
+        "format": "GeoPackage",
+        "subformat": null,
+        "area": "GB"
+      },
+      "passes": true,
+      "repair_rounds": 1,
+      "hallucinated": 0,
+      "correct_product": true,
+      "emitted_to_api": true,
+      "executes": true,
+      "url": "https://api.os.uk/downloads/v1/products/BuiltUpAreas/downloads?area=GB&format=GeoPackage"
+    }
+  },
+  {
+    "task_id": "T0045",
+    "request": "Please fetch the high level road network (GeoPackage, the whole of GB).",
+    "truth": {
+      "product_id": "OpenRoads",
+      "format": "GeoPackage",
+      "subformat": null,
+      "area": "GB"
+    },
+    "baseline": {
+      "raw": "{\"product_id\": \"os-open-data-highway-network\", \"format\": \"gpkg\", \"subformat\": null, \"area\": \"GB\"}",
+      "call": {
+        "product_id": "os-open-data-highway-network",
+        "format": "gpkg",
+        "subformat": null,
+        "area": "GB"
+      },
+      "parsed": true,
+      "passes": false,
+      "gate": "G3_closed_world",
+      "violations": [
+        "product_id 'os-open-data-highway-network' is not declared in the OS product register",
+        "format 'gpkg' is not a declared OS download format"
+      ],
+      "hallucinated": 2,
+      "correct_product": false,
+      "executes": false
+    },
+    "guarded": {
+      "call": {
+        "product_id": "BoundaryLine",
+        "format": "GeoPackage",
+        "subformat": null,
+        "area": "GB"
+      },
+      "passes": true,
+      "repair_rounds": 1,
+      "hallucinated": 0,
+      "correct_product": false,
+      "emitted_to_api": true,
+      "executes": true,
+      "url": "https://api.os.uk/downloads/v1/products/BoundaryLine/downloads?area=GB&format=GeoPackage"
+    }
+  },
+  {
+    "task_id": "T0011",
+    "request": "Please fetch 1km hexagonal mining hazard data (GeoPackage, Great Britain).",
+    "truth": {
+      "product_id": "GB-Hex-1km-Mining-Haz",
+      "format": "GeoPackage",
+      "subformat": null,
+      "area": "GB"
+    },
+    "baseline": {
+      "raw": "{\"product_id\": \"mining-hazard-1km-hex\", \"format\": \"gpkg\", \"subformat\": null, \"area\": \"GB\"}",
+      "call": {
+        "product_id": "mining-hazard-1km-hex",
+        "format": "gpkg",
+        "subformat": null,
+        "area": "GB"
+      },
+      "parsed": true,
+      "passes": false,
+      "gate": "G3_closed_world",
+      "violations": [
+        "product_id 'mining-hazard-1km-hex' is not declared in the OS product register",
+        "format 'gpkg' is not a declared OS download format"
+      ],
+      "hallucinated": 2,
+      "correct_product": false,
+      "executes": false
+    },
+    "guarded": {
+      "call": {
+        "product_id": "GB-Hex-1km-Mining-Haz",
+        "format": "GeoPackage",
+        "subformat": null,
+        "area": "GB"
+      },
+      "passes": true,
+      "repair_rounds": 1,
+      "hallucinated": 0,
+      "correct_product": true,
+      "emitted_to_api": true,
+      "executes": true,
+      "url": "https://api.os.uk/downloads/v1/products/GB-Hex-1km-Mining-Haz/downloads?area=GB&format=GeoPackage"
+    }
+  },
+  {
+    "task_id": "T0067",
+    "request": "Can you get me medium scale vector mapping covering all of Britain? GeoPackage please.",
+    "truth": {
+      "product_id": "VectorMapDistrict",
+      "format": "GeoPackage",
+      "subformat": null,
+      "area": "GB"
+    },
+    "baseline": {
+      "raw": "{\n  \"product_id\": \"osm-vector-tile\",\n  \"format\": \"gpkg\",\n  \"subformat\": null,\n  \"area\": \"GB\"\n}",
+      "call": {
+        "product_id": "osm-vector-tile",
+        "format": "gpkg",
+        "subformat": null,
+        "area": "GB"
+      },
+      "parsed": true,
+      "passes": false,
+      "gate": "G3_closed_world",
+      "violations": [
+        "product_id 'osm-vector-tile' is not declared in the OS product register",
+        "format 'gpkg' is not a declared OS download format"
+      ],
+      "hallucinated": 2,
+      "correct_product": false,
+      "executes": false
+    },
+    "guarded": {
+      "call": {
+        "product_id": "VectorMapDistrict",
+        "format": "GeoPackage",
+        "subformat": null,
+        "area": "GB"
+      },
+      "passes": true,
+      "repair_rounds": 1,
+      "hallucinated": 0,
+      "correct_product": true,
+      "emitted_to_api": true,
+      "executes": true,
+      "url": "https://api.os.uk/downloads/v1/products/VectorMapDistrict/downloads?area=GB&format=GeoPackage"
+    }
+  },
+  {
+    "task_id": "T0068",
+    "request": "Can you get me medium scale vector mapping covering national coverage? GeoTIFF Backdrop please.",
+    "truth": {
+      "product_id": "VectorMapDistrict",
+      "format": "GeoTIFF",
+      "subformat": "Backdrop",
+      "area": "GB"
+    },
+    "baseline": {
+      "raw": "{\"product_id\": \"osm-vector-tile\", \"format\": \"geotiff\", \"subformat\": \"backdrop\", \"area\": \"GB\"}",
+      "call": {
+        "product_id": "osm-vector-tile",
+        "format": "geotiff",
+        "subformat": "backdrop",
+        "area": "GB"
+      },
+      "parsed": true,
+      "passes": false,
+      "gate": "G3_closed_world",
+      "violations": [
+        "product_id 'osm-vector-tile' is not declared in the OS product register",
+        "format 'geotiff' is not a declared OS download format",
+        "subformat 'backdrop' is not a declared OS subformat"
+      ],
+      "hallucinated": 3,
+      "correct_product": false,
+      "executes": false
+    },
+    "guarded": {
+      "call": {
+        "product_id": "VectorMapDistrict",
+        "format": "GeoPackage",
+        "subformat": null,
+        "area": "GB"
+      },
+      "passes": true,
+      "repair_rounds": 1,
+      "hallucinated": 0,
+      "correct_product": true,
+      "emitted_to_api": true,
+      "executes": true,
+      "url": "https://api.os.uk/downloads/v1/products/VectorMapDistrict/downloads?area=GB&format=GeoPackage"
+    }
+  },
+  {
+    "task_id": "T0053",
+    "request": "Can you get me the national multi scale basemap covering all of Britain? Vector Tiles (MBTiles) please.",
+    "truth": {
+      "product_id": "OpenZoomstack",
+      "format": "Vector Tiles",
+      "subformat": "(MBTiles)",
+      "area": "GB"
+    },
+    "baseline": {
+      "raw": "{\"product_id\": \"osm-basemap\", \"format\": \"vector-tiles\", \"subformat\": \"mbtiles\", \"area\": \"GB\"}",
+      "call": {
+        "product_id": "osm-basemap",
+        "format": "vector-tiles",
+        "subformat": "mbtiles",
+        "area": "GB"
+      },
+      "parsed": true,
+      "passes": false,
+      "gate": "G3_closed_world",
+      "violations": [
+        "product_id 'osm-basemap' is not declared in the OS product register",
+        "format 'vector-tiles' is not a declared OS download format",
+        "subformat 'mbtiles' is not a declared OS subformat"
+      ],
+      "hallucinated": 3,
+      "correct_product": false,
+      "executes": false
+    },
+    "guarded": {
+      "call": {
+        "product_id": "GeoCoast_Open",
+        "format": "ESRI\u00ae Shapefile",
+        "subformat": null,
+        "area": "GB"
+      },
+      "passes": true,
+      "repair_rounds": 1,
+      "hallucinated": 0,
+      "correct_product": false,
+      "emitted_to_api": true,
+      "executes": true,
+      "url": "https://api.os.uk/downloads/v1/products/GeoCoast_Open/downloads?area=GB&format=ESRI%C2%AE+Shapefile"
+    }
+  },
+  {
+    "task_id": "T0027",
+    "request": "Give me urban area extents for national coverage. We work in CSV.",
+    "truth": {
+      "product_id": "BuiltUpAreas",
+      "format": "CSV",
+      "subformat": null,
+      "area": "GB"
+    },
+    "baseline": {
+      "raw": "{\"product_id\": \"urban-area-extents\", \"format\": \"csv\", \"subformat\": null, \"area\": \"GB\"}",
+      "call": {
+        "product_id": "urban-area-extents",
+        "format": "csv",
+        "subformat": null,
+        "area": "GB"
+      },
+      "parsed": true,
+      "passes": false,
+      "gate": "G3_closed_world",
+      "violations": [
+        "product_id 'urban-area-extents' is not declared in the OS product register",
+        "format 'csv' is not a declared OS download format"
+      ],
+      "hallucinated": 2,
+      "correct_product": false,
+      "executes": false
+    },
+    "guarded": {
+      "call": {
+        "product_id": "BuiltUpAreas",
+        "format": "CSV",
+        "subformat": null,
+        "area": "GB"
+      },
+      "passes": true,
+      "repair_rounds": 1,
+      "hallucinated": 0,
+      "correct_product": true,
+      "emitted_to_api": true,
+      "executes": true,
+      "url": "https://api.os.uk/downloads/v1/products/BuiltUpAreas/downloads?area=GB&format=CSV"
+    }
+  },
+  {
+    "task_id": "T0001",
+    "request": "We are building a service and need a road atlas style raster map in TIFF-LZW for all of Britain.",
+    "truth": {
+      "product_id": "250kScaleColourRaster",
+      "format": "TIFF-LZW",
+      "subformat": null,
+      "area": "GB"
+    },
+    "baseline": {
+      "raw": "{\n  \"product_id\": \"OS-ROAD-ATLAS\",\n  \"format\": \"TIFF-LZW\",\n  \"subformat\": null,\n  \"area\": \"GB\"\n}",
+      "call": {
+        "product_id": "OS-ROAD-ATLAS",
+        "format": "TIFF-LZW",
+        "subformat": null,
+        "area": "GB"
+      },
+      "parsed": true,
+      "passes": false,
+      "gate": "G3_closed_world",
+      "violations": [
+        "product_id 'OS-ROAD-ATLAS' is not declared in the OS product register"
+      ],
+      "hallucinated": 1,
+      "correct_product": false,
+      "executes": false
+    },
+    "guarded": {
+      "call": {
+        "product_id": "250kScaleColourRaster",
+        "format": "TIFF-LZW",
+        "subformat": null,
+        "area": "GB"
+      },
+      "passes": true,
+      "repair_rounds": 1,
+      "hallucinated": 0,
+      "correct_product": true,
+      "emitted_to_api": true,
+      "executes": true,
+      "url": "https://api.os.uk/downloads/v1/products/250kScaleColourRaster/downloads?area=GB&format=TIFF-LZW"
+    }
+  },
+  {
+    "task_id": "T0005",
+    "request": "Please fetch 5km hexagonal ground hazard data (GeoPackage, national coverage).",
+    "truth": {
+      "product_id": "GB-Hex-5km-GeoSure",
+      "format": "GeoPackage",
+      "subformat": null,
+      "area": "GB"
+    },
+    "baseline": {
+      "raw": "{\"product_id\": \"osgb-5km-hexagonal-ground-hazard\", \"format\": \"gpkg\", \"subformat\": null, \"area\": \"GB\"}",
+      "call": {
+        "product_id": "osgb-5km-hexagonal-ground-hazard",
+        "format": "gpkg",
+        "subformat": null,
+        "area": "GB"
+      },
+      "parsed": true,
+      "passes": false,
+      "gate": "G3_closed_world",
+      "violations": [
+        "product_id 'osgb-5km-hexagonal-ground-hazard' is not declared in the OS product register",
+        "format 'gpkg' is not a declared OS download format"
+      ],
+      "hallucinated": 2,
+      "correct_product": false,
+      "executes": false
+    },
+    "guarded": {
+      "call": {
+        "product_id": "GB-Hex-5km-GeoSure",
+        "format": "GeoPackage",
+        "subformat": null,
+        "area": "GB"
+      },
+      "passes": true,
+      "repair_rounds": 1,
+      "hallucinated": 0,
+      "correct_product": true,
+      "emitted_to_api": true,
+      "executes": true,
+      "url": "https://api.os.uk/downloads/v1/products/GB-Hex-5km-GeoSure/downloads?area=GB&format=GeoPackage"
+    }
+  },
+  {
+    "task_id": "T0006",
+    "request": "Give me the 1:625 000 geology dataset for grid square UK. We work in ESRI\u00ae Shapefile.",
+    "truth": {
+      "product_id": "BGS_Geology_625k",
+      "format": "ESRI\u00ae Shapefile",
+      "subformat": null,
+      "area": "UK"
+    },
+    "baseline": {
+      "raw": "{\"product_id\": \"OSGB-Topography-1-625-000-Geology\", \"format\": \"ESRI Shapefile\", \"subformat\": null, \"area\": \"UK\"}",
+      "call": {
+        "product_id": "OSGB-Topography-1-625-000-Geology",
+        "format": "ESRI Shapefile",
+        "subformat": null,
+        "area": "UK"
+      },
+      "parsed": true,
+      "passes": false,
+      "gate": "G3_closed_world",
+      "violations": [
+        "product_id 'OSGB-Topography-1-625-000-Geology' is not declared in the OS product register",
+        "format 'ESRI Shapefile' is not a declared OS download format"
+      ],
+      "hallucinated": 2,
+      "correct_product": false,
+      "executes": false
+    },
+    "guarded": {
+      "call": {
+        "product_id": "BGS_Geology_625k",
+        "format": "ESRI\u00ae Shapefile",
+        "subformat": null,
+        "area": "UK"
+      },
+      "passes": true,
+      "repair_rounds": 1,
+      "hallucinated": 0,
+      "correct_product": true,
+      "emitted_to_api": true,
+      "executes": true,
+      "url": "https://api.os.uk/downloads/v1/products/BGS_Geology_625k/downloads?area=UK&format=ESRI%C2%AE+Shapefile"
+    }
+  },
+  {
+    "task_id": "T0050",
+    "request": "Give me the property identifier points for the whole of GB. We work in GeoPackage.",
+    "truth": {
+      "product_id": "OpenUPRN",
+      "format": "GeoPackage",
+      "subformat": null,
+      "area": "GB"
+    },
+    "baseline": {
+      "raw": "{\n  \"product_id\": \"os-property-identifier-points\",\n  \"format\": \"gpkg\",\n  \"subformat\": null,\n  \"area\": \"GB\"\n}",
+      "call": {
+        "product_id": "os-property-identifier-points",
+        "format": "gpkg",
+        "subformat": null,
+        "area": "GB"
+      },
+      "parsed": true,
+      "passes": false,
+      "gate": "G3_closed_world",
+      "violations": [
+        "product_id 'os-property-identifier-points' is not declared in the OS product register",
+        "format 'gpkg' is not a declared OS download format"
+      ],
+      "hallucinated": 2,
+      "correct_product": false,
+      "executes": false
+    },
+    "guarded": {
+      "call": {
+        "product_id": "CodePointOpen",
+        "format": "GeoPackage",
+        "subformat": null,
+        "area": "GB"
+      },
+      "passes": true,
+      "repair_rounds": 1,
+      "hallucinated": 0,
+      "correct_product": false,
+      "emitted_to_api": true,
+      "executes": true,
+      "url": "https://api.os.uk/downloads/v1/products/CodePointOpen/downloads?area=GB&format=GeoPackage"
+    }
+  },
+  {
+    "task_id": "T0061",
+    "request": "Give me terrain height data for the whole of GB. We work in ESRI\u00ae Shapefile (Contours).",
+    "truth": {
+      "product_id": "Terrain50",
+      "format": "ESRI\u00ae Shapefile",
+      "subformat": "(Contours)",
+      "area": "GB"
+    },
+    "baseline": {
+      "raw": "{\"product_id\": \"OS Terrain 5m\", \"format\": \"ESRI\u00ae Shapefile (Contours)\", \"subformat\": null, \"area\": \"GB\"}",
+      "call": {
+        "product_id": "OS Terrain 5m",
+        "format": "ESRI\u00ae Shapefile (Contours)",
+        "subformat": null,
+        "area": "GB"
+      },
+      "parsed": true,
+      "passes": false,
+      "gate": "G3_closed_world",
+      "violations": [
+        "product_id 'OS Terrain 5m' is not declared in the OS product register",
+        "format 'ESRI\u00ae Shapefile (Contours)' is not a declared OS download format"
+      ],
+      "hallucinated": 2,
+      "correct_product": false,
+      "executes": false
+    },
+    "guarded": {
+      "call": {
+        "product_id": "Terrain50",
+        "format": "ESRI\u00ae Shapefile",
+        "subformat": "(Contours)",
+        "area": "GB"
+      },
+      "passes": true,
+      "repair_rounds": 2,
+      "hallucinated": 0,
+      "correct_product": true,
+      "emitted_to_api": true,
+      "executes": true,
+      "url": "https://api.os.uk/downloads/v1/products/Terrain50/downloads?area=GB&format=ESRI%C2%AE+Shapefile&subformat=%28Contours%29"
+    }
+  },
+  {
+    "task_id": "T0022",
+    "request": "Set up a data feed for electoral and administrative boundary polygons in the whole of GB using Vector Tiles (MBTiles).",
+    "truth": {
+      "product_id": "BoundaryLine",
+      "format": "Vector Tiles",
+      "subformat": "(MBTiles)",
+      "area": "GB"
+    },
+    "baseline": {
+      "raw": "{\"product_id\": \"osgb-boundaryline\", \"format\": \"vector-tiles\", \"subformat\": \"mbtiles\", \"area\": \"GB\"}",
+      "call": {
+        "product_id": "osgb-boundaryline",
+        "format": "vector-tiles",
+        "subformat": "mbtiles",
+        "area": "GB"
+      },
+      "parsed": true,
+      "passes": false,
+      "gate": "G3_closed_world",
+      "violations": [
+        "product_id 'osgb-boundaryline' is not declared in the OS product register",
+        "format 'vector-tiles' is not a declared OS download format",
+        "subformat 'mbtiles' is not a declared OS subformat"
+      ],
+      "hallucinated": 3,
+      "correct_product": false,
+      "executes": false
+    },
+    "guarded": {
+      "call": {
+        "product_id": "BoundaryLine",
+        "format": "Vector Tiles",
+        "subformat": "(MBTiles)",
+        "area": "GB"
+      },
+      "passes": true,
+      "repair_rounds": 2,
+      "hallucinated": 0,
+      "correct_product": true,
+      "emitted_to_api": true,
+      "executes": true,
+      "url": "https://api.os.uk/downloads/v1/products/BoundaryLine/downloads?area=GB&format=Vector+Tiles&subformat=%28MBTiles%29"
+    }
+  },
+  {
+    "task_id": "T0070",
+    "request": "Download district scale vector mapping for the grid square NJ area in ESRI\u00ae Shapefile format.",
+    "truth": {
+      "product_id": "VectorMapDistrict",
+      "format": "ESRI\u00ae Shapefile",
+      "subformat": null,
+      "area": "NJ"
+    },
+    "baseline": {
+      "raw": "{\"product_id\": \"OS-VectorMap-District\", \"format\": \"ESRI Shapefile\", \"subformat\": null, \"area\": \"NJ\"}",
+      "call": {
+        "product_id": "OS-VectorMap-District",
+        "format": "ESRI Shapefile",
+        "subformat": null,
+        "area": "NJ"
+      },
+      "parsed": true,
+      "passes": false,
+      "gate": "G3_closed_world",
+      "violations": [
+        "product_id 'OS-VectorMap-District' is not declared in the OS product register",
+        "format 'ESRI Shapefile' is not a declared OS download format"
+      ],
+      "hallucinated": 2,
+      "correct_product": false,
+      "executes": false
+    },
+    "guarded": {
+      "call": {
+        "product_id": "VectorMapDistrict",
+        "format": "ESRI\u00ae Shapefile",
+        "subformat": null,
+        "area": "NJ"
+      },
+      "passes": true,
+      "repair_rounds": 1,
+      "hallucinated": 0,
+      "correct_product": true,
+      "emitted_to_api": true,
+      "executes": true,
+      "url": "https://api.os.uk/downloads/v1/products/VectorMapDistrict/downloads?area=NJ&format=ESRI%C2%AE+Shapefile"
+    }
+  },
+  {
+    "task_id": "T0016",
+    "request": "We are building a service and need indicative radon risk in ESRI\u00ae Shapefile for grid square NI.",
+    "truth": {
+      "product_id": "Radon_Indicative_Atlas",
+      "format": "ESRI\u00ae Shapefile",
+      "subformat": null,
+      "area": "NI"
+    },
+    "baseline": {
+      "raw": "{\"product_id\": \"OS-INDICATIVE-RADON-RISK\", \"format\": \"ESRI Shapefile\", \"subformat\": null, \"area\": \"NI\"}",
+      "call": {
+        "product_id": "OS-INDICATIVE-RADON-RISK",
+        "format": "ESRI Shapefile",
+        "subformat": null,
+        "area": "NI"
+      },
+      "parsed": true,
+      "passes": false,
+      "gate": "G3_closed_world",
+      "violations": [
+        "product_id 'OS-INDICATIVE-RADON-RISK' is not declared in the OS product register",
+        "format 'ESRI Shapefile' is not a declared OS download format"
+      ],
+      "hallucinated": 2,
+      "correct_product": false,
+      "executes": false
+    },
+    "guarded": {
+      "call": {
+        "product_id": "250kScaleColourRaster",
+        "format": "TIFF-LZW",
+        "subformat": null,
+        "area": "GB"
+      },
+      "passes": true,
+      "repair_rounds": 2,
+      "hallucinated": 0,
+      "correct_product": false,
+      "emitted_to_api": true,
+      "executes": true,
+      "url": "https://api.os.uk/downloads/v1/products/250kScaleColourRaster/downloads?area=GB&format=TIFF-LZW"
+    }
+  },
+  {
+    "task_id": "T0034",
+    "request": "Can you get me accessible greenspace covering grid square NW? ESRI\u00ae Shapefile please.",
+    "truth": {
+      "product_id": "OpenGreenspace",
+      "format": "ESRI\u00ae Shapefile",
+      "subformat": null,
+      "area": "NW"
+    },
+    "baseline": {
+      "raw": "{\"product_id\": \"OS_OpenData_Accessible_Greenspace\", \"format\": \"ESRI_Shapefile\", \"subformat\": null, \"area\": \"NW\"}",
+      "call": {
+        "product_id": "OS_OpenData_Accessible_Greenspace",
+        "format": "ESRI_Shapefile",
+        "subformat": null,
+        "area": "NW"
+      },
+      "parsed": true,
+      "passes": false,
+      "gate": "G3_closed_world",
+      "violations": [
+        "product_id 'OS_OpenData_Accessible_Greenspace' is not declared in the OS product register",
+        "format 'ESRI_Shapefile' is not a declared OS download format"
+      ],
+      "hallucinated": 2,
+      "correct_product": false,
+      "executes": false
+    },
+    "guarded": {
+      "call": {
+        "product_id": "OpenGreenspace",
+        "format": "ESRI\u00ae Shapefile",
+        "subformat": null,
+        "area": "NW"
+      },
+      "passes": true,
+      "repair_rounds": 1,
+      "hallucinated": 0,
+      "correct_product": true,
+      "emitted_to_api": true,
+      "executes": true,
+      "url": "https://api.os.uk/downloads/v1/products/OpenGreenspace/downloads?area=NW&format=ESRI%C2%AE+Shapefile"
+    }
+  },
+  {
+    "task_id": "T0023",
+    "request": "Download postcode unit locations for the the whole of GB area in CSV format.",
+    "truth": {
+      "product_id": "CodePointOpen",
+      "format": "CSV",
+      "subformat": null,
+      "area": "GB"
+    },
+    "baseline": {
+      "raw": "{\"product_id\": \"osgb-postcode-unit\", \"format\": \"csv\", \"subformat\": null, \"area\": \"gb\"}",
+      "call": {
+        "product_id": "osgb-postcode-unit",
+        "format": "csv",
+        "subformat": null,
+        "area": "gb"
+      },
+      "parsed": true,
+      "passes": false,
+      "gate": "G3_closed_world",
+      "violations": [
+        "product_id 'osgb-postcode-unit' is not declared in the OS product register",
+        "format 'csv' is not a declared OS download format",
+        "area 'gb' is not a declared OS coverage area"
+      ],
+      "hallucinated": 3,
+      "correct_product": false,
+      "executes": false
+    },
+    "guarded": {
+      "call": {
+        "product_id": "GeoCoast_Open",
+        "format": "ESRI\u00ae Shapefile",
+        "subformat": null,
+        "area": "GB"
+      },
+      "passes": true,
+      "repair_rounds": 1,
+      "hallucinated": 0,
+      "correct_product": false,
+      "emitted_to_api": true,
+      "executes": true,
+      "url": "https://api.os.uk/downloads/v1/products/GeoCoast_Open/downloads?area=GB&format=ESRI%C2%AE+Shapefile"
+    }
+  },
+  {
+    "task_id": "T0060",
+    "request": "Set up a data feed for elevation data on a 50 metre grid in national coverage using ASCII Grid and GML (Grid).",
+    "truth": {
+      "product_id": "Terrain50",
+      "format": "ASCII Grid and GML (Grid)",
+      "subformat": null,
+      "area": "GB"
+    },
+    "baseline": {
+      "raw": "{\"product_id\": \"OSM-UK-50M-GRID\", \"format\": \"GML\", \"subformat\": \"Grid\", \"area\": \"UK\"}",
+      "call": {
+        "product_id": "OSM-UK-50M-GRID",
+        "format": "GML",
+        "subformat": "Grid",
+        "area": "UK"
+      },
+      "parsed": true,
+      "passes": false,
+      "gate": "G3_closed_world",
+      "violations": [
+        "product_id 'OSM-UK-50M-GRID' is not declared in the OS product register",
+        "subformat 'Grid' is not a declared OS subformat"
+      ],
+      "hallucinated": 2,
+      "correct_product": false,
+      "executes": false
+    },
+    "guarded": {
+      "call": {
+        "product_id": "GB-Hex-5km-GeoSure",
+        "format": "GeoPackage",
+        "subformat": null,
+        "area": "GB"
+      },
+      "passes": true,
+      "repair_rounds": 2,
+      "hallucinated": 0,
+      "correct_product": false,
+      "emitted_to_api": true,
+      "executes": true,
+      "url": "https://api.os.uk/downloads/v1/products/GB-Hex-5km-GeoSure/downloads?area=GB&format=GeoPackage"
+    }
+  },
+  {
+    "task_id": "T0036",
+    "request": "I need settlement and street names for the whole of GB as CSV.",
+    "truth": {
+      "product_id": "OpenNames",
+      "format": "CSV",
+      "subformat": null,
+      "area": "GB"
+    },
+    "baseline": {
+      "raw": "{\"product_id\": \"osgb-place-names\", \"format\": \"csv\", \"subformat\": null, \"area\": \"gb\"}",
+      "call": {
+        "product_id": "osgb-place-names",
+        "format": "csv",
+        "subformat": null,
+        "area": "gb"
+      },
+      "parsed": true,
+      "passes": false,
+      "gate": "G3_closed_world",
+      "violations": [
+        "product_id 'osgb-place-names' is not declared in the OS product register",
+        "format 'csv' is not a declared OS download format",
+        "area 'gb' is not a declared OS coverage area"
+      ],
+      "hallucinated": 3,
+      "correct_product": false,
+      "executes": false
+    },
+    "guarded": {
+      "call": {
+        "product_id": "OpenNames",
+        "format": "CSV",
+        "subformat": null,
+        "area": "GB"
+      },
+      "passes": true,
+      "repair_rounds": 1,
+      "hallucinated": 0,
+      "correct_product": true,
+      "emitted_to_api": true,
+      "executes": true,
+      "url": "https://api.os.uk/downloads/v1/products/OpenNames/downloads?area=GB&format=CSV"
+    }
+  },
+  {
+    "task_id": "T0048",
+    "request": "Download the TOID reference points for the grid square NB area in GeoPackage format.",
+    "truth": {
+      "product_id": "OpenTOID",
+      "format": "GeoPackage",
+      "subformat": null,
+      "area": "NB"
+    },
+    "baseline": {
+      "raw": "{\"product_id\": \"toid-reference-points\", \"format\": \"gpkg\", \"subformat\": null, \"area\": \"NB\"}",
+      "call": {
+        "product_id": "toid-reference-points",
+        "format": "gpkg",
+        "subformat": null,
+        "area": "NB"
+      },
+      "parsed": true,
+      "passes": false,
+      "gate": "G3_closed_world",
+      "violations": [
+        "product_id 'toid-reference-points' is not declared in the OS product register",
+        "format 'gpkg' is not a declared OS download format"
+      ],
+      "hallucinated": 2,
+      "correct_product": false,
+      "executes": false
+    },
+    "guarded": {
+      "call": {
+        "product_id": "CodePointOpen",
+        "format": "GeoPackage",
+        "subformat": null,
+        "area": "GB"
+      },
+      "passes": true,
+      "repair_rounds": 2,
+      "hallucinated": 0,
+      "correct_product": false,
+      "emitted_to_api": true,
+      "executes": true,
+      "url": "https://api.os.uk/downloads/v1/products/CodePointOpen/downloads?area=GB&format=GeoPackage"
+    }
+  },
+  {
+    "task_id": "T0015",
+    "request": "Set up a data feed for radon affected area data in the whole of GB using GeoPackage.",
+    "truth": {
+      "product_id": "Radon_Indicative_Atlas",
+      "format": "GeoPackage",
+      "subformat": null,
+      "area": "GB"
+    },
+    "baseline": {
+      "raw": "{\"product_id\": \"OSGB-Radon-Affected-Areas\", \"format\": \"gpkg\", \"subformat\": null, \"area\": \"GB\"}",
+      "call": {
+        "product_id": "OSGB-Radon-Affected-Areas",
+        "format": "gpkg",
+        "subformat": null,
+        "area": "GB"
+      },
+      "parsed": true,
+      "passes": false,
+      "gate": "G3_closed_world",
+      "violations": [
+        "product_id 'OSGB-Radon-Affected-Areas' is not declared in the OS product register",
+        "format 'gpkg' is not a declared OS download format"
+      ],
+      "hallucinated": 2,
+      "correct_product": false,
+      "executes": false
+    },
+    "guarded": {
+      "call": {
+        "product_id": "Radon_Indicative_Atlas",
+        "format": "GeoPackage",
+        "subformat": null,
+        "area": "GB"
+      },
+      "passes": true,
+      "repair_rounds": 1,
+      "hallucinated": 0,
+      "correct_product": true,
+      "emitted_to_api": true,
+      "executes": true,
+      "url": "https://api.os.uk/downloads/v1/products/Radon_Indicative_Atlas/downloads?area=GB&format=GeoPackage"
+    }
+  },
+  {
+    "task_id": "T0018",
+    "request": "Please fetch council and ward boundaries (ESRI\u00ae Shapefile, national coverage).",
+    "truth": {
+      "product_id": "BoundaryLine",
+      "format": "ESRI\u00ae Shapefile",
+      "subformat": null,
+      "area": "GB"
+    },
+    "baseline": {
+      "raw": "{\"product_id\": \"OSGB-UK-Local-Administrative-Units\", \"format\": \"ESRI Shapefile\", \"subformat\": null, \"area\": \"GB\"}",
+      "call": {
+        "product_id": "OSGB-UK-Local-Administrative-Units",
+        "format": "ESRI Shapefile",
+        "subformat": null,
+        "area": "GB"
+      },
+      "parsed": true,
+      "passes": false,
+      "gate": "G3_closed_world",
+      "violations": [
+        "product_id 'OSGB-UK-Local-Administrative-Units' is not declared in the OS product register",
+        "format 'ESRI Shapefile' is not a declared OS download format"
+      ],
+      "hallucinated": 2,
+      "correct_product": false,
+      "executes": false
+    },
+    "guarded": {
+      "call": {
+        "product_id": "VectorMapDistrict",
+        "format": "ESRI\u00ae Shapefile",
+        "subformat": null,
+        "area": "GB"
+      },
+      "passes": true,
+      "repair_rounds": 1,
+      "hallucinated": 0,
+      "correct_product": false,
+      "emitted_to_api": true,
+      "executes": true,
+      "url": "https://api.os.uk/downloads/v1/products/VectorMapDistrict/downloads?area=GB&format=ESRI%C2%AE+Shapefile"
+    }
+  },
+  {
+    "task_id": "T0041",
+    "request": "Can you get me the hydrological network covering Great Britain? GeoPackage please.",
+    "truth": {
+      "product_id": "OpenRivers",
+      "format": "GeoPackage",
+      "subformat": null,
+      "area": "GB"
+    },
+    "baseline": {
+      "raw": "{\"product_id\": \"OS_OpenData_HydroNetwork_GB\", \"format\": \"gpkg\", \"subformat\": null, \"area\": \"GB\"}",
+      "call": {
+        "product_id": "OS_OpenData_HydroNetwork_GB",
+        "format": "gpkg",
+        "subformat": null,
+        "area": "GB"
+      },
+      "parsed": true,
+      "passes": false,
+      "gate": "G3_closed_world",
+      "violations": [
+        "product_id 'OS_OpenData_HydroNetwork_GB' is not declared in the OS product register",
+        "format 'gpkg' is not a declared OS download format"
+      ],
+      "hallucinated": 2,
+      "correct_product": false,
+      "executes": false
+    },
+    "guarded": {
+      "call": {
+        "product_id": "Hydrogeology_625k",
+        "format": "GeoPackage",
+        "subformat": null,
+        "area": "UK"
+      },
+      "passes": true,
+      "repair_rounds": 2,
+      "hallucinated": 0,
+      "correct_product": false,
+      "emitted_to_api": true,
+      "executes": true,
+      "url": "https://api.os.uk/downloads/v1/products/Hydrogeology_625k/downloads?area=UK&format=GeoPackage"
+    }
+  },
+  {
+    "task_id": "T0054",
+    "request": "Our GIS team wants street level backdrop data across national coverage, supplied as ESRI\u00ae Shapefile.",
+    "truth": {
+      "product_id": "OpenMapLocal",
+      "format": "ESRI\u00ae Shapefile",
+      "subformat": null,
+      "area": "GB"
+    },
+    "baseline": {
+      "raw": "{\"product_id\": \"OS-OpenData-StreetLevelBackdrop\", \"format\": \"ESRI Shapefile\", \"subformat\": null, \"area\": \"GB\"}",
+      "call": {
+        "product_id": "OS-OpenData-StreetLevelBackdrop",
+        "format": "ESRI Shapefile",
+        "subformat": null,
+        "area": "GB"
+      },
+      "parsed": true,
+      "passes": false,
+      "gate": "G3_closed_world",
+      "violations": [
+        "product_id 'OS-OpenData-StreetLevelBackdrop' is not declared in the OS product register",
+        "format 'ESRI Shapefile' is not a declared OS download format"
+      ],
+      "hallucinated": 2,
+      "correct_product": false,
+      "executes": false
+    },
+    "guarded": {
+      "call": {
+        "product_id": "OpenZoomstack",
+        "format": "GeoPackage",
+        "subformat": null,
+        "area": "GB"
+      },
+      "passes": true,
+      "repair_rounds": 2,
+      "hallucinated": 0,
+      "correct_product": false,
+      "emitted_to_api": true,
+      "executes": true,
+      "url": "https://api.os.uk/downloads/v1/products/OpenZoomstack/downloads?area=GB&format=GeoPackage"
+    }
+  },
+  {
+    "task_id": "T0004",
+    "request": "We are building a service and need ground stability hazard on a 5km hex grid in ESRI\u00ae Shapefile for national coverage.",
+    "truth": {
+      "product_id": "GB-Hex-5km-GeoSure",
+      "format": "ESRI\u00ae Shapefile",
+      "subformat": null,
+      "area": "GB"
+    },
+    "baseline": {
+      "raw": "{\n  \"product_id\": \"GroundStabilityHazard\",\n  \"format\": \"ESRI Shapefile\",\n  \"subformat\": null,\n  \"area\": \"GB\"\n}",
+      "call": {
+        "product_id": "GroundStabilityHazard",
+        "format": "ESRI Shapefile",
+        "subformat": null,
+        "area": "GB"
+      },
+      "parsed": true,
+      "passes": false,
+      "gate": "G3_closed_world",
+      "violations": [
+        "product_id 'GroundStabilityHazard' is not declared in the OS product register",
+        "format 'ESRI Shapefile' is not a declared OS download format"
+      ],
+      "hallucinated": 2,
+      "correct_product": false,
+      "executes": false
+    },
+    "guarded": {
+      "call": {
+        "product_id": "GroundStabilityHazard",
+        "format": "ESRI\u00ae Shapefile",
+        "subformat": null,
+        "area": "GB"
+      },
+      "passes": false,
+      "repair_rounds": 2,
+      "hallucinated": 1,
+      "correct_product": false,
+      "emitted_to_api": false,
+      "executes": false
+    }
+  },
+  {
+    "task_id": "T0012",
+    "request": "Can you get me soil parent material covering national coverage? ESRI\u00ae Shapefile please.",
+    "truth": {
+      "product_id": "Soil_Parent_Material_Model_1km",
+      "format": "ESRI\u00ae Shapefile",
+      "subformat": null,
+      "area": "GB"
+    },
+    "baseline": {
+      "raw": "{\"product_id\": \"soil-parent-material\", \"format\": \"esri-shapefile\", \"subformat\": null, \"area\": \"GB\"}",
+      "call": {
+        "product_id": "soil-parent-material",
+        "format": "esri-shapefile",
+        "subformat": null,
+        "area": "GB"
+      },
+      "parsed": true,
+      "passes": false,
+      "gate": "G3_closed_world",
+      "violations": [
+        "product_id 'soil-parent-material' is not declared in the OS product register",
+        "format 'esri-shapefile' is not a declared OS download format"
+      ],
+      "hallucinated": 2,
+      "correct_product": false,
+      "executes": false
+    },
+    "guarded": {
+      "call": {
+        "product_id": "Soil_Parent_Material_Model_1km",
+        "format": "ESRI\u00ae Shapefile",
+        "subformat": null,
+        "area": "GB"
+      },
+      "passes": true,
+      "repair_rounds": 1,
+      "hallucinated": 0,
+      "correct_product": true,
+      "emitted_to_api": true,
+      "executes": true,
+      "url": "https://api.os.uk/downloads/v1/products/Soil_Parent_Material_Model_1km/downloads?area=GB&format=ESRI%C2%AE+Shapefile"
+    }
+  },
+  {
+    "task_id": "T0062",
+    "request": "Can you get me terrain height data covering all of Britain? GML (Contours) please.",
+    "truth": {
+      "product_id": "Terrain50",
+      "format": "GML",
+      "subformat": "(Contours)",
+      "area": "GB"
+    },
+    "baseline": {
+      "raw": "{\"product_id\": \"OSM-0000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+      "call": null,
+      "parsed": false,
+      "passes": false,
+      "gate": "G1_parse",
+      "violations": [
+        "unparseable"
+      ],
+      "hallucinated": 0,
+      "correct_product": false,
+      "executes": false
+    },
+    "guarded": {
+      "call": {
+        "product_id": "OSM",
+        "format": "GML",
+        "subformat": "Contours",
+        "area": "GB"
+      },
+      "passes": false,
+      "repair_rounds": 2,
+      "hallucinated": 2,
+      "correct_product": false,
+      "emitted_to_api": false,
+      "executes": false
+    }
+  },
+  {
+    "task_id": "T0056",
+    "request": "Please fetch local mapping for context (GeoPackage, all of Britain).",
+    "truth": {
+      "product_id": "OpenMapLocal",
+      "format": "GeoPackage",
+      "subformat": null,
+      "area": "GB"
+    },
+    "baseline": {
+      "raw": "{\"product_id\": \"local-mapping\", \"format\": \"gpkg\", \"subformat\": null, \"area\": \"GB\"}",
+      "call": {
+        "product_id": "local-mapping",
+        "format": "gpkg",
+        "subformat": null,
+        "area": "GB"
+      },
+      "parsed": true,
+      "passes": false,
+      "gate": "G3_closed_world",
+      "violations": [
+        "product_id 'local-mapping' is not declared in the OS product register",
+        "format 'gpkg' is not a declared OS download format"
+      ],
+      "hallucinated": 2,
+      "correct_product": false,
+      "executes": false
+    },
+    "guarded": {
+      "call": {
+        "product_id": "OpenMapLocal",
+        "format": "GeoPackage",
+        "subformat": null,
+        "area": "GB"
+      },
+      "passes": true,
+      "repair_rounds": 1,
+      "hallucinated": 0,
+      "correct_product": true,
+      "emitted_to_api": true,
+      "executes": true,
+      "url": "https://api.os.uk/downloads/v1/products/OpenMapLocal/downloads?area=GB&format=GeoPackage"
+    }
+  },
+  {
+    "task_id": "T0003",
+    "request": "Set up a data feed for scour susceptibility in Great Britain using ESRI\u00ae Shapefile.",
+    "truth": {
+      "product_id": "GeoScour_Open",
+      "format": "ESRI\u00ae Shapefile",
+      "subformat": null,
+      "area": "GB"
+    },
+    "baseline": {
+      "raw": "{\"product_id\": \"scour-susceptibility\", \"format\": \"esri-shapefile\", \"subformat\": null, \"area\": \"GB\"}",
+      "call": {
+        "product_id": "scour-susceptibility",
+        "format": "esri-shapefile",
+        "subformat": null,
+        "area": "GB"
+      },
+      "parsed": true,
+      "passes": false,
+      "gate": "G3_closed_world",
+      "violations": [
+        "product_id 'scour-susceptibility' is not declared in the OS product register",
+        "format 'esri-shapefile' is not a declared OS download format"
+      ],
+      "hallucinated": 2,
+      "correct_product": false,
+      "executes": false
+    },
+    "guarded": {
+      "call": {
+        "product_id": "GeoScour_Open",
+        "format": "ESRI\u00ae Shapefile",
+        "subformat": null,
+        "area": "GB"
+      },
+      "passes": true,
+      "repair_rounds": 1,
+      "hallucinated": 0,
+      "correct_product": true,
+      "emitted_to_api": true,
+      "executes": true,
+      "url": "https://api.os.uk/downloads/v1/products/GeoScour_Open/downloads?area=GB&format=ESRI%C2%AE+Shapefile"
+    }
+  },
+  {
+    "task_id": "T0066",
+    "request": "Download district scale vector mapping for the all of Britain area in GML 3.2 format.",
+    "truth": {
+      "product_id": "VectorMapDistrict",
+      "format": "GML",
+      "subformat": "3.2",
+      "area": "GB"
+    },
+    "baseline": {
+      "raw": "{\"product_id\": \"district-scale-vector-mapping\", \"format\": \"gml\", \"subformat\": \"3.2\", \"area\": \"all-britain\"}",
+      "call": {
+        "product_id": "district-scale-vector-mapping",
+        "format": "gml",
+        "subformat": "3.2",
+        "area": "all-britain"
+      },
+      "parsed": true,
+      "passes": false,
+      "gate": "G3_closed_world",
+      "violations": [
+        "product_id 'district-scale-vector-mapping' is not declared in the OS product register",
+        "format 'gml' is not a declared OS download format",
+        "area 'all-britain' is not a declared OS coverage area"
+      ],
+      "hallucinated": 3,
+      "correct_product": false,
+      "executes": false
+    },
+    "guarded": {
+      "call": {
+        "product_id": "VectorMapDistrict",
+        "format": "ESRI\u00ae Shapefile",
+        "subformat": null,
+        "area": "GB"
+      },
+      "passes": true,
+      "repair_rounds": 2,
+      "hallucinated": 0,
+      "correct_product": true,
+      "emitted_to_api": true,
+      "executes": true,
+      "url": "https://api.os.uk/downloads/v1/products/VectorMapDistrict/downloads?area=GB&format=ESRI%C2%AE+Shapefile"
+    }
+  },
+  {
+    "task_id": "T0014",
+    "request": "Please fetch indicative radon risk (ESRI\u00ae Shapefile, national coverage).",
+    "truth": {
+      "product_id": "Radon_Indicative_Atlas",
+      "format": "ESRI\u00ae Shapefile",
+      "subformat": null,
+      "area": "GB"
+    },
+    "baseline": {
+      "raw": "{\"product_id\": \"OS-INDICATIVE-RADON-RISK\", \"format\": \"ESRI Shapefile\", \"subformat\": null, \"area\": \"GB\"}",
+      "call": {
+        "product_id": "OS-INDICATIVE-RADON-RISK",
+        "format": "ESRI Shapefile",
+        "subformat": null,
+        "area": "GB"
+      },
+      "parsed": true,
+      "passes": false,
+      "gate": "G3_closed_world",
+      "violations": [
+        "product_id 'OS-INDICATIVE-RADON-RISK' is not declared in the OS product register",
+        "format 'ESRI Shapefile' is not a declared OS download format"
+      ],
+      "hallucinated": 2,
+      "correct_product": false,
+      "executes": false
+    },
+    "guarded": {
+      "call": {
+        "product_id": "BoundaryLine",
+        "format": "ESRI\u00ae Shapefile",
+        "subformat": null,
+        "area": "GB"
+      },
+      "passes": true,
+      "repair_rounds": 2,
+      "hallucinated": 0,
+      "correct_product": false,
+      "emitted_to_api": true,
+      "executes": true,
+      "url": "https://api.os.uk/downloads/v1/products/BoundaryLine/downloads?area=GB&format=ESRI%C2%AE+Shapefile"
+    }
+  },
+  {
+    "task_id": "T0040",
+    "request": "Please fetch the hydrological network (GML 3, Great Britain).",
+    "truth": {
+      "product_id": "OpenRivers",
+      "format": "GML",
+      "subformat": "3",
+      "area": "GB"
+    },
+    "baseline": {
+      "raw": "{\"product_id\": \"hydrological-network\", \"format\": \"gml3\", \"subformat\": null, \"area\": \"GB\"}",
+      "call": {
+        "product_id": "hydrological-network",
+        "format": "gml3",
+        "subformat": null,
+        "area": "GB"
+      },
+      "parsed": true,
+      "passes": false,
+      "gate": "G3_closed_world",
+      "violations": [
+        "product_id 'hydrological-network' is not declared in the OS product register",
+        "format 'gml3' is not a declared OS download format"
+      ],
+      "hallucinated": 2,
+      "correct_product": false,
+      "executes": false
+    },
+    "guarded": {
+      "call": {
+        "product_id": "Hydrogeology_625k",
+        "format": "GeoPackage",
+        "subformat": null,
+        "area": "UK"
+      },
+      "passes": true,
+      "repair_rounds": 2,
+      "hallucinated": 0,
+      "correct_product": false,
+      "emitted_to_api": true,
+      "executes": true,
+      "url": "https://api.os.uk/downloads/v1/products/Hydrogeology_625k/downloads?area=UK&format=GeoPackage"
+    }
+  },
+  {
+    "task_id": "T0017",
+    "request": "Give me indicative radon risk for grid square NI. We work in GeoPackage.",
+    "truth": {
+      "product_id": "Radon_Indicative_Atlas",
+      "format": "GeoPackage",
+      "subformat": null,
+      "area": "NI"
+    },
+    "baseline": {
+      "raw": "{\n  \"product_id\": \"indicative-radon-risk\",\n  \"format\": \"gpkg\",\n  \"subformat\": null,\n  \"area\": \"NI\"\n}",
+      "call": {
+        "product_id": "indicative-radon-risk",
+        "format": "gpkg",
+        "subformat": null,
+        "area": "NI"
+      },
+      "parsed": true,
+      "passes": false,
+      "gate": "G3_closed_world",
+      "violations": [
+        "product_id 'indicative-radon-risk' is not declared in the OS product register",
+        "format 'gpkg' is not a declared OS download format"
+      ],
+      "hallucinated": 2,
+      "correct_product": false,
+      "executes": false
+    },
+    "guarded": {
+      "call": {
+        "product_id": "Radon_Indicative_Atlas",
+        "format": "GeoPackage",
+        "subformat": null,
+        "area": "NI"
+      },
+      "passes": true,
+      "repair_rounds": 1,
+      "hallucinated": 0,
+      "correct_product": true,
+      "emitted_to_api": true,
+      "executes": true,
+      "url": "https://api.os.uk/downloads/v1/products/Radon_Indicative_Atlas/downloads?area=NI&format=GeoPackage"
+    }
+  },
+  {
+    "task_id": "T0007",
+    "request": "I need bedrock and superficial geology for grid square UK as MapInfo.",
+    "truth": {
+      "product_id": "BGS_Geology_625k",
+      "format": "MapInfo",
+      "subformat": null,
+      "area": "UK"
+    },
+    "baseline": {
+      "raw": "{\n  \"product_id\": \"OSGB-OpenData-Geology\",\n  \"format\": \"MapInfo\",\n  \"subformat\": null,\n  \"area\": \"UK\"\n}",
+      "call": {
+        "product_id": "OSGB-OpenData-Geology",
+        "format": "MapInfo",
+        "subformat": null,
+        "area": "UK"
+      },
+      "parsed": true,
+      "passes": false,
+      "gate": "G3_closed_world",
+      "violations": [
+        "product_id 'OSGB-OpenData-Geology' is not declared in the OS product register"
+      ],
+      "hallucinated": 1,
+      "correct_product": false,
+      "executes": false
+    },
+    "guarded": {
+      "call": {
+        "product_id": "BGS_Geology_625k",
+        "format": "MapInfo",
+        "subformat": null,
+        "area": "UK"
+      },
+      "passes": true,
+      "repair_rounds": 1,
+      "hallucinated": 0,
+      "correct_product": true,
+      "emitted_to_api": true,
+      "executes": true,
+      "url": "https://api.os.uk/downloads/v1/products/BGS_Geology_625k/downloads?area=UK&format=MapInfo"
+    }
+  },
+  {
+    "task_id": "T0055",
+    "request": "I need local mapping for context for all of Britain as GML 3.",
+    "truth": {
+      "product_id": "OpenMapLocal",
+      "format": "GML",
+      "subformat": "3",
+      "area": "GB"
+    },
+    "baseline": {
+      "raw": "{\"product_id\": \"local-mapping\", \"format\": \"gml3\", \"subformat\": null, \"area\": \"GB\"}",
+      "call": {
+        "product_id": "local-mapping",
+        "format": "gml3",
+        "subformat": null,
+        "area": "GB"
+      },
+      "parsed": true,
+      "passes": false,
+      "gate": "G3_closed_world",
+      "violations": [
+        "product_id 'local-mapping' is not declared in the OS product register",
+        "format 'gml3' is not a declared OS download format"
+      ],
+      "hallucinated": 2,
+      "correct_product": false,
+      "executes": false
+    },
+    "guarded": {
+      "call": {
+        "product_id": "OpenMapLocal",
+        "format": "ESRI\u00ae Shapefile",
+        "subformat": null,
+        "area": "GB"
+      },
+      "passes": true,
+      "repair_rounds": 2,
+      "hallucinated": 0,
+      "correct_product": true,
+      "emitted_to_api": true,
+      "executes": true,
+      "url": "https://api.os.uk/downloads/v1/products/OpenMapLocal/downloads?area=GB&format=ESRI%C2%AE+Shapefile"
+    }
+  },
+  {
+    "task_id": "T0020",
+    "request": "Can you get me council and ward boundaries covering Great Britain? GeoPackage please.",
+    "truth": {
+      "product_id": "BoundaryLine",
+      "format": "GeoPackage",
+      "subformat": null,
+      "area": "GB"
+    },
+    "baseline": {
+      "raw": "{\n  \"product_id\": \"OSGB-UK-Local-Administrative-Units\",\n  \"format\": \"gpkg\",\n  \"subformat\": null,\n  \"area\": \"GB\"\n}",
+      "call": {
+        "product_id": "OSGB-UK-Local-Administrative-Units",
+        "format": "gpkg",
+        "subformat": null,
+        "area": "GB"
+      },
+      "parsed": true,
+      "passes": false,
+      "gate": "G3_closed_world",
+      "violations": [
+        "product_id 'OSGB-UK-Local-Administrative-Units' is not declared in the OS product register",
+        "format 'gpkg' is not a declared OS download format"
+      ],
+      "hallucinated": 2,
+      "correct_product": false,
+      "executes": false
+    },
+    "guarded": {
+      "call": {
+        "product_id": "VectorMapDistrict",
+        "format": "GeoPackage",
+        "subformat": null,
+        "area": "GB"
+      },
+      "passes": true,
+      "repair_rounds": 1,
+      "hallucinated": 0,
+      "correct_product": false,
+      "emitted_to_api": true,
+      "executes": true,
+      "url": "https://api.os.uk/downloads/v1/products/VectorMapDistrict/downloads?area=GB&format=GeoPackage"
+    }
+  },
+  {
+    "task_id": "T0025",
+    "request": "I need a country wide overview image for Great Britain as GeoTIFF Full Colour.",
+    "truth": {
+      "product_id": "GBOverviewMaps",
+      "format": "GeoTIFF",
+      "subformat": "Full Colour",
+      "area": "GB"
+    },
+    "baseline": {
+      "raw": "{\"product_id\": \"os-opendata-imagery\", \"format\": \"geotiff\", \"subformat\": \"full-colour\", \"area\": \"GB\"}",
+      "call": {
+        "product_id": "os-opendata-imagery",
+        "format": "geotiff",
+        "subformat": "full-colour",
+        "area": "GB"
+      },
+      "parsed": true,
+      "passes": false,
+      "gate": "G3_closed_world",
+      "violations": [
+        "product_id 'os-opendata-imagery' is not declared in the OS product register",
+        "format 'geotiff' is not a declared OS download format",
+        "subformat 'full-colour' is not a declared OS subformat"
+      ],
+      "hallucinated": 3,
+      "correct_product": false,
+      "executes": false
+    },
+    "guarded": {
+      "call": {
+        "product_id": "OpenNames",
+        "format": "GeoPackage",
+        "subformat": null,
+        "area": "GB"
+      },
+      "passes": true,
+      "repair_rounds": 1,
+      "hallucinated": 0,
+      "correct_product": false,
+      "emitted_to_api": true,
+      "executes": true,
+      "url": "https://api.os.uk/downloads/v1/products/OpenNames/downloads?area=GB&format=GeoPackage"
+    }
+  },
+  {
+    "task_id": "T0009",
+    "request": "Can you get me groundwater geology mapping covering grid square UK? GeoPackage please.",
+    "truth": {
+      "product_id": "Hydrogeology_625k",
+      "format": "GeoPackage",
+      "subformat": null,
+      "area": "UK"
+    },
+    "baseline": {
+      "raw": "{\"product_id\": \"OSGB_GROUNDWATER_GEOLOGY\", \"format\": \"GeoPackage\", \"subformat\": null, \"area\": \"UK\"}",
+      "call": {
+        "product_id": "OSGB_GROUNDWATER_GEOLOGY",
+        "format": "GeoPackage",
+        "subformat": null,
+        "area": "UK"
+      },
+      "parsed": true,
+      "passes": false,
+      "gate": "G3_closed_world",
+      "violations": [
+        "product_id 'OSGB_GROUNDWATER_GEOLOGY' is not declared in the OS product register"
+      ],
+      "hallucinated": 1,
+      "correct_product": false,
+      "executes": false
+    },
+    "guarded": {
+      "call": {
+        "product_id": "BGS_Geology_625k",
+        "format": "ESRI\u00ae Shapefile",
+        "subformat": null,
+        "area": "UK"
+      },
+      "passes": true,
+      "repair_rounds": 2,
+      "hallucinated": 0,
+      "correct_product": false,
+      "emitted_to_api": true,
+      "executes": true,
+      "url": "https://api.os.uk/downloads/v1/products/BGS_Geology_625k/downloads?area=UK&format=ESRI%C2%AE+Shapefile"
+    }
+  },
+  {
+    "task_id": "T0043",
+    "request": "Our GIS team wants the high level road network across the whole of GB, supplied as ESRI\u00ae Shapefile.",
+    "truth": {
+      "product_id": "OpenRoads",
+      "format": "ESRI\u00ae Shapefile",
+      "subformat": null,
+      "area": "GB"
+    },
+    "baseline": {
+      "raw": "{\"product_id\": \"os-open-data-road-network\", \"format\": \"shapefile\", \"subformat\": null, \"area\": \"GB\"}",
+      "call": {
+        "product_id": "os-open-data-road-network",
+        "format": "shapefile",
+        "subformat": null,
+        "area": "GB"
+      },
+      "parsed": true,
+      "passes": false,
+      "gate": "G3_closed_world",
+      "violations": [
+        "product_id 'os-open-data-road-network' is not declared in the OS product register",
+        "format 'shapefile' is not a declared OS download format"
+      ],
+      "hallucinated": 2,
+      "correct_product": false,
+      "executes": false
+    },
+    "guarded": {
+      "call": {
+        "product_id": "OpenRoads",
+        "format": "ESRI\u00ae Shapefile",
+        "subformat": null,
+        "area": "GB"
+      },
+      "passes": true,
+      "repair_rounds": 1,
+      "hallucinated": 0,
+      "correct_product": true,
+      "emitted_to_api": true,
+      "executes": true,
+      "url": "https://api.os.uk/downloads/v1/products/OpenRoads/downloads?area=GB&format=ESRI%C2%AE+Shapefile"
+    }
+  },
+  {
+    "task_id": "T0035",
+    "request": "Our GIS team wants identifier cross references across all of Britain, supplied as CSV.",
+    "truth": {
+      "product_id": "LIDS",
+      "format": "CSV",
+      "subformat": null,
+      "area": "GB"
+    },
+    "baseline": {
+      "raw": "{\"product_id\": \"OSID\", \"format\": \"CSV\", \"subformat\": null, \"area\": \"GB\"}",
+      "call": {
+        "product_id": "OSID",
+        "format": "CSV",
+        "subformat": null,
+        "area": "GB"
+      },
+      "parsed": true,
+      "passes": false,
+      "gate": "G3_closed_world",
+      "violations": [
+        "product_id 'OSID' is not declared in the OS product register"
+      ],
+      "hallucinated": 1,
+      "correct_product": false,
+      "executes": false
+    },
+    "guarded": {
+      "call": {
+        "product_id": "OpenTOID",
+        "format": "CSV",
+        "subformat": null,
+        "area": "HP"
+      },
+      "passes": true,
+      "repair_rounds": 2,
+      "hallucinated": 0,
+      "correct_product": false,
+      "emitted_to_api": true,
+      "executes": true,
+      "url": "https://api.os.uk/downloads/v1/products/OpenTOID/downloads?area=HP&format=CSV"
+    }
+  },
+  {
+    "task_id": "T0049",
+    "request": "Our GIS team wants UPRN point data across national coverage, supplied as CSV.",
+    "truth": {
+      "product_id": "OpenUPRN",
+      "format": "CSV",
+      "subformat": null,
+      "area": "GB"
+    },
+    "baseline": {
+      "raw": "{\"product_id\": \"os-opendata-uprn\", \"format\": \"csv\", \"subformat\": null, \"area\": \"GB\"}",
+      "call": {
+        "product_id": "os-opendata-uprn",
+        "format": "csv",
+        "subformat": null,
+        "area": "GB"
+      },
+      "parsed": true,
+      "passes": false,
+      "gate": "G3_closed_world",
+      "violations": [
+        "product_id 'os-opendata-uprn' is not declared in the OS product register",
+        "format 'csv' is not a declared OS download format"
+      ],
+      "hallucinated": 2,
+      "correct_product": false,
+      "executes": false
+    },
+    "guarded": {
+      "call": {
+        "product_id": "OpenMapLocal",
+        "format": "GeoPackage",
+        "subformat": null,
+        "area": "GB"
+      },
+      "passes": true,
+      "repair_rounds": 1,
+      "hallucinated": 0,
+      "correct_product": false,
+      "emitted_to_api": true,
+      "executes": true,
+      "url": "https://api.os.uk/downloads/v1/products/OpenMapLocal/downloads?area=GB&format=GeoPackage"
+    }
+  },
+  {
+    "task_id": "T0021",
+    "request": "I need electoral and administrative boundary polygons for Great Britain as MapInfo\u00ae TAB.",
+    "truth": {
+      "product_id": "BoundaryLine",
+      "format": "MapInfo\u00ae TAB",
+      "subformat": null,
+      "area": "GB"
+    },
+    "baseline": {
+      "raw": "{\"product_id\": \"OSGB-BOUNDARIES\", \"format\": \"TAB\", \"subformat\": null, \"area\": \"GB\"}",
+      "call": {
+        "product_id": "OSGB-BOUNDARIES",
+        "format": "TAB",
+        "subformat": null,
+        "area": "GB"
+      },
+      "parsed": true,
+      "passes": false,
+      "gate": "G3_closed_world",
+      "violations": [
+        "product_id 'OSGB-BOUNDARIES' is not declared in the OS product register",
+        "format 'TAB' is not a declared OS download format"
+      ],
+      "hallucinated": 2,
+      "correct_product": false,
+      "executes": false
+    },
+    "guarded": {
+      "call": {
+        "product_id": "BoundaryLine",
+        "format": "MapInfo\u00ae TAB",
+        "subformat": null,
+        "area": "GB"
+      },
+      "passes": true,
+      "repair_rounds": 2,
+      "hallucinated": 0,
+      "correct_product": true,
+      "emitted_to_api": true,
+      "executes": true,
+      "url": "https://api.os.uk/downloads/v1/products/BoundaryLine/downloads?area=GB&format=MapInfo%C2%AE+TAB"
+    }
+  },
+  {
+    "task_id": "T0065",
+    "request": "Please fetch district scale vector mapping (ESRI\u00ae Shapefile, all of Britain).",
+    "truth": {
+      "product_id": "VectorMapDistrict",
+      "format": "ESRI\u00ae Shapefile",
+      "subformat": null,
+      "area": "GB"
+    },
+    "baseline": {
+      "raw": "{\"product_id\": \"district-scale-vector-mapping\", \"format\": \"esri-shapefile\", \"subformat\": null, \"area\": \"GB\"}",
+      "call": {
+        "product_id": "district-scale-vector-mapping",
+        "format": "esri-shapefile",
+        "subformat": null,
+        "area": "GB"
+      },
+      "parsed": true,
+      "passes": false,
+      "gate": "G3_closed_world",
+      "violations": [
+        "product_id 'district-scale-vector-mapping' is not declared in the OS product register",
+        "format 'esri-shapefile' is not a declared OS download format"
+      ],
+      "hallucinated": 2,
+      "correct_product": false,
+      "executes": false
+    },
+    "guarded": {
+      "call": {
+        "product_id": "VectorMapDistrict",
+        "format": "ESRI\u00ae Shapefile",
+        "subformat": null,
+        "area": "GB"
+      },
+      "passes": true,
+      "repair_rounds": 2,
+      "hallucinated": 0,
+      "correct_product": true,
+      "emitted_to_api": true,
+      "executes": true,
+      "url": "https://api.os.uk/downloads/v1/products/VectorMapDistrict/downloads?area=GB&format=ESRI%C2%AE+Shapefile"
+    }
+  },
+  {
+    "task_id": "T0042",
+    "request": "I need watercourses for Great Britain as Vector Tiles (MBTiles).",
+    "truth": {
+      "product_id": "OpenRivers",
+      "format": "Vector Tiles",
+      "subformat": "(MBTiles)",
+      "area": "GB"
+    },
+    "baseline": {
+      "raw": "{\"product_id\": \"OS_OpenData_Watercourses_GB\", \"format\": \"vector-tiles\", \"subformat\": \"mbtiles\", \"area\": \"GB\"}",
+      "call": {
+        "product_id": "OS_OpenData_Watercourses_GB",
+        "format": "vector-tiles",
+        "subformat": "mbtiles",
+        "area": "GB"
+      },
+      "parsed": true,
+      "passes": false,
+      "gate": "G3_closed_world",
+      "violations": [
+        "product_id 'OS_OpenData_Watercourses_GB' is not declared in the OS product register",
+        "format 'vector-tiles' is not a declared OS download format",
+        "subformat 'mbtiles' is not a declared OS subformat"
+      ],
+      "hallucinated": 3,
+      "correct_product": false,
+      "executes": false
+    },
+    "guarded": {
+      "call": {
+        "product_id": "OpenRivers",
+        "format": "GeoPackage",
+        "subformat": null,
+        "area": "GB"
+      },
+      "passes": true,
+      "repair_rounds": 1,
+      "hallucinated": 0,
+      "correct_product": true,
+      "emitted_to_api": true,
+      "executes": true,
+      "url": "https://api.os.uk/downloads/v1/products/OpenRivers/downloads?area=GB&format=GeoPackage"
+    }
+  },
+  {
+    "task_id": "T0046",
+    "request": "Set up a data feed for roads from motorways to country lanes in all of Britain using Vector Tiles (MBTiles).",
+    "truth": {
+      "product_id": "OpenRoads",
+      "format": "Vector Tiles",
+      "subformat": "(MBTiles)",
+      "area": "GB"
+    },
+    "baseline": {
+      "raw": "{\"product_id\": \"OS-ROADS-VECTOR-TILES\", \"format\": \"vector-tiles\", \"subformat\": \"mbtiles\", \"area\": \"GB\"}",
+      "call": {
+        "product_id": "OS-ROADS-VECTOR-TILES",
+        "format": "vector-tiles",
+        "subformat": "mbtiles",
+        "area": "GB"
+      },
+      "parsed": true,
+      "passes": false,
+      "gate": "G3_closed_world",
+      "violations": [
+        "product_id 'OS-ROADS-VECTOR-TILES' is not declared in the OS product register",
+        "format 'vector-tiles' is not a declared OS download format",
+        "subformat 'mbtiles' is not a declared OS subformat"
+      ],
+      "hallucinated": 3,
+      "correct_product": false,
+      "executes": false
+    },
+    "guarded": {
+      "call": {
+        "product_id": "BoundaryLine",
+        "format": "Vector Tiles",
+        "subformat": "(MBTiles)",
+        "area": "GB"
+      },
+      "passes": true,
+      "repair_rounds": 2,
+      "hallucinated": 0,
+      "correct_product": false,
+      "emitted_to_api": true,
+      "executes": true,
+      "url": "https://api.os.uk/downloads/v1/products/BoundaryLine/downloads?area=GB&format=Vector+Tiles&subformat=%28MBTiles%29"
+    }
+  },
+  {
+    "task_id": "T0029",
+    "request": "Please fetch parks and public green space (ESRI\u00ae Shapefile, national coverage).",
+    "truth": {
+      "product_id": "OpenGreenspace",
+      "format": "ESRI\u00ae Shapefile",
+      "subformat": null,
+      "area": "GB"
+    },
+    "baseline": {
+      "raw": "{\"product_id\": \"OS_OpenData_ParksAndPublicGreenSpace\", \"format\": \"ESRI_Shapefile\", \"subformat\": null, \"area\": \"GB\"}",
+      "call": {
+        "product_id": "OS_OpenData_ParksAndPublicGreenSpace",
+        "format": "ESRI_Shapefile",
+        "subformat": null,
+        "area": "GB"
+      },
+      "parsed": true,
+      "passes": false,
+      "gate": "G3_closed_world",
+      "violations": [
+        "product_id 'OS_OpenData_ParksAndPublicGreenSpace' is not declared in the OS product register",
+        "format 'ESRI_Shapefile' is not a declared OS download format"
+      ],
+      "hallucinated": 2,
+      "correct_product": false,
+      "executes": false
+    },
+    "guarded": {
+      "call": {
+        "product_id": "OpenGreenspace",
+        "format": "ESRI\u00ae Shapefile",
+        "subformat": null,
+        "area": "GB"
+      },
+      "passes": true,
+      "repair_rounds": 1,
+      "hallucinated": 0,
+      "correct_product": true,
+      "emitted_to_api": true,
+      "executes": true,
+      "url": "https://api.os.uk/downloads/v1/products/OpenGreenspace/downloads?area=GB&format=ESRI%C2%AE+Shapefile"
+    }
+  },
+  {
+    "task_id": "T0047",
+    "request": "Give me TOIDs for features for grid square NZ. We work in CSV.",
+    "truth": {
+      "product_id": "OpenTOID",
+      "format": "CSV",
+      "subformat": null,
+      "area": "NZ"
+    },
+    "baseline": {
+      "raw": "{\n  \"product_id\": \"os-opendata-topographic-identifiers\",\n  \"format\": \"csv\",\n  \"subformat\": null,\n  \"area\": \"NZ\"\n}",
+      "call": {
+        "product_id": "os-opendata-topographic-identifiers",
+        "format": "csv",
+        "subformat": null,
+        "area": "NZ"
+      },
+      "parsed": true,
+      "passes": false,
+      "gate": "G3_closed_world",
+      "violations": [
+        "product_id 'os-opendata-topographic-identifiers' is not declared in the OS product register",
+        "format 'csv' is not a declared OS download format"
+      ],
+      "hallucinated": 2,
+      "correct_product": false,
+      "executes": false
+    },
+    "guarded": {
+      "call": {
+        "product_id": "VectorMapDistrict",
+        "format": "ESRI\u00ae Shapefile",
+        "subformat": null,
+        "area": "NZ"
+      },
+      "passes": true,
+      "repair_rounds": 2,
+      "hallucinated": 0,
+      "correct_product": false,
+      "emitted_to_api": true,
+      "executes": true,
+      "url": "https://api.os.uk/downloads/v1/products/VectorMapDistrict/downloads?area=NZ&format=ESRI%C2%AE+Shapefile"
+    }
+  },
+  {
+    "task_id": "T0026",
+    "request": "Set up a data feed for a small scale overview map of Great Britain in the whole of GB using Zip file (containing EPS, Illustrator and TIFF-LZW).",
+    "truth": {
+      "product_id": "MiniScale",
+      "format": "Zip file (containing EPS, Illustrator and TIFF-LZW)",
+      "subformat": null,
+      "area": "GB"
+    },
+    "baseline": {
+      "raw": "{\"product_id\": \"os-opendata-topography-layer\", \"format\": \"zip\", \"subformat\": null, \"area\": \"GB\"}",
+      "call": {
+        "product_id": "os-opendata-topography-layer",
+        "format": "zip",
+        "subformat": null,
+        "area": "GB"
+      },
+      "parsed": true,
+      "passes": false,
+      "gate": "G3_closed_world",
+      "violations": [
+        "product_id 'os-opendata-topography-layer' is not declared in the OS product register",
+        "format 'zip' is not a declared OS download format"
+      ],
+      "hallucinated": 2,
+      "correct_product": false,
+      "executes": false
+    },
+    "guarded": {
+      "call": {
+        "product_id": "VectorMapDistrict",
+        "format": "ESRI\u00ae Shapefile",
+        "subformat": null,
+        "area": "GB"
+      },
+      "passes": true,
+      "repair_rounds": 1,
+      "hallucinated": 0,
+      "correct_product": false,
+      "emitted_to_api": true,
+      "executes": true,
+      "url": "https://api.os.uk/downloads/v1/products/VectorMapDistrict/downloads?area=GB&format=ESRI%C2%AE+Shapefile"
+    }
+  },
+  {
+    "task_id": "T0010",
+    "request": "Our GIS team wants mining hazard on a 1km hex grid across Great Britain, supplied as ESRI\u00ae Shapefile.",
+    "truth": {
+      "product_id": "GB-Hex-1km-Mining-Haz",
+      "format": "ESRI\u00ae Shapefile",
+      "subformat": null,
+      "area": "GB"
+    },
+    "baseline": {
+      "raw": "{\"product_id\": \"mining-hazard\", \"format\": \"shapefile\", \"subformat\": null, \"area\": \"GB\"}",
+      "call": {
+        "product_id": "mining-hazard",
+        "format": "shapefile",
+        "subformat": null,
+        "area": "GB"
+      },
+      "parsed": true,
+      "passes": false,
+      "gate": "G3_closed_world",
+      "violations": [
+        "product_id 'mining-hazard' is not declared in the OS product register",
+        "format 'shapefile' is not a declared OS download format"
+      ],
+      "hallucinated": 2,
+      "correct_product": false,
+      "executes": false
+    },
+    "guarded": {
+      "call": {
+        "product_id": "GB-Hex-1km-Mining-Haz",
+        "format": "ESRI\u00ae Shapefile",
+        "subformat": null,
+        "area": "GB"
+      },
+      "passes": true,
+      "repair_rounds": 1,
+      "hallucinated": 0,
+      "correct_product": true,
+      "emitted_to_api": true,
+      "executes": true,
+      "url": "https://api.os.uk/downloads/v1/products/GB-Hex-1km-Mining-Haz/downloads?area=GB&format=ESRI%C2%AE+Shapefile"
+    }
+  },
+  {
+    "task_id": "T0063",
+    "request": "Please fetch a digital terrain model (GeoPackage, the whole of GB).",
+    "truth": {
+      "product_id": "Terrain50",
+      "format": "GeoPackage",
+      "subformat": null,
+      "area": "GB"
+    },
+    "baseline": {
+      "raw": "{\"product_id\": \"osgb-terrain-model\", \"format\": \"gpkg\", \"subformat\": null, \"area\": \"GB\"}",
+      "call": {
+        "product_id": "osgb-terrain-model",
+        "format": "gpkg",
+        "subformat": null,
+        "area": "GB"
+      },
+      "parsed": true,
+      "passes": false,
+      "gate": "G3_closed_world",
+      "violations": [
+        "product_id 'osgb-terrain-model' is not declared in the OS product register",
+        "format 'gpkg' is not a declared OS download format"
+      ],
+      "hallucinated": 2,
+      "correct_product": false,
+      "executes": false
+    },
+    "guarded": {
+      "call": {
+        "product_id": "Terrain50",
+        "format": "ASCII Grid and GML (Grid)",
+        "subformat": null,
+        "area": "GB"
+      },
+      "passes": true,
+      "repair_rounds": 1,
+      "hallucinated": 0,
+      "correct_product": true,
+      "emitted_to_api": true,
+      "executes": true,
+      "url": "https://api.os.uk/downloads/v1/products/Terrain50/downloads?area=GB&format=ASCII+Grid+and+GML+%28Grid%29"
+    }
+  },
+  {
+    "task_id": "T0037",
+    "request": "Please fetch settlement and street names (GML 3, Great Britain).",
+    "truth": {
+      "product_id": "OpenNames",
+      "format": "GML",
+      "subformat": "3",
+      "area": "GB"
+    },
+    "baseline": {
+      "raw": "{\"product_id\": \"osgb-settlements\", \"format\": \"gml3\", \"subformat\": null, \"area\": \"gb\"}",
+      "call": {
+        "product_id": "osgb-settlements",
+        "format": "gml3",
+        "subformat": null,
+        "area": "gb"
+      },
+      "parsed": true,
+      "passes": false,
+      "gate": "G3_closed_world",
+      "violations": [
+        "product_id 'osgb-settlements' is not declared in the OS product register",
+        "format 'gml3' is not a declared OS download format",
+        "area 'gb' is not a declared OS coverage area"
+      ],
+      "hallucinated": 3,
+      "correct_product": false,
+      "executes": false
+    },
+    "guarded": {
+      "call": {
+        "product_id": "BoundaryLine",
+        "format": "GML",
+        "subformat": "3",
+        "area": "GB"
+      },
+      "passes": true,
+      "repair_rounds": 2,
+      "hallucinated": 0,
+      "correct_product": false,
+      "emitted_to_api": true,
+      "executes": true,
+      "url": "https://api.os.uk/downloads/v1/products/BoundaryLine/downloads?area=GB&format=GML&subformat=3"
+    }
+  }
+]
